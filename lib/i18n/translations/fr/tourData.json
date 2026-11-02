@@ -1,13 +1,13 @@
 {
   "tourData": {
-    "wondrous-wildernest-tour-package": {
+    "goa-honeymoon-package": {
       "file_name": "WONDROUS_WILDERNEST_2N3D_TRIP.pdf",
       "page": {
-        "slug": "wondrous-wildernest-tour-package",
+        "slug": "goa-honeymoon-package",
         "type": "domestic-trip",
         "hero": {
-          "title": "Merveilleux Voyage à Wildernest",
-          "herotitle": "Merveilleux Voyage à Wildernest",
+          "title": "Forfait lune de miel à Goa : retraite en forêt de 3 jours à Wildernest",
+          "herotitle": "Forfait lune de miel à Goa : retraite en forêt de 3 jours à Wildernest",
           "subtitle": "Une magique escapade de 2 nuits et 3 jours dans le resort naturel de Goa",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "fr",
         "metadata": {
-          "title": "Wildernest Nature Retreat : séjour nature et aventure de 3 jours à Goa",
-          "description": "Découvrez le Wildernest Nature Resort à Goa avec des randonnées en forêt, poterie, henné, balades au coucher du soleil et pension complète dans un séjour aventure de 3 jours."
+          "title": "Forfait lune de miel à Goa 3J/2N | Global Tourist Centre",
+          "description": "Vous cherchez un forfait lune de miel à Goa loin de la foule ? Passez 2 nuits à Wildernest, dans les Chorla Ghats, avec des balades au coucher du soleil et tous les repas inclus."
         }
       },
       "cta": {
@@ -327,7 +327,7 @@
       "price": {
         "sectionLabel": "Tarifs",
         "sectionTitle": "Deux forfaits",
-        "sectionSubtitle": "Deux nuits en pension complète au Wildernest Nature Resort, dans les Chorla Ghats, avec treks guidés, poterie et séances de henné.",
+        "sectionSubtitle": "Deux nuits au-dessus des nuages dans les Chorla Ghats. Balades au coucher du soleil, matins sans hâte et tous les repas inclus, à moins de deux heures de la plage.",
         "domestic": {
           "badge": "Voyageur indien",
           "packageName": "Retraite nature Wondrous Wildernest 2N/3J",

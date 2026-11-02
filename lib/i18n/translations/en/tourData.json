@@ -1,13 +1,13 @@
 {
   "tourData": {
-    "wondrous-wildernest-tour-package": {
+    "goa-honeymoon-package": {
       "file_name": "WONDROUS_WILDERNEST_2N3D_TRIP.pdf",
       "page": {
-        "slug": "wondrous-wildernest-tour-package",
+        "slug": "goa-honeymoon-package",
         "type": "domestic-trip",
         "hero": {
-          "title": "3-Day Wildernest Nature & Adventure Retreat in Goap",
-          "herotitle": "3-Day Wildernest Nature & Adventure Retreat in Goa",
+          "title": "Goa Honeymoon Package: 3-Day Wildernest Forest Retreat",
+          "herotitle": "Goa Honeymoon Package: 3-Day Wildernest Forest Retreat",
           "subtitle": "A magical 2-night, 3-day escape into the wilderness of Goa's nature resort",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Wildernest Nature Retreat: 3-Day Goa Forest & Adventure Trip",
-          "description": "Experience Goa’s Wildernest Nature Resort with forest treks, pottery,henna, sunset hikes, and full-board luxury on a 3-day adventure retreat"
+          "title": "3D/2N Goa Honeymoon Tour Package | Global Tourist Centre",
+          "description": "Looking for a Goa honeymoon package away from the crowds? Spend 2 nights at Wildernest in the Chorla Ghats, with sunset walks and all meals included."
         }
       },
       "cta": {
@@ -327,7 +327,7 @@
       "price": {
         "sectionLabel": "Pricing",
         "sectionTitle": "Two Packages",
-        "sectionSubtitle": "Two nights full board at Wildernest Nature Resort in the Chorla Ghats, with guided treks, pottery and henna sessions included.",
+        "sectionSubtitle": "Two nights above the clouds in the Chorla Ghats. Sunset walks, slow mornings and every meal taken care of, just under two hours from the beach.",
         "domestic": {
           "badge": "Indian Traveller",
           "packageName": "Wondrous Wildernest Nature Retreat 2N/3D",

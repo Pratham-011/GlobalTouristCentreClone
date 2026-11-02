@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/destinations/domestic/wondrous-wildernest-tour-package",
+      "destination": "/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/domestic/wondrous-wildernest-tour-package/",
+      "destination": "/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package",
+      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package/",
+      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
       "source": "/destinations/international/vitnam-tour-package-from-goa",
       "destination": "/destinations/international/vietnam-tour-package-from-goa/",
       "permanent": true

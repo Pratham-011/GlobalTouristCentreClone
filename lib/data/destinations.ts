@@ -56,7 +56,7 @@ export const domesticTrips: Destination[] = [
   },
     {
     id: "dom-wilderness-012",
-    slug: "wondrous-wildernest-tour-package",
+    slug: "goa-honeymoon-package",
     rating: 4.7,
     imageQuery: "/destinations/Thumbnails/Wildernesst.webp",
     alt: "Wildernest Nature Resort forest canopy and hill views in the Western Ghats near Goa, India",

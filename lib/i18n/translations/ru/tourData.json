@@ -1,13 +1,13 @@
 {
   "tourData": {
-    "wondrous-wildernest-tour-package": {
+    "goa-honeymoon-package": {
       "file_name": "WONDROUS_WILDERNEST_2N3D_TRIP.pdf",
       "page": {
-        "slug": "wondrous-wildernest-tour-package",
+        "slug": "goa-honeymoon-package",
         "type": "domestic-trip",
         "hero": {
-          "title": "Волшебное путешествие в Вайлдернест",
-          "herotitle": "Волшебное путешествие в Вайлдернест",
+          "title": "Свадебное путешествие в Гоа: 3-дневный лесной ретрит в Wildernest",
+          "herotitle": "Свадебное путешествие в Гоа: 3-дневный лесной ретрит в Wildernest",
           "subtitle": "Незабываемый отдых на 2 ночи и 3 дня в природном курорте Гоа",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "ru",
         "metadata": {
-          "title": "Wildernest Nature Retreat: 3-дневное лесное и приключенческое путешествие в Гоа",
-          "description": "Ощутите отдых в Wildernest Nature Resort в Гоа с лесными походами, гончарным мастерством, мехенди, прогулками на закате и полным пансионом в рамках 3-дневного приключенческого ретрита."
+          "title": "Свадебное путешествие в Гоа 3 дня/2 ночи | Global Tourist Centre",
+          "description": "Ищете свадебное путешествие в Гоа вдали от толп? Проведите 2 ночи в Wildernest в Чорла-Гхатах: прогулки на закате и все приёмы пищи включены."
         }
       },
       "cta": {
@@ -327,7 +327,7 @@
       "price": {
         "sectionLabel": "Цены",
         "sectionTitle": "Два пакета",
-        "sectionSubtitle": "Две ночи с полным пансионом в Wildernest Nature Resort в Чорла-Гхатах: походы с гидом, гончарное дело и роспись хной.",
+        "sectionSubtitle": "Две ночи над облаками в Чорла-Гхатах. Прогулки на закате, неспешные утра и все приёмы пищи включены, меньше чем в двух часах от пляжа.",
         "domestic": {
           "badge": "Путешественник из Индии",
           "packageName": "Природный ретрит Wondrous Wildernest 2н/3д",

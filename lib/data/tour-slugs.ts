@@ -25,7 +25,7 @@ export const TOUR_CATEGORIES = {
     "delhi-agra-1n-2d-trip-package", // moved from day-trips (Oct 2026)
     "aurangabad-day-excursions", // moved from day-trips (Oct 2026)
     "1n-2d-shimoga-trip-package", // moved from day-trips (Oct 2026)
-    "wondrous-wildernest-tour-package",
+    "goa-honeymoon-package",
     "cabo-serai-2n-3d-luxury-getaway",
     // verified
     "andaman-nicobar-tour-package",

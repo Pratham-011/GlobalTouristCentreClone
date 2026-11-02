@@ -23,7 +23,7 @@ export const QuickInfoData: Record<string, any> = {
       }
     ]
   },
-  "wondrous-wildernest-tour-package": {
+  "goa-honeymoon-package": {
     "quickInfo": [
       {
         "title": "Duration",

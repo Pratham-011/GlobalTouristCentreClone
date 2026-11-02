@@ -1,13 +1,13 @@
 {
   "tourData": {
-    "wondrous-wildernest-tour-package": {
+    "goa-honeymoon-package": {
       "file_name": "WONDROUS_WILDERNEST_2N3D_TRIP.pdf",
       "page": {
-        "slug": "wondrous-wildernest-tour-package",
+        "slug": "goa-honeymoon-package",
         "type": "domestic-trip",
         "hero": {
-          "title": "Meraviglioso Viaggio a Wildernest",
-          "herotitle": "Meraviglioso Viaggio a Wildernest",
+          "title": "Pacchetto viaggio di nozze a Goa: ritiro nella foresta di 3 giorni a Wildernest",
+          "herotitle": "Pacchetto viaggio di nozze a Goa: ritiro nella foresta di 3 giorni a Wildernest",
           "subtitle": "Una magica fuga di 2 notti e 3 giorni nel resort naturalistico di Goa",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "it",
         "metadata": {
-          "title": "Wildernest Nature Retreat: viaggio avventura nella foresta di Goa di 3 giorni",
-          "description": "Vivi il Wildernest Nature Resort a Goa con trekking nella foresta, ceramica, henné, escursioni al tramonto e pensione completa in un ritiro avventura di 3 giorni."
+          "title": "Pacchetto viaggio di nozze a Goa 3G/2N | Global Tourist Centre",
+          "description": "Cerchi un pacchetto viaggio di nozze a Goa lontano dalla folla? Trascorri 2 notti a Wildernest, nei Chorla Ghats, con passeggiate al tramonto e tutti i pasti inclusi."
         }
       },
       "cta": {
@@ -327,7 +327,7 @@
       "price": {
         "sectionLabel": "Prezzi",
         "sectionTitle": "Due Pacchetti",
-        "sectionSubtitle": "Due notti in pensione completa al Wildernest Nature Resort, nei Chorla Ghats, con trekking guidati, ceramica e sessioni di henné.",
+        "sectionSubtitle": "Due notti sopra le nuvole nei Chorla Ghats. Passeggiate al tramonto, mattine lente e tutti i pasti inclusi, a meno di due ore dalla spiaggia.",
         "domestic": {
           "badge": "Viaggiatore indiano",
           "packageName": "Ritiro naturalistico Wondrous Wildernest 2N/3G",

@@ -2449,7 +2449,7 @@ export const galleryData: Record<string, any> = {
       },
     ],
   },
-  "wondrous-wildernest-tour-package": {
+  "goa-honeymoon-package": {
     gallery: [
       {
         title: "Wildernest Nature Resort",

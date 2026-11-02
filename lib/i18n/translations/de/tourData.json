@@ -1,13 +1,13 @@
 {
   "tourData": {
-    "wondrous-wildernest-tour-package": {
+    "goa-honeymoon-package": {
       "file_name": "WONDROUS_WILDERNEST_2N3D_TRIP.pdf",
       "page": {
-        "slug": "wondrous-wildernest-tour-package",
+        "slug": "goa-honeymoon-package",
         "type": "domestic-trip",
         "hero": {
-          "title": "Wundersame Wildernest-Reise",
-          "herotitle": "Wundersame Wildernest-Reise",
+          "title": "Goa-Flitterwochen-Paket: 3-tägiger Waldretreat im Wildernest",
+          "herotitle": "Goa-Flitterwochen-Paket: 3-tägiger Waldretreat im Wildernest",
           "subtitle": "Ein unvergesslicher 2-Nächte-3-Tage-Ausflug in das Naturresort von Goa",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "de",
         "metadata": {
-          "title": "Wildernest Nature Retreat: 3-tägige Goa Wald- & Abenteuerreise",
-          "description": "Erleben Sie das Wildernest Nature Resort in Goa mit Waldwanderungen, Töpfern, Henna, Sonnenuntergangswanderungen und Vollpension in einem 3-tägigen Abenteuer-Retreat."
+          "title": "Goa-Flitterwochen-Paket 3T/2N | Global Tourist Centre",
+          "description": "Sie suchen ein Goa-Flitterwochen-Paket abseits der Menschenmassen? Verbringen Sie 2 Nächte im Wildernest in den Chorla Ghats, mit Sonnenuntergangsspaziergängen und allen Mahlzeiten inklusive."
         }
       },
       "cta": {
@@ -327,7 +327,7 @@
       "price": {
         "sectionLabel": "Preise",
         "sectionTitle": "Zwei Pakete",
-        "sectionSubtitle": "Zwei Nächte mit Vollpension im Wildernest Nature Resort in den Chorla Ghats, inklusive geführter Treks, Töpfern und Henna-Sitzungen.",
+        "sectionSubtitle": "Zwei Nächte über den Wolken in den Chorla Ghats. Sonnenuntergangsspaziergänge, ruhige Morgen und alle Mahlzeiten inklusive, knapp zwei Stunden vom Strand entfernt.",
         "domestic": {
           "badge": "Indischer Reisender",
           "packageName": "Wondrous Wildernest Naturauszeit 2N/3T",

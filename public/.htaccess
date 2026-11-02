@@ -1,7 +1,8 @@
-ErrorDocument 404 /404.html
+ErrorDocument 404 /custom-404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^((?:fr|it|de|ru)/)?destinations/domestic/wondrous-wildernest-tour-package/?$ https://%{HTTP_HOST}/$1destinations/domestic/goa-honeymoon-package/ [R=301,L]
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 </IfModule>
