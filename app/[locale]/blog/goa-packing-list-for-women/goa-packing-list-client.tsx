@@ -1,4 +1,5 @@
-import { HeroSection } from "@/components/hero-section";
+import { HeroSection as LocaleHeroSection } from "@/components/hero-section";
+import { HeroSection as EnglishHeroSection } from "@/components-eng/hero-section";
 import type { ReactNode } from "react";
 import Image from "next/image";
 import { getContent } from "./content";
@@ -18,8 +19,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
   );
 }
 
-export default function GoaPackingListClient({ locale = "en" }: { locale?: string }) {
+export default function GoaPackingListClient({ locale = "en", english = false }: { locale?: string; english?: boolean }) {
   const { ui, sections } = getContent(locale);
+  const HeroSection = english ? EnglishHeroSection : LocaleHeroSection;
 
   return (
     <>
