@@ -66,10 +66,6 @@ export function Header() {
       href: "/cruises/international/",
       label: t.nav.internationalCruise,
     },
-    {
-      href: `/${locale}/luxury-trips`,
-      label: t.nav.luxuryTours,
-    },
   ];
 
   const navLinks = [

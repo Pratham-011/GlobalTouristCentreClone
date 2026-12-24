@@ -98,10 +98,6 @@ export function HeroSection({
       href: "/cruises/international/",
       label: t.nav.internationalCruise,
     },
-    {
-      href: getHref("/luxury-trips"),
-      label: t.nav.luxuryTours,
-    },
   ];
 
   const navLinks = [
