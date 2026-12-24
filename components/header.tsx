@@ -57,6 +57,19 @@ export function Header() {
       href: `/${locale}/destinations/day-trips`,
       label: t.nav.dayTrip,
     },
+    // Cruise pages are English only, so these links have no locale prefix.
+    {
+      href: "/cruises/domestic/",
+      label: t.nav.domesticCruise,
+    },
+    {
+      href: "/cruises/international/",
+      label: t.nav.internationalCruise,
+    },
+    {
+      href: `/${locale}/luxury-trips`,
+      label: t.nav.luxuryTours,
+    },
   ];
 
   const navLinks = [

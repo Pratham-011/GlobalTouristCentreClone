@@ -89,6 +89,19 @@ export function HeroSection({
       href: getHref("/destinations/day-trips"),
       label: t.nav.dayTrip,
     },
+    // Cruise pages are English only, so these links have no locale prefix.
+    {
+      href: "/cruises/domestic/",
+      label: t.nav.domesticCruise,
+    },
+    {
+      href: "/cruises/international/",
+      label: t.nav.internationalCruise,
+    },
+    {
+      href: getHref("/luxury-trips"),
+      label: t.nav.luxuryTours,
+    },
   ];
 
   const navLinks = [

@@ -9,7 +9,10 @@
     "blog": "Blog",
     "domesticTrip": "Inlandsreisen",
     "internationalTrip": "Auslandsreisen",
-    "dayTrip": "Tagesausflug"
+    "dayTrip": "Tagesausflug",
+    "domesticCruise": "Kreuzfahrten in Indien",
+    "internationalCruise": "Internationale Kreuzfahrten",
+    "luxuryTours": "Luxusreisen"
   },
   "footer": {
     "tagline": "Wir verwandeln Ihre Träume seit 2010 in unvergessliche Abenteuer. Ihr vertrauenswürdiger Reisepartner.",

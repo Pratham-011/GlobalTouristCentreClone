@@ -9,7 +9,10 @@
     "blog": "Blog",
     "domesticTrip": "Domestic Trip",
     "internationalTrip": "International Trip",
-    "dayTrip": "Day Trip"
+    "dayTrip": "Day Trip",
+    "domesticCruise": "Domestic Cruises",
+    "internationalCruise": "International Cruises",
+    "luxuryTours": "Luxury Tours"
   },
   "footer": {
     "tagline": "Weaving your dreams into unforgettable adventures since 2010. Your trusted travel partner for bespoke domestic and international tours.",
