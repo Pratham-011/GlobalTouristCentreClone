@@ -503,6 +503,7 @@ export function getCruisesByCategory(category: CruiseCategory): Cruise[] {
   return CRUISES.filter((item) => item.category === category);
 }
 
-export function getCruiseHref(cruise: Cruise): string {
-  return `/cruises/${cruise.category}/${cruise.slug}/`;
+export function getCruiseHref(cruise: Cruise, locale = "en"): string {
+  const prefix = locale === "en" ? "" : `/${locale}`;
+  return `${prefix}/cruises/${cruise.category}/${cruise.slug}/`;
 }

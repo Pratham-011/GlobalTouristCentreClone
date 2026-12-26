@@ -2,14 +2,16 @@
 
 import { Download, X } from "lucide-react";
 
-import HomeForm from "@/app/(default)/(home)/HomeForm";
+import { CruiseEnquiryForm } from "@/components-eng/cruises/cruise-enquiry-form";
 import { SectionTitle } from "@/components-eng/SectionTitle";
 import { DetailedTourHero } from "@/components-eng/tours/detailed-tour-hero";
-import { TourCtaBar } from "@/components-eng/tours/tour-cta-bar";
+import { TourCtaBar } from "@/components/tours/tour-cta-bar";
 import { TourInclusions } from "@/components-eng/tours/tour-inclusions";
 import TourItinerary from "@/components-eng/tours/tour-itinerary";
 import { TourQuickInfo } from "@/components/tours/tour-quick-info";
+import { localizeCruise, translateCruiseText } from "@/lib/data/cruise-i18n";
 import type { Cruise } from "@/lib/data/cruises";
+import type { Locale } from "@/lib/i18n/translations";
 
 const SECTION = "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12";
 
@@ -26,7 +28,15 @@ function PdfButton({ pdf }: { pdf: Cruise["pdf"] }) {
   );
 }
 
-export function CruiseDetail({ cruise }: { cruise: Cruise }) {
+type CruiseDetailProps = { cruise: Cruise; locale?: Locale };
+
+export function CruiseDetail({
+  cruise: source,
+  locale = "en",
+}: CruiseDetailProps) {
+  const cruise = localizeCruise(source, locale);
+  const tr = (text: string) => translateCruiseText(text, locale);
+
   return (
     <div className="bg-white">
       <DetailedTourHero
@@ -47,11 +57,14 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
         <PdfButton pdf={cruise.pdf} />
       </div>
 
+      {/* Enquiries keep the English cruise name for the office. */}
+      <CruiseEnquiryForm cruiseName={source.title} locale={locale} />
+
       {cruise.sailings && (
         <section className={SECTION}>
           <SectionTitle
-            title="Sailing Options"
-            subtitle="Ask us for current dates, ports and fares."
+            title={tr("Sailing Options")}
+            subtitle={tr("Ask us for current dates, ports and fares.")}
           />
           <div className="grid gap-4 sm:grid-cols-2">
             {cruise.sailings.map((sailing) => (
@@ -75,7 +88,7 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
 
       {cruise.upgrades && (
         <section className={SECTION}>
-          <SectionTitle title="Suite Upgrades" />
+          <SectionTitle title={tr("Suite Upgrades")} />
           <div className="grid gap-4 sm:grid-cols-2">
             {cruise.upgrades.map((upgrade) => (
               <div
@@ -93,7 +106,7 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
       )}
 
       <section className={SECTION}>
-        <SectionTitle title="What's Not Included" />
+        <SectionTitle title={tr("What's Not Included")} />
         <ul className="grid gap-3 sm:grid-cols-2">
           {cruise.exclusions.map((item) => (
             <li key={item} className="flex items-start gap-3 text-slate-700">
@@ -108,7 +121,7 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
       </section>
 
       <section className={SECTION}>
-        <SectionTitle title="Good to Know" />
+        <SectionTitle title={tr("Good to Know")} />
         <ul className="mb-8 list-disc space-y-2 pl-5 text-slate-700">
           {cruise.notes.map((note) => (
             <li key={note}>{note}</li>
@@ -116,8 +129,6 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
         </ul>
         <PdfButton pdf={cruise.pdf} />
       </section>
-
-      <HomeForm />
     </div>
   );
 }

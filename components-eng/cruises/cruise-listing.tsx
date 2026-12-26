@@ -10,6 +10,9 @@ import {
   getCruisesByCategory,
   type CruiseCategory,
 } from "@/lib/data/cruises";
+import { localizeCruise, translateCruiseText } from "@/lib/data/cruise-i18n";
+import type { CruiseListingPage } from "@/lib/data/cruise-pages";
+import type { Locale } from "@/lib/i18n/translations";
 
 const SECTIONS: Record<CruiseCategory, { title: string; subtitle: string }> = {
   domestic: {
@@ -23,35 +26,34 @@ const SECTIONS: Record<CruiseCategory, { title: string; subtitle: string }> = {
 };
 
 type CruiseListingProps = {
-  title: string;
-  subtitle: string;
-  /** File name in /assets/hero, without the extension. */
-  heroImage: string;
-  categories: CruiseCategory[];
+  listing: CruiseListingPage;
+  locale?: Locale;
 };
 
-export function CruiseListing({
-  title,
-  subtitle,
-  heroImage,
-  categories,
-}: CruiseListingProps) {
+export function CruiseListing({ listing, locale = "en" }: CruiseListingProps) {
+  const tr = (text: string) => translateCruiseText(text, locale);
+
   return (
     <div className="bg-white">
       <HeroSection
-        title={title}
-        subtitle={subtitle}
-        backgroundQuery={heroImage}
+        title={tr(listing.title)}
+        subtitle={tr(listing.subtitle)}
+        backgroundQuery={listing.heroImage}
       />
 
-      {categories.map((category) => (
+      {listing.categories.map((category) => (
         <section key={category} className="max-w-7xl mx-auto px-4 pb-12">
-          <SectionTitle {...SECTIONS[category]} />
+          <SectionTitle
+            title={tr(SECTIONS[category].title)}
+            subtitle={tr(SECTIONS[category].subtitle)}
+          />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {getCruisesByCategory(category).map((cruise) => (
+            {getCruisesByCategory(category)
+              .map((cruise) => localizeCruise(cruise, locale))
+              .map((cruise) => (
               <Link
                 key={cruise.slug}
-                href={getCruiseHref(cruise)}
+                href={getCruiseHref(cruise, locale)}
                 className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-xl"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">

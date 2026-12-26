@@ -12,6 +12,9 @@ import { ChevronDown } from "lucide-react";
 
 const ROUTE_LOCALES: Locale[] = ["ru", "de", "it", "fr"];
 
+// These pages exist only in English, so other languages open the home page.
+const ENGLISH_ONLY = ["/enroll/", "/thank-you/"];
+
 const languages: { code: Locale; label: string }[] = [
   { code: "en", label: "EN" },
   { code: "ru", label: "RU" },
@@ -73,7 +76,10 @@ if (newLocale === "en") {
 }
 
     // Switch to non-English → add locale prefix
-    router.replace(`/${newLocale}${basePath === "/" ? "" : basePath}`);
+    const isEnglishOnly = ENGLISH_ONLY.some((path) => basePath.startsWith(path));
+    router.replace(
+      `/${newLocale}${basePath === "/" || isEnglishOnly ? "" : basePath}`
+    );
     router.refresh();
   }
 
