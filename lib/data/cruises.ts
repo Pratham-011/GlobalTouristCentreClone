@@ -90,12 +90,12 @@ export const CRUISES: Cruise[] = [
       },
     ],
     fares: {
-      note: "Indicative cruise-only fares per person in US dollars, based on two guests sharing, including taxes, fees and port expenses. As listed by Princess Cruises on 24 December 2026. Fares change with availability, so please ask us for today's price.",
+      note: "Indicative cruise-only fares per person in US dollars, based on two guests sharing, including taxes, fees and port expenses. As listed by Princess Cruises on 26 December 2026. Fares change with availability, so please ask us for today's price.",
       rows: [
         { cabin: "Interior", amount: "US$1,172" },
         { cabin: "Oceanview", amount: "US$1,734" },
         { cabin: "Balcony", amount: "US$1,919" },
-        { cabin: "Mini-Suite", amount: "US$2,340" },
+        { cabin: "Mini-Suite", amount: "US$2,399" },
         { cabin: "Suite", amount: "US$11,049" },
       ],
     },
@@ -226,6 +226,171 @@ export const CRUISES: Cruise[] = [
     ],
     pdf: {
       href: "/downloads/japan-cruise-11-nights-12-days.pdf",
+      label: "Download Itinerary & Inclusions (PDF)",
+    },
+  },
+  {
+    slug: "japan-korea-cruise-7-nights-8-days",
+    category: "international",
+    title: "Japan & Korea Cruise – 7 Nights / 8 Days",
+    shortName: "Japan & Korea Cruise 7N/8D",
+    subtitle:
+      "Sail round trip from Tokyo on Sapphire Princess, calling at Toba, Kochi and Kagoshima in Japan and Jeju in South Korea.",
+    operator: "Princess Cruises",
+    duration: "7 Nights / 8 Days",
+    portCount: 4,
+    heroImage: "/assets/hero/Japan-hero.webp",
+    cardImage: "/assets/destinations/Thumbnails/Japan.webp",
+    imageAlt: "Japan and Korea cruise from Tokyo",
+    cardDescription:
+      "Round trip from Tokyo on Sapphire Princess, visiting Toba, Kochi, Jeju island and Kagoshima.",
+    metaTitle: "Japan & Korea Cruise 7 Nights 8 Days | Global Tourist Centre",
+    metaDescription:
+      "7 nights / 8 days Japan and Korea cruise on Sapphire Princess, 28 August – 4 September 2027. Round trip from Tokyo with Toba, Kochi, Jeju and Kagoshima.",
+    quickInfo: [
+      {
+        title: "28 Aug – 4 Sep 2027",
+        description: "July 2027 dates also available",
+        icon: "TIME",
+      },
+      {
+        title: "Sapphire Princess",
+        description: "Operated by Princess Cruises",
+        icon: "CRUISE",
+      },
+      {
+        title: "4 Ports of Call",
+        description: "Three in Japan and one in South Korea",
+        icon: "LOCATION",
+      },
+      {
+        title: "Dining Included",
+        description: "Main dining, buffet, pizza and grill",
+        icon: "MEALS",
+      },
+    ],
+    fares: {
+      note: "Indicative cruise-only fares per person in US dollars for the 28 August 2027 sailing, based on two guests sharing, including taxes, fees and port expenses. As listed by Princess Cruises on 26 December 2026. Fares change with availability, so please ask us for today's price.",
+      rows: [
+        { cabin: "Interior", amount: "US$1,777" },
+        { cabin: "Oceanview", amount: "US$2,363" },
+        { cabin: "Balcony", amount: "US$1,702" },
+        { cabin: "Mini-Suite", amount: "US$2,062" },
+        { cabin: "Suite", amount: "US$3,502" },
+      ],
+    },
+    sailings: [
+      {
+        region: "17 – 24 July 2027 · Sapphire Princess",
+        options:
+          "Round trip from Tokyo with Toba, Kochi, Jeju and Nagasaki, plus Kanmon Straits scenic cruising.",
+      },
+      {
+        region: "21 – 28 July 2027 · Diamond Princess",
+        options:
+          "Round trip from Tokyo (Yokohama) with Toba, Kochi, Jeju and Nagasaki, plus Kanmon Straits scenic cruising.",
+      },
+    ],
+    itinerary: [
+      {
+        time: "Day 1 · Sat, 28 Aug",
+        title: "Tokyo: Board the Ship",
+        description: "Board Sapphire Princess in Tokyo. The ship departs at 4:00 PM.",
+        highlight: true,
+      },
+      {
+        time: "Day 2 · Sun, 29 Aug",
+        title: "Toba, Japan",
+        description:
+          "In port 7:00 AM – 4:00 PM. A harbour town known for its pearls, and the gateway to Ise Grand Shrine. A water shuttle takes you ashore.",
+      },
+      {
+        time: "Day 3 · Mon, 30 Aug",
+        title: "Kochi, Japan",
+        description:
+          "In port 9:00 AM – 5:00 PM. Visit Kochi Castle and the local markets on Shikoku island.",
+      },
+      {
+        time: "Day 4 · Tue, 31 Aug",
+        title: "Day at Sea",
+        description:
+          "A full day to enjoy the ship: pools, live entertainment and activities.",
+      },
+      {
+        time: "Day 5 · Wed, 1 Sep",
+        title: "Jeju (Seogwipo), South Korea",
+        description:
+          "In port 7:00 AM – 3:00 PM. A volcanic island known for its waterfalls, coastline and lava landscapes.",
+        highlight: true,
+      },
+      {
+        time: "Day 6 · Thu, 2 Sep",
+        title: "Kagoshima, Japan",
+        description:
+          "In port 10:00 AM – 7:00 PM. A bayside city facing the active volcano Sakurajima.",
+        highlight: true,
+      },
+      {
+        time: "Day 7 · Fri, 3 Sep",
+        title: "Day at Sea",
+        description: "A last full day on board as the ship sails back to Tokyo.",
+      },
+      {
+        time: "Day 8 · Sat, 4 Sep",
+        title: "Tokyo: Cruise Ends",
+        description:
+          "The ship arrives at 6:00 AM. Leave the ship after breakfast for your onward journey.",
+      },
+    ],
+    inclusions: [
+      {
+        title: "7 Nights on Board",
+        description: "Your chosen cabin on Sapphire Princess",
+      },
+      {
+        title: "Dining",
+        description:
+          "Multicourse dining, buffet, pizza, burgers, hot dogs, ice cream, pastries and desserts",
+      },
+      {
+        title: "Entertainment",
+        description:
+          "Broadway-style shows, live music, movies, themed activities and game shows",
+      },
+      {
+        title: "MedallionClass Experience",
+        description:
+          "Keyless cabin entry and easy ways to find family and friends on board",
+      },
+      {
+        title: "Fitness Facilities",
+        description: "Use of the ship's fitness centre",
+      },
+      {
+        title: "Youth & Teen Clubs",
+        description: "Clubs for ages 3 to 17",
+      },
+    ],
+    exclusions: [
+      "International flights, airport transfers and hotel stays before or after the cruise",
+      "Visa fees and travel insurance",
+      "Shore excursions",
+      "Beer, wine, cocktails, sodas, juices and speciality coffees",
+      "Wi-Fi",
+      "Speciality restaurants",
+      "Spa and The Sanctuary",
+      "Laundry services",
+      "Anything not listed under inclusions",
+    ],
+    notes: [
+      "The cruise visits both Japan and South Korea. Ask us which visas you need for your passport before booking.",
+      "Port arrival and departure times are approximate and can change without notice.",
+      "Drinks, Wi-Fi and other extras can be bought one by one, or through a Princess Plus or Princess Premier upgrade.",
+      "Fares and cabins depend on availability at the time of booking.",
+      "The cruise is operated by Princess Cruises, and its booking and cancellation terms apply. Voyage code: H723.",
+    ],
+    pdf: {
+      href: "/downloads/japan-korea-cruise-7-nights-8-days.pdf",
       label: "Download Itinerary & Inclusions (PDF)",
     },
   },

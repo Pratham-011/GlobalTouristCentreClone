@@ -1,5 +1,5 @@
 /**
- * Builds the Japan cruise PDF from lib/data/cruises.ts.
+ * Builds the Japan cruise PDFs from lib/data/cruises.ts.
  * Run after editing the cruise data: node scripts/generate-cruise-pdf.js
  * Needs Microsoft Edge (used through Playwright).
  */
@@ -9,16 +9,19 @@ const ts = require("typescript");
 const { chromium } = require("@playwright/test");
 
 const root = path.join(__dirname, "..");
-const SLUG = "japan-cruise-11-nights-12-days";
+const SLUGS = [
+  "japan-cruise-11-nights-12-days",
+  "japan-korea-cruise-7-nights-8-days",
+];
 
-function loadCruise() {
+function loadCruises() {
   const source = fs.readFileSync(path.join(root, "lib/data/cruises.ts"), "utf8");
   const { outputText } = ts.transpileModule(source, {
     compilerOptions: { module: ts.ModuleKind.CommonJS },
   });
   const mod = { exports: {} };
   new Function("module", "exports", outputText)(mod, mod.exports);
-  return mod.exports.getCruise(SLUG);
+  return SLUGS.map(mod.exports.getCruise);
 }
 
 const esc = (text) =>
@@ -61,19 +64,21 @@ function render(cruise) {
 }
 
 (async () => {
-  const cruise = loadCruise();
+  const cruises = loadCruises();
   const browser = await chromium.launch({ channel: "msedge" });
   try {
-    const page = await browser.newPage();
-    await page.setContent(render(cruise), { waitUntil: "load" });
-    const out = path.join(root, "public", cruise.pdf.href);
-    await page.pdf({
-      path: out,
-      format: "A4",
-      printBackground: true,
-      margin: { top: "14mm", bottom: "14mm", left: "14mm", right: "14mm" },
-    });
-    console.log(`Saved ${out}`);
+    for (const cruise of cruises) {
+      const page = await browser.newPage();
+      await page.setContent(render(cruise), { waitUntil: "load" });
+      const out = path.join(root, "public", cruise.pdf.href);
+      await page.pdf({
+        path: out,
+        format: "A4",
+        printBackground: true,
+        margin: { top: "14mm", bottom: "14mm", left: "14mm", right: "14mm" },
+      });
+      console.log(`Saved ${out}`);
+    }
   } finally {
     await browser.close();
   }
