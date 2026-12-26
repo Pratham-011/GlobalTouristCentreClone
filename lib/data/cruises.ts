@@ -28,11 +28,6 @@ export type Cruise = {
   metaTitle: string;
   metaDescription: string;
   quickInfo: (TitledItem & { icon: CruiseIcon })[];
-  /** Indicative cabin fares. Leave out when the price is on request. */
-  fares?: {
-    note: string;
-    rows: { cabin: string; amount: string }[];
-  };
   /** Sailing lengths, for cruises without one fixed departure. */
   sailings?: { region: string; options: string }[];
   itinerary?: {
@@ -89,16 +84,6 @@ export const CRUISES: Cruise[] = [
         icon: "MEALS",
       },
     ],
-    fares: {
-      note: "Indicative cruise-only fares per person in US dollars, based on two guests sharing, including taxes, fees and port expenses. As listed by Princess Cruises on 26 December 2026. Fares change with availability, so please ask us for today's price.",
-      rows: [
-        { cabin: "Interior", amount: "US$1,172" },
-        { cabin: "Oceanview", amount: "US$1,734" },
-        { cabin: "Balcony", amount: "US$1,919" },
-        { cabin: "Mini-Suite", amount: "US$2,399" },
-        { cabin: "Suite", amount: "US$11,049" },
-      ],
-    },
     itinerary: [
       {
         time: "Day 1 · Tue, 16 Mar",
@@ -269,16 +254,6 @@ export const CRUISES: Cruise[] = [
         icon: "MEALS",
       },
     ],
-    fares: {
-      note: "Indicative cruise-only fares per person in US dollars for the 28 August 2027 sailing, based on two guests sharing, including taxes, fees and port expenses. As listed by Princess Cruises on 26 December 2026. Fares change with availability, so please ask us for today's price.",
-      rows: [
-        { cabin: "Interior", amount: "US$1,777" },
-        { cabin: "Oceanview", amount: "US$2,363" },
-        { cabin: "Balcony", amount: "US$1,702" },
-        { cabin: "Mini-Suite", amount: "US$2,062" },
-        { cabin: "Suite", amount: "US$3,502" },
-      ],
-    },
     sailings: [
       {
         region: "17 – 24 July 2027 · Sapphire Princess",

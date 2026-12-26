@@ -47,30 +47,6 @@ export function CruiseDetail({ cruise }: { cruise: Cruise }) {
         <PdfButton pdf={cruise.pdf} />
       </div>
 
-      {cruise.fares && (
-        <section className={SECTION}>
-          <SectionTitle title="Cabin Fares" subtitle={cruise.fares.note} />
-          <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {cruise.fares.rows.map((row) => (
-              <div
-                key={row.cabin}
-                className="rounded-xl border border-slate-200 bg-slate-50 p-5"
-              >
-                <dt className="text-sm font-medium text-slate-600">
-                  {row.cabin}
-                </dt>
-                <dd className="mt-1 text-2xl font-bold text-slate-900">
-                  {row.amount}
-                  <span className="block text-sm font-normal text-slate-600">
-                    per person
-                  </span>
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      )}
-
       {cruise.sailings && (
         <section className={SECTION}>
           <SectionTitle
