@@ -79,7 +79,7 @@ export function DetailedTourHero({
                 </span>
               )}
 
-              {meta?.locations && (
+              {meta?.locations > 0 && (
                 <span className="flex items-center gap-2">
                   <MapPin className="w-4 h-4" />
                   {meta.locations} Locations

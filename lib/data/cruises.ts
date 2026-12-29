@@ -15,6 +15,8 @@ type CruiseFact = TitledItem & { icon: CruiseIcon };
 export type CruisePdf = { href: string; label: string };
 
 export type CruisePart = {
+  image: string;
+  imageAlt: string;
   /** Section id on the page. */
   id: string;
   title: string;
@@ -68,9 +70,10 @@ export const CRUISES: Cruise[] = [
       "Choose 7 nights on Sapphire Princess or 11 nights on Diamond Princess. Both sail round trip from Tokyo, with stops in Japan and South Korea.",
     operator: "Princess Cruises",
     duration: "7 or 11 Nights",
-    heroImage: "/assets/hero/Japan-hero.webp",
-    cardImage: "/assets/destinations/Thumbnails/Japan.webp",
-    imageAlt: "Japan cruise from Tokyo in cherry blossom season",
+    heroImage: "/assets/hero/Japan-Cruise-hero.webp",
+    cardImage: "/assets/cruises/japan-cruise-11-nights.webp",
+    imageAlt:
+      "Cruise ship near Mount Fuji with a torii gate, Osaka Castle and Tokyo Tower",
     cardDescription:
       "Round trip from Tokyo with stops in Japan and South Korea. Choose the 7-night or the 11-night cruise.",
     metaTitle: "Japan Cruise from Tokyo: 7 or 11 Nights | GTC",
@@ -79,6 +82,9 @@ export const CRUISES: Cruise[] = [
     parts: [
       {
         id: "7-nights",
+        image: "/assets/cruises/japan-korea-cruise-7-nights.webp",
+        imageAlt:
+          "Busan at sunset with a seaside temple, Seoul tower and Jeju's coast",
         title: "Japan & Korea Cruise – 7 Nights / 8 Days",
         subtitle:
           "Sail round trip from Tokyo on Sapphire Princess, calling at Toba, Kochi and Kagoshima in Japan and Jeju in South Korea.",
@@ -163,6 +169,9 @@ export const CRUISES: Cruise[] = [
       },
       {
         id: "11-nights",
+        image: "/assets/cruises/japan-cruise-11-nights.webp",
+        imageAlt:
+          "Cruise ship near Mount Fuji with a torii gate, Osaka Castle and Tokyo Tower",
         title: "Japan Cruise – 11 Nights / 12 Days",
         subtitle:
           "Sail round trip from Tokyo (Yokohama) on Diamond Princess in cherry blossom season, calling at six Japanese ports and Busan, South Korea.",

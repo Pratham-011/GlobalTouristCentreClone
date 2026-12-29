@@ -45,7 +45,7 @@ export const CRUISE_LISTINGS: Record<
     path: "/cruises/international/",
     title: "International Cruises",
     subtitle: "See several destinations in one trip, and unpack only once.",
-    heroImage: "Japan-hero",
+    heroImage: "International-Cruise-hero",
     categories: ["international"],
     metaTitle: "International Cruise Packages | GTC",
     metaDescription:

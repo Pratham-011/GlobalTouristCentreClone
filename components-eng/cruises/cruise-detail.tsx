@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Download, X } from "lucide-react";
 
 import { CruiseEnquiryForm } from "@/components-eng/cruises/cruise-enquiry-form";
@@ -67,12 +68,19 @@ export function CruiseDetail({
             <a
               key={part.id}
               href={`#${part.id}`}
-              className="rounded-xl border border-slate-200 bg-slate-50 p-5 transition-colors hover:border-teal-700"
+              className="overflow-hidden rounded-xl border border-slate-200 bg-slate-50 transition-colors hover:border-teal-700"
             >
-              <span className="block text-lg font-semibold text-teal-800">
+              <Image
+                src={part.image}
+                alt={part.imageAlt}
+                width={1200}
+                height={675}
+                className="aspect-video w-full object-cover"
+              />
+              <span className="block px-5 pt-5 text-lg font-semibold text-teal-800">
                 {part.title}
               </span>
-              <span className="mt-1 block text-slate-600">
+              <span className="mt-1 block px-5 pb-5 text-slate-600">
                 {part.quickInfo[0].title} · {part.quickInfo[1].title}
               </span>
             </a>
