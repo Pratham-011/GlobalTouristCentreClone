@@ -2,7 +2,7 @@ import type { ExclusionKey } from "./tour-labels";
 
 /* Extra text for each tour page. The page title, meta description, heading,
    itinerary, price and inclusions are in lib/i18n/translations/<locale>/tourData.json.
-   intro, bestTime and faqs are English only and are not shown on translated pages. */
+   The translations of intro, bestTime and faqs are in tour-content/<locale>.json. */
 export type TourContent = {
   /** City where the tour begins. */
   start: string;

@@ -6,7 +6,7 @@ import TourClient from "./tour-detail-client";
 
 import { TRANSLATED_LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { getTourExtras, getTourSchema } from "@/lib/data/tour-extras";
+import { getFaqSchema, getTourExtras, getTourSchema } from "@/lib/data/tour-extras";
 import { getTourHref } from "@/lib/data/tour-links";
 import { SITE_URL } from "@/lib/site";
 import { ogImage } from "@/lib/seo/og-image";
@@ -130,11 +130,13 @@ export default function TourDetailPage({ params }: PageProps) {
 
   /* 3️⃣ Render client */
   const heroImage = getTranslations(locale).tourData[tour].page.hero.backgroundImage;
+  const extras = getTourExtras(tour, locale);
 
   return (
     <>
       <JsonLd data={getTourSchema(tour, locale, ogImage(heroImage))} />
-      <TourClient tourId={tour as TripId} extras={getTourExtras(tour, locale)} />
+      <JsonLd data={getFaqSchema(extras.faqs)} />
+      <TourClient tourId={tour as TripId} extras={extras} />
     </>
   );
 }

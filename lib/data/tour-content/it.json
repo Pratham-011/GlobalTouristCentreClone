@@ -1,0 +1,1244 @@
+{
+  "south-goa-1-day-cultural-and-beach-tour-package": {
+    "intro": "Questo tour culturale nel sud di Goa comprende in un giorno le chiese di Old Goa, patrimonio UNESCO, tre templi e il mercato di Panjim. Veniamo a prendervi in hotel alle 8:00 e vi riportiamo verso le 17:30. È adatto a chi preferisce la storia alle spiagge.",
+    "bestTime": "Da novembre a febbraio il clima è più piacevole, con giornate asciutte e caldo moderato per camminare tra chiese e templi. La visita si svolge soprattutto al coperto o in auto, quindi è possibile anche durante il monsone, da giugno a settembre.",
+    "faqs": [
+      {
+        "q": "Come ci si veste per le chiese e i templi?",
+        "a": "Coprite spalle e ginocchia. Prima di entrare nei templi si tolgono anche le scarpe, quindi sono comode quelle facili da sfilare."
+      },
+      {
+        "q": "Il pranzo è incluso in questo tour?",
+        "a": "No. La colazione è inclusa, il pranzo è a vostro carico. La guida può consigliarvi un locale lungo il percorso."
+      },
+      {
+        "q": "In cosa è diverso dai vostri tour a Palolem e con i delfini?",
+        "a": "Questo tour è dedicato alla cultura: Old Goa, templi e Panjim. Le altre gite vanno più a sud, a Palolem, per giri in barca, delfini e kayak."
+      },
+      {
+        "q": "I biglietti d’ingresso si pagano a parte?",
+        "a": "No. Gli ingressi ai luoghi dell’itinerario sono compresi nel prezzo."
+      }
+    ]
+  },
+  "south-goa-sunset-cruise": {
+    "intro": "Trascorrete la giornata tra la spiaggia di Miramar, Dona Paula, Old Goa e due templi famosi, poi concludete con una crociera al tramonto sul fiume Mandovi. Il tour va dalle 8:00 alle 20:00, con partenza dall’hotel. Colazione, guida e biglietto della crociera sono inclusi.",
+    "bestTime": "Da ottobre a marzo le serate sono più limpide per la crociera. Durante il monsone il tramonto è spesso coperto dalle nuvole e con il maltempo le crociere possono essere annullate.",
+    "faqs": [
+      {
+        "q": "Il biglietto della crociera è incluso?",
+        "a": "Sì. Il biglietto della crociera sul Mandovi fa parte di questo tour."
+      },
+      {
+        "q": "A che ora finisce la giornata?",
+        "a": "La crociera inizia verso le 18:00. Vi riportiamo indietro verso le 19:30 e il tour finisce intorno alle 20:00."
+      },
+      {
+        "q": "La piantagione di spezie fa parte del tour?",
+        "a": "La sosta alla piantagione di spezie è facoltativa. Ditecelo al momento della prenotazione se la desiderate."
+      },
+      {
+        "q": "Quanto costa questo tour?",
+        "a": "Il prezzo dipende dal numero di persone e dalla data. Chiamateci o scriveteci su WhatsApp per un preventivo."
+      }
+    ]
+  },
+  "dudhsagar-waterfall-excursion": {
+    "intro": "La nostra gita alle cascate di Dudhsagar attraversa in jeep il santuario di Bhagwan Mahaveer e prosegue in una piantagione di spezie in attività, con visita guidata e pranzo. Il gruppo è piccolo, con sei persone al massimo. Si parte alle 7:00 e si rientra verso le 18:00.",
+    "bestTime": "Da ottobre a dicembre è il periodo migliore: le cascate sono ancora piene dopo le piogge e la pista è di solito aperta. Durante il monsone, da giugno a settembre, le jeep normalmente non circolano. Ad aprile e maggio c’è molta meno acqua.",
+    "faqs": [
+      {
+        "q": "Si può fare il bagno a Dudhsagar?",
+        "a": "Dipende dal livello dell’acqua e dalle regole del dipartimento forestale quel giorno. Portate costume e asciugamano e seguite le indicazioni delle guardie."
+      },
+      {
+        "q": "Il giro in jeep è incluso?",
+        "a": "Sì. Jeep, ingresso al santuario, pedaggio e visita alla piantagione di spezie sono compresi nel prezzo."
+      },
+      {
+        "q": "Bisogna camminare molto?",
+        "a": "C’è un breve tratto su terreno irregolare e rocce dalla fermata delle jeep alle cascate. Indossate scarpe con una buona suola."
+      },
+      {
+        "q": "E se le cascate sono chiuse nella mia data?",
+        "a": "Dopo forti piogge il dipartimento forestale può chiudere la pista. In quel caso contattateci e vedremo insieme un’altra data o un altro tour."
+      }
+    ]
+  },
+  "south-goa-1-day-trip-package": {
+    "intro": "Questa gita nel sud di Goa è per chi vuole stare in mare. Una barca tradizionale goana vi porta da Palolem a vedere i delfini, Butterfly Beach, Monkey Island e Lovers’ Island. Poi andate in kayak nella laguna di Cola Beach e visitate Agonda e il forte di Cabo de Rama.",
+    "bestTime": "Da novembre a marzo il mare è calmo, ed è importante perché metà giornata si passa in barca. A Palolem le barche di solito si fermano durante il monsone, da giugno a settembre.",
+    "faqs": [
+      {
+        "q": "Vedrò sicuramente i delfini?",
+        "a": "Al mattino si vedono spesso, ma non è mai garantito, perché sono animali selvatici."
+      },
+      {
+        "q": "Serve esperienza di kayak?",
+        "a": "No. La laguna di Cola Beach è calma e adatta ai principianti. Chiedete un giubbotto di salvataggio prima di partire."
+      },
+      {
+        "q": "A che ora torno in hotel?",
+        "a": "La partenza è alle 8:00 e il rientro verso le 18:30."
+      },
+      {
+        "q": "Che cosa devo portare?",
+        "a": "Costume, asciugamano, crema solare, cappello e una custodia impermeabile per il telefono."
+      }
+    ]
+  },
+  "south-goa-day-excursion": {
+    "intro": "Questo tour più lungo delle spiagge del sud di Goa dura fino al tramonto. Si comincia con la colazione a Palolem e un giro in barca, poi kayak a Cola Beach. Si prosegue verso Galgibaga, la spiaggia delle tartarughe, e si guarda il tramonto a Talpona. Il gruppo è di sei persone al massimo.",
+    "bestTime": "Da novembre a marzo è il periodo migliore per spiagge e barche. Galgibaga è anche una spiaggia protetta dove le tartarughe depongono le uova, di solito tra novembre e marzo.",
+    "faqs": [
+      {
+        "q": "In cosa è diverso dalla gita con delfini e kayak?",
+        "a": "Entrambe visitano Palolem, Butterfly Beach e Cola Beach. Questa parte un’ora più tardi, aggiunge Galgibaga e Talpona e finisce dopo il tramonto, verso le 20:30."
+      },
+      {
+        "q": "Vedrò le tartarughe a Galgibaga?",
+        "a": "Probabilmente no. Depongono le uova di notte e i nidi sono protetti. Si va per la spiaggia tranquilla e per conoscere il lavoro di tutela."
+      },
+      {
+        "q": "Il pranzo è incluso?",
+        "a": "La colazione è inclusa. Il pranzo è ad Agonda e pagate ciò che ordinate."
+      },
+      {
+        "q": "Quante persone ci sono nel gruppo?",
+        "a": "Sei al massimo, in una Innova Crysta privata con aria condizionata e autista."
+      }
+    ]
+  },
+  "north-goa-day-excursion": {
+    "intro": "Scoprite in un giorno il lato più famoso di Goa: Calangute, Baga, Anjuna e Vagator, oltre al forte Aguada del XVII secolo e a due chiese di epoca portoghese. Partenza alle 8:00 e rientro entro le 17:30. Colazione e guida sono incluse.",
+    "bestTime": "Da novembre a febbraio il tempo è asciutto e tutti i locali sulla spiaggia sono aperti. Dicembre è il mese più affollato, con traffico lento tra le spiagge. Molti locali chiudono da giugno a settembre.",
+    "faqs": [
+      {
+        "q": "Il tour comprende il mercatino di Anjuna?",
+        "a": "Sì, il percorso si ferma ad Anjuna. Il famoso mercatino si tiene il mercoledì in stagione: scegliete un mercoledì se ci tenete."
+      },
+      {
+        "q": "Si può fare il bagno durante il tour?",
+        "a": "C’è un po’ di tempo libero in spiaggia, ma è soprattutto una giornata di visite. Fate il bagno solo dove i bagnini lo permettono."
+      },
+      {
+        "q": "Venite a prendere anche nel sud di Goa?",
+        "a": "Diteci al momento della prenotazione dov’è il vostro hotel e vi confermeremo l’orario."
+      },
+      {
+        "q": "Il forte Aguada è faticoso da visitare?",
+        "a": "No. La parte alta è quasi tutta piana. C’è poca ombra, quindi portate acqua e cappello."
+      }
+    ]
+  },
+  "luxury-yacht-day-tour-goa": {
+    "intro": "Questo tour in yacht di lusso a Goa è una serata sull’acqua: tramonto, piscina a sfioro, DJ dal vivo e cena completa. L’imbarco è alle 16:00 e lo yacht rientra alle 22:00. I trasferimenti da e per l’hotel sono inclusi.",
+    "bestTime": "Da ottobre ad aprile il mare è più calmo e i tramonti sono i più belli. La settimana di Capodanno si esaurisce presto. Durante il monsone le uscite possono saltare per il maltempo.",
+    "faqs": [
+      {
+        "q": "Come ci si veste sullo yacht?",
+        "a": "Va bene un abbigliamento casual elegante. Portate il costume per la piscina e qualcosa di leggero per dopo il tramonto."
+      },
+      {
+        "q": "Che cosa si mangia a cena?",
+        "a": "Una cena con barbecue e sushi preparata da uno chef, con dessert, oltre a stuzzichini e drink di benvenuto. Segnalateci prima eventuali allergie."
+      },
+      {
+        "q": "Va bene per un compleanno o un anniversario?",
+        "a": "Sì. Avvisateci in anticipo e chiederemo all’equipaggio che cosa può organizzare."
+      },
+      {
+        "q": "Quanto dura l’uscita?",
+        "a": "Restate a bordo sei ore, dalle 16:00 alle 22:00."
+      }
+    ]
+  },
+  "gokarna-murdeshwar-day-excursion": {
+    "intro": "Partite da Goa alle 6:00 e visitate in un giorno due città sacre sulla costa del Karnataka. A Gokarna vedete il tempio di Mahabaleshwar e Om Beach. A Murdeshwar vedete il tempio sul mare e la sua gigantesca statua di Shiva.",
+    "bestTime": "Da ottobre a marzo le spiagge sono piacevoli e la vista a Murdeshwar è limpida. Maha Shivaratri, a febbraio o marzo, è speciale a Gokarna ma molto affollata.",
+    "faqs": [
+      {
+        "q": "Quanto dura il viaggio?",
+        "a": "Circa tre ore e mezza dal sud di Goa a Gokarna e circa un’ora e mezza in più fino a Murdeshwar."
+      },
+      {
+        "q": "Ci sono regole di abbigliamento nei templi?",
+        "a": "Sì. Vestitevi in modo sobrio, con spalle e ginocchia coperte. In alcuni templi gli uomini devono togliere la camicia nella zona interna."
+      },
+      {
+        "q": "Chi non è indù può entrare nei templi?",
+        "a": "Alcune aree interne sono riservate agli indù. L’autista vi spiegherà che cosa potete visitare in ogni tempio."
+      },
+      {
+        "q": "Quanto costa per una sola persona?",
+        "a": "Il prezzo indicato vale per quattro persone. Chi viaggia da solo può chiederci la tariffa per il veicolo privato."
+      }
+    ]
+  },
+  "dandeli-elephant-day-excursion": {
+    "intro": "Questa gita a Dandeli da Goa riunisce rafting, kayak, safari a dorso d’elefante e safari in jeep in una lunga giornata. Si parte alle 6:00 e si torna verso le 21:00. Pranzo, pedaggi e tutte le attività indicate sono inclusi.",
+    "bestTime": "Da ottobre a maggio è il periodo migliore per i safari nella foresta. Il rafting dipende dall’acqua rilasciata nel fiume Kali e di solito si ferma nei mesi del monsone.",
+    "faqs": [
+      {
+        "q": "Bisogna saper nuotare per fare rafting?",
+        "a": "Di solito no, perché tutti indossano giubbotto e casco. I limiti di età e salute li stabilisce l’operatore sul posto."
+      },
+      {
+        "q": "Un giorno basta per Dandeli?",
+        "a": "Basta per le attività principali, ma la giornata è lunga. Per un ritmo più calmo e un safari al mattino presto, scegliete il nostro tour di 2 giorni a Dandeli."
+      },
+      {
+        "q": "Vedremo animali selvatici?",
+        "a": "Cervi, buceri e scimmie sono comuni. Animali più grandi come leopardi e tigri si vedono di rado."
+      },
+      {
+        "q": "Che cosa devo portare?",
+        "a": "Un cambio di vestiti, un asciugamano, scarpe che possono bagnarsi e un repellente per insetti."
+      }
+    ]
+  },
+  "netravali-wildlife-day-excursion": {
+    "intro": "Netravali è il lato verde e tranquillo di Goa. Questa gita comprende la riserva naturale, una camminata fino alla cascata, il Lago delle Bolle e vecchi villaggi goani. Guida in inglese, pranzo e acqua in bottiglia sono inclusi.",
+    "bestTime": "Da ottobre a gennaio è il periodo migliore: la cascata ha ancora acqua e i sentieri sono asciutti. Durante il monsone la foresta è bellissima, ma i sentieri sono scivolosi e a volte chiusi.",
+    "faqs": [
+      {
+        "q": "Quanto è difficile la camminata alla cascata?",
+        "a": "È una camminata nel bosco di media difficoltà, con alcuni tratti irregolari e rocciosi. Basta una forma fisica normale."
+      },
+      {
+        "q": "Che cos’è il Lago delle Bolle?",
+        "a": "È una piccola vasca di un tempio a Netravali, chiamata Budbudyanchi Tali, dove le bolle salgono di continuo dal fondo."
+      },
+      {
+        "q": "La gita è adatta ai bambini?",
+        "a": "Sì, se riescono a camminare su sentieri nel bosco. Per i più piccoli chiedeteci un percorso più breve."
+      },
+      {
+        "q": "Come mi vesto?",
+        "a": "Abiti leggeri che coprano le gambe, scarpe chiuse con buona suola e repellente per insetti."
+      }
+    ]
+  },
+  "mumbai-one-day-excursion": {
+    "intro": "Volate a Mumbai la mattina, visitate la città con una guida e tornate a Goa con il treno notturno. La giornata comprende il Gateway of India, la stazione CST, Dhobi Ghat, Dharavi e i Giardini Pensili. Prima del treno avete anche una camera a disposizione per rinfrescarvi.",
+    "bestTime": "Da novembre a febbraio è il periodo più piacevole per camminare tutto il giorno a Mumbai. Da giugno a settembre le forti piogge possono ritardare voli, treni e traffico.",
+    "faqs": [
+      {
+        "q": "Quando torno a Goa?",
+        "a": "Il treno parte da Mumbai verso le 23:05 e arriva a Goa verso le 9:00 del giorno dopo. Tenete libera quella mattina."
+      },
+      {
+        "q": "In che classe è il treno di ritorno?",
+        "a": "È una cuccetta notturna con aria condizionata a tre livelli (AC 3-tier). La biancheria è normalmente fornita a bordo."
+      },
+      {
+        "q": "Mi serve il passaporto?",
+        "a": "Sì. Ai viaggiatori stranieri serve il passaporto per il volo e per il treno. I viaggiatori indiani possono usare un documento ufficiale con foto."
+      },
+      {
+        "q": "La visita a Dharavi è rispettosa?",
+        "a": "La guida la conduce come una passeggiata in un quartiere dove si vive e si lavora. Non fotografate le persone senza chiedere."
+      }
+    ]
+  },
+  "2-days-hampi-tour-package": {
+    "intro": "Questo tour di Hampi da Goa vi offre due giorni interi tra le rovine dell’impero di Vijayanagara. Viaggiate in un veicolo privato, dormite in un hotel a 3 stelle a Hospete e visitate con una guida in inglese. Il giorno 2 aggiunge il lago Sanapur e più tempo al tempio di Vijaya Vittala.",
+    "bestTime": "Da novembre a febbraio è il periodo migliore, perché Hampi è aperta e rocciosa, con poca ombra. Da marzo a maggio i pomeriggi sono molto caldi: visitate la mattina presto e nel tardo pomeriggio.",
+    "faqs": [
+      {
+        "q": "Quanto dura il viaggio da Goa a Hampi?",
+        "a": "Circa sette ore. Si parte dal sud di Goa alle 6:00 e si arriva in hotel a Hospete verso le 13:00."
+      },
+      {
+        "q": "Meglio questo tour o Hampi con Badami?",
+        "a": "Scegliete questo per passare entrambi i giorni a Hampi. Scegliete l’altro se volete vedere anche i templi rupestri di Badami."
+      },
+      {
+        "q": "Il giro in coracle è incluso?",
+        "a": "Un giro in coracle sul lago Sanapur è previsto il giorno 2. Dipende dall’acqua e dal tempo."
+      },
+      {
+        "q": "Quanto si cammina?",
+        "a": "Diverse ore al giorno su sentieri di pietra. Indossate scarpe comode e portate acqua."
+      }
+    ]
+  },
+  "hampi-badami-tour-package": {
+    "intro": "Visitate due grandi siti storici del Karnataka in un breve viaggio da Goa. Il giorno 1 è dedicato ai templi e agli edifici reali di Hampi, con il tramonto dalla collina Hemakuta. Il giorno 2 ai templi scavati nella roccia, al lago e al forte di Badami.",
+    "bestTime": "Da ottobre a febbraio è la stagione migliore per entrambi. L’arenaria rossa di Badami e i massi di Hampi trattengono il calore, quindi i pomeriggi estivi sono faticosi.",
+    "faqs": [
+      {
+        "q": "A che ora si parte da Goa?",
+        "a": "Veniamo a prendervi in hotel alle 5:00, così arrivate a Hampi verso le 11:00."
+      },
+      {
+        "q": "Ci sono molti gradini a Badami?",
+        "a": "Sì. Si salgono gradini per raggiungere i quattro templi rupestri e altri per il forte. Potete fermarvi a ogni livello."
+      },
+      {
+        "q": "Dove si dorme?",
+        "a": "In un hotel a 3 stelle a Hospete, vicino a Hampi, in camera doppia o tripla."
+      },
+      {
+        "q": "Quando si torna a Goa?",
+        "a": "La sera del giorno 2, verso le 19:30."
+      }
+    ]
+  },
+  "delhi-agra-1n-2d-trip-package": {
+    "intro": "Questo tour da Delhi ad Agra dà al Taj Mahal il tempo che merita. Lo vedete al tramonto da Mehtab Bagh, sull’altra riva del fiume, e il mattino dopo entrate all’alba. Sono inclusi anche il Forte di Agra e il “Baby Taj”.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore per Agra. A dicembre e gennaio la nebbia del mattino può nascondere il Taj Mahal all’alba. Da aprile a giugno fa molto caldo.",
+    "faqs": [
+      {
+        "q": "Posso fare questo tour di venerdì?",
+        "a": "Il Taj Mahal è chiuso il venerdì. Scegliete le date in modo che il giorno 2 non sia un venerdì."
+      },
+      {
+        "q": "Il tour parte da Goa?",
+        "a": "No, inizia e finisce a Delhi. Possiamo prenotare a parte i voli da Goa a Delhi."
+      },
+      {
+        "q": "Quanto dura il viaggio tra Delhi e Agra?",
+        "a": "Di solito da tre a quattro ore per tratta, secondo il traffico."
+      },
+      {
+        "q": "I biglietti dei monumenti sono inclusi?",
+        "a": "Sì. L’ingresso al Taj Mahal, al Forte di Agra e agli altri siti indicati è incluso."
+      }
+    ]
+  },
+  "aurangabad-day-excursions": {
+    "intro": "Questo tour di Aurangabad dedica un giorno alle grotte di Ajanta e uno a Ellora, con Bibi Ka Maqbara e il forte di Daulatabad nel mezzo. Inizia ad Aurangabad, quindi è adatto a chi è già in Maharashtra o arriva per conto proprio in aereo o in treno.",
+    "bestTime": "Da ottobre a marzo è piacevole camminare intorno alle grotte. Durante il monsone le colline di Ajanta diventano verdi e compaiono piccole cascate, ma i gradini si bagnano.",
+    "faqs": [
+      {
+        "q": "In quali giorni sono chiuse le grotte?",
+        "a": "Ajanta è chiusa il lunedì ed Ellora il martedì. Organizziamo le vostre date tenendone conto."
+      },
+      {
+        "q": "Potete organizzare il viaggio da Goa?",
+        "a": "Sì. Per un viaggio con i voli da Goa, guardate il nostro tour Ajanta Ellora da Goa."
+      },
+      {
+        "q": "Si cammina molto ad Ajanta?",
+        "a": "Sì. Dalla fermata della navetta ci sono gradini in salita e le grotte si trovano lungo un sentiero sulla parete rocciosa."
+      },
+      {
+        "q": "Com’è l’hotel?",
+        "a": "Un hotel a 3 stelle ad Aurangabad, in camera doppia o tripla, con colazione il giorno 2."
+      }
+    ]
+  },
+  "1n-2d-shimoga-trip-package": {
+    "intro": "Questo tour di Shimoga da Goa attraversa i Ghati occidentali fino alle torri di roccia nera di Yana, a un safari nella foresta e alle cascate di Jog, tra le più alte dell’India. Viaggiate entrambi i giorni in una Innova privata. Cena, colazione e ingressi sono inclusi.",
+    "bestTime": "Da settembre a dicembre è il periodo migliore per le cascate di Jog: subito dopo il monsone l’acqua è abbondante. A marzo è molto meno, ma i safari sono buoni.",
+    "faqs": [
+      {
+        "q": "Le cascate di Jog sono piene tutto l’anno?",
+        "a": "No. La portata dipende dalla pioggia e dall’acqua rilasciata dalla diga a monte. È massima da luglio a ottobre."
+      },
+      {
+        "q": "Quanto si cammina a Yana?",
+        "a": "Un sentiero nel bosco e una scalinata portano alle rocce. Calcolate circa un’ora in tutto, con calma."
+      },
+      {
+        "q": "Quali pasti sono inclusi?",
+        "a": "La cena del giorno 1 e la colazione del giorno 2."
+      },
+      {
+        "q": "Quali animali si possono vedere nel safari?",
+        "a": "Cervi, bisonti e molti uccelli. Dipende dalla giornata."
+      }
+    ]
+  },
+  "goa-honeymoon-package": {
+    "intro": "Questa luna di miele a Goa sostituisce le spiagge affollate con un rifugio nella foresta delle Chorla Ghats. Soggiornate due notti al Wildernest Nature Resort con tutti i pasti. Escursioni guidate, ceramica e henné sono inclusi.",
+    "bestTime": "Da ottobre a febbraio le notti sono fresche e la vista sulla valle è limpida. Da giugno a settembre i Ghati sono nebbiosi, verdi e pieni di cascate, e molte coppie li preferiscono così.",
+    "faqs": [
+      {
+        "q": "Quanto dista Wildernest dalle spiagge?",
+        "a": "È sulle colline al confine di Goa, a circa due ore di strada dalla maggior parte delle spiagge."
+      },
+      {
+        "q": "Tutti i pasti sono inclusi?",
+        "a": "Sì: colazione, pranzo, cena e tè della sera con spuntini. Le bevande del bar si pagano a parte."
+      },
+      {
+        "q": "Le escursioni sono difficili?",
+        "a": "No. Le passeggiate guidate nel bosco e al tramonto sono brevi e facoltative."
+      },
+      {
+        "q": "Il telefono prende bene?",
+        "a": "Nei Ghati il segnale può essere debole. Avvisate la famiglia prima di partire."
+      }
+    ]
+  },
+  "cabo-serai-2n-3d-luxury-getaway": {
+    "intro": "Cabo Serai è un piccolo rifugio in cima alla scogliera vicino a Cabo de Rama, nel sud di Goa. Il soggiorno comprende due notti in un cottage di lusso, la colazione e i trasferimenti dalla zona di Benaulim, Colva e Varca. Il resto del tempo è libero.",
+    "bestTime": "Da novembre a marzo il tempo è asciutto e i tramonti sul mare sono limpidi. Aprile e maggio sono caldi ma tranquilli. Chiedeteci prima di programmare un soggiorno durante il monsone.",
+    "faqs": [
+      {
+        "q": "Si può raggiungere una spiaggia a piedi?",
+        "a": "La struttura è su una collina sopra il mare. Prima di scendere chiedete al personale del sentiero e della marea."
+      },
+      {
+        "q": "Da quali zone venite a prenderci?",
+        "a": "Da Benaulim, Colva, Varca e Sernabatim. Per altre zone chiedeteci il prezzo del trasferimento."
+      },
+      {
+        "q": "Pranzo e cena sono inclusi?",
+        "a": "No, solo la colazione. Gli altri pasti si possono ordinare e pagare sul posto."
+      },
+      {
+        "q": "Quali sono gli orari di check-in e check-out?",
+        "a": "Il check-in è alle 15:00 e il check-out alle 11:00."
+      }
+    ]
+  },
+  "andaman-nicobar-tour-package": {
+    "intro": "Questo tour delle Andamane da Goa comprende in una settimana Port Blair, Baratang, Havelock e Neil Island. Voli di andata e ritorno da Goa, traghetti e snorkeling a Elephant Beach sono inclusi. Visitate anche la Cellular Jail e la spiaggia di Radhanagar.",
+    "bestTime": "Da novembre ad aprile il mare è calmo e l’acqua limpida per traghetti e snorkeling. Da maggio a ottobre pioggia e vento possono far annullare i traghetti: prevedete un giorno in più.",
+    "faqs": [
+      {
+        "q": "Ai viaggiatori indiani serve un permesso per Havelock e Neil?",
+        "a": "No. I cittadini indiani possono visitare entrambe le isole con un documento con foto. Gli stranieri devono portare il passaporto e verificare con noi le regole attuali sui permessi."
+      },
+      {
+        "q": "Posso fare snorkeling se non so nuotare?",
+        "a": "Sì. A Elephant Beach un istruttore resta con voi e indossate un galleggiante."
+      },
+      {
+        "q": "Le immersioni sono incluse?",
+        "a": "No. Sono un extra facoltativo a Havelock, da pagare a parte."
+      },
+      {
+        "q": "Che cosa succede se un traghetto viene annullato?",
+        "a": "I traghetti dipendono dal mare. Riorganizziamo il programma con la prossima partenza e vi comunichiamo prima eventuali costi extra."
+      }
+    ]
+  },
+  "kerala-tour-package-from-goa": {
+    "intro": "Questo tour del Kerala da Goa vi porta a Fort Kochi, tra le colline del tè di Munnar, a Thekkady, terra di spezie, e nelle backwaters di Alleppey. Viaggiate in auto privata con aria condizionata e passate una notte su una houseboat con tutti i pasti. Il tour inizia al vostro arrivo a Cochin.",
+    "bestTime": "Da settembre a marzo è il periodo migliore per il Kerala, con colline piacevoli e backwaters calme. Da giugno ad agosto c’è il monsone: tutto è verde, costa meno ed è molto richiesto per l’Ayurveda, ma piove.",
+    "faqs": [
+      {
+        "q": "I voli da Goa a Cochin sono inclusi?",
+        "a": "No. Il prezzo copre il tour da Cochin. Possiamo prenotare a parte i voli da Goa."
+      },
+      {
+        "q": "La houseboat è privata?",
+        "a": "Nel pacchetto indiano la notte è su una houseboat condivisa. Nel pacchetto internazionale è una houseboat privata deluxe con aria condizionata."
+      },
+      {
+        "q": "Quanto fa freddo a Munnar?",
+        "a": "Nelle notti d’inverno si può scendere a circa 10°C o meno. Portate una giacca leggera da novembre a febbraio."
+      },
+      {
+        "q": "Possiamo aggiungere Kovalam o Varkala?",
+        "a": "Sì. Diteci quante notti in più avete e adatteremo percorso e prezzo."
+      }
+    ]
+  },
+  "dandeli-2-day-tour-from-goa": {
+    "intro": "Questo tour di Dandeli da Goa vi offre una notte nella foresta e un safari al mattino presto, cosa impossibile in giornata. Visitate anche un campo di elefanti, le Syntheri Rocks e un punto panoramico al tramonto sul fiume Kali. Il viaggio da Goa è in veicolo con aria condizionata.",
+    "bestTime": "Da ottobre a maggio è il periodo migliore per il safari, e nei mesi secchi da marzo a maggio gli animali si vedono più facilmente. Durante il monsone la riserva può chiudere alcuni percorsi.",
+    "faqs": [
+      {
+        "q": "Vedremo una tigre a Dandeli?",
+        "a": "È molto improbabile. Nella foresta ci sono tigri, ma cervi, bisonti, buceri e langur sono molto più comuni."
+      },
+      {
+        "q": "Dove si dorme?",
+        "a": "Una notte in un lodge o resort a 3 stelle nella giungla, con colazione."
+      },
+      {
+        "q": "Il rafting è incluso?",
+        "a": "Il rafting non fa parte di questo pacchetto. Chiedeteci di aggiungerlo se il fiume è aperto nelle vostre date."
+      },
+      {
+        "q": "Quanto dista Dandeli da Goa?",
+        "a": "Circa tre o quattro ore di strada, secondo il punto di partenza."
+      }
+    ]
+  },
+  "amritsar-tour-package-from-goa": {
+    "intro": "Questo tour di Amritsar da Goa comprende voli di andata e ritorno, due notti in hotel e un’auto privata. Visitate il Tempio d’Oro di giorno e di notte, assistete alla cerimonia delle bandiere al confine di Wagah e vedete Jallianwala Bagh, il Partition Museum e il forte di Gobindgarh.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore. A dicembre e gennaio le serate sono fredde e nebbiose, e la nebbia può ritardare i voli. Ad aprile c’è la festa di Baisakhi.",
+    "faqs": [
+      {
+        "q": "Come ci si veste al Tempio d’Oro?",
+        "a": "Copritevi la testa, togliete le scarpe e vestitevi in modo sobrio. All’ingresso sono disponibili dei foulard."
+      },
+      {
+        "q": "A che ora è la cerimonia di Wagah?",
+        "a": "Si svolge prima del tramonto, quindi l’orario cambia con la stagione. Partiamo presto dalla città per trovare posto."
+      },
+      {
+        "q": "Si può mangiare al langar del Tempio d’Oro?",
+        "a": "Sì. Il pasto comunitario gratuito è aperto a tutti, tutto il giorno."
+      },
+      {
+        "q": "I voli sono diretti?",
+        "a": "La maggior parte dei voli da Goa ad Amritsar ha uno scalo. Vi mostriamo le opzioni prima della conferma."
+      }
+    ]
+  },
+  "golden-triangle-4-day-tour-from-goa": {
+    "intro": "Questo tour del Triangolo d’Oro da Goa riunisce Delhi, Agra e Jaipur in quattro giorni. Voli di andata e ritorno, hotel con colazione, auto privata con aria condizionata e biglietti dei monumenti sono inclusi. È la scelta veloce per un fine settimana lungo.",
+    "bestTime": "Da ottobre a marzo è la stagione migliore per tutte e tre le città. Da aprile a giugno la temperatura supera spesso i 40°C e un viaggio veloce diventa faticoso.",
+    "faqs": [
+      {
+        "q": "Quattro giorni bastano per il Triangolo d’Oro?",
+        "a": "Sì, per i luoghi principali. Se preferite un ritmo più calmo, scegliete il nostro tour del Triangolo d’Oro di 5 notti."
+      },
+      {
+        "q": "In quale giorno si visita il Taj Mahal?",
+        "a": "Il giorno 2. È chiuso il venerdì, quindi scegliamo la data di partenza di conseguenza."
+      },
+      {
+        "q": "Il giro sull’elefante al Forte Amber è incluso?",
+        "a": "La salita al Forte Amber è facoltativa, con elefante o jeep. Il pacchetto internazionale usa solo jeep."
+      },
+      {
+        "q": "Quanto durano i viaggi in auto?",
+        "a": "Circa quattro ore da Delhi ad Agra e da cinque a sei ore da Agra a Jaipur, con sosta a Fatehpur Sikri."
+      }
+    ]
+  },
+  "golden-triangle-tour-from-goa": {
+    "intro": "Questa è la versione tranquilla del Triangolo d’Oro: sei giorni per Delhi, Agra e Jaipur, con hotel a 4 stelle e cene incluse. Avete un giorno intero per Delhi, tempo per Fatehpur Sikri e un giorno intero a Jaipur. Il tour inizia e finisce a Delhi.",
+    "bestTime": "Da novembre a febbraio le giornate sono fresche e asciutte, ideali per lunghe visite. Portate abiti caldi per il primo mattino ad Agra e Delhi.",
+    "faqs": [
+      {
+        "q": "In cosa è diverso dal tour del Triangolo d’Oro di 4 giorni?",
+        "a": "Questo ha due notti in più, hotel a 4 stelle e cene. Il tour di 4 giorni è più veloce e include i voli da Goa."
+      },
+      {
+        "q": "I voli da Goa sono inclusi?",
+        "a": "No. Il tour inizia a Delhi e possiamo prenotare i voli per voi."
+      },
+      {
+        "q": "Quali pasti sono inclusi?",
+        "a": "Colazione e cena per cinque giorni. Il pranzo è libero."
+      },
+      {
+        "q": "Quanto costa?",
+        "a": "Il prezzo dipende dalla stagione e dagli hotel. Mandateci le vostre date per un preventivo."
+      }
+    ]
+  },
+  "jodhpur-udaipur-tour-package": {
+    "intro": "Questo tour unisce la Città Blu del Rajasthan alla Città dei Laghi. A Jodhpur vedete il forte Mehrangarh e il palazzo Umaid Bhawan. A Udaipur vedete il City Palace, i laghi e uno spettacolo folcloristico a Bagore Ki Haveli.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore. Udaipur è splendida anche ad agosto e settembre, quando le piogge hanno riempito i laghi.",
+    "faqs": [
+      {
+        "q": "Come si va da Jodhpur a Udaipur?",
+        "a": "In auto privata con aria condizionata il giorno 3. Il viaggio dura circa cinque ore senza soste."
+      },
+      {
+        "q": "I voli sono inclusi?",
+        "a": "No, i voli sono extra. Possiamo prenotare per voi Goa–Jodhpur e Udaipur–Goa."
+      },
+      {
+        "q": "Ci si può fermare a Ranakpur lungo la strada?",
+        "a": "I templi giainisti di Ranakpur sono vicini al percorso. Chiedeteci di aggiungere la sosta quando prenotate."
+      },
+      {
+        "q": "È un buon viaggio per le coppie?",
+        "a": "Sì. La vista sui laghi di Udaipur e le cene sulle terrazze di entrambe le città piacciono molto alle coppie."
+      }
+    ]
+  },
+  "rajasthan-royal-tour-from-goa": {
+    "intro": "Questo tour del Rajasthan comprende Jaipur, Jodhpur e Udaipur in una settimana, con notti in hotel storici. Visitate il Forte Amber e il forte Mehrangarh e fate un giro in barca sul lago Pichola. Il tour inizia a Jaipur e finisce a Udaipur.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore, con giornate calde e notti fresche. Le settimane di Diwali e Capodanno sono le più affollate: prenotate presto gli hotel storici per quelle date.",
+    "faqs": [
+      {
+        "q": "Il giro sull’elefante al Forte Amber è incluso?",
+        "a": "Il pacchetto indiano sale in jeep. Il pacchetto internazionale prevede un giro sull’elefante, e potete chiedere la jeep al suo posto."
+      },
+      {
+        "q": "Che cos’è un hotel storico?",
+        "a": "È un hotel in un antico palazzo, forte o dimora. Le camere sono diverse per dimensioni e stile, e questo fa parte del fascino."
+      },
+      {
+        "q": "Possiamo aggiungere Jaisalmer?",
+        "a": "Sì. Jaisalmer si inserisce dopo Jodhpur e richiede almeno due notti in più."
+      },
+      {
+        "q": "Quanto durano i viaggi in auto?",
+        "a": "Circa sei ore da Jaipur a Jodhpur e circa cinque da Jodhpur a Udaipur, con soste lungo la strada."
+      }
+    ]
+  },
+  "north-india-heritage-tour-from-goa": {
+    "intro": "Questo tour di dieci giorni nell’India del Nord unisce Amritsar, Delhi, Agra, Jaipur e Ranthambore. Vedete il Tempio d’Oro e il Taj Mahal, viaggiate in treno da Amritsar a Delhi e concludete con un safari in jeep nella terra delle tigri. Hotel, colazione e veicolo con aria condizionata sono inclusi.",
+    "bestTime": "Da metà ottobre a marzo il periodo va bene per tutto il percorso. Le principali zone safari di Ranthambore sono chiuse da luglio a settembre. Da aprile a giugno fa caldo, ma le tigri si vedono più spesso vicino all’acqua.",
+    "faqs": [
+      {
+        "q": "È sicuro vedere una tigre a Ranthambore?",
+        "a": "Nessuno può prometterlo. Il pacchetto internazionale comprende due safari, che aumentano le possibilità."
+      },
+      {
+        "q": "Dove inizia e finisce il tour?",
+        "a": "Inizia ad Amritsar e finisce a Delhi. I voli da Goa sono extra."
+      },
+      {
+        "q": "Il ritmo è troppo veloce per i viaggiatori anziani?",
+        "a": "Si cambia hotel ogni una o due notti. Se preferite, possiamo aggiungere giorni di riposo o togliere una città."
+      },
+      {
+        "q": "In che classe è il treno?",
+        "a": "Prenotiamo posti riservati da Amritsar a Delhi e vi confermiamo la classe prima del pagamento."
+      }
+    ]
+  },
+  "mathura-vrindavan-tour": {
+    "intro": "Questo tour di Mathura e Vrindavan da Goa comprende voli di andata e ritorno per Delhi e trasferimenti privati. Visitate Krishna Janmabhoomi, Dwarkadhish, Banke Bihari, ISKCON e Prem Mandir e assistete all’aarti della sera al Vishram Ghat.",
+    "bestTime": "Da ottobre a marzo il clima è piacevole per visitare i templi. Janmashtami, ad agosto o settembre, e Holi, a febbraio o marzo, sono qui le feste più famose, con folle enormi.",
+    "faqs": [
+      {
+        "q": "Si può portare il telefono a Krishna Janmabhoomi?",
+        "a": "No. Telefoni, macchine fotografiche e borse non sono ammessi all’interno. Usate gli armadietti vicino all’ingresso."
+      },
+      {
+        "q": "Quando è aperto il tempio di Banke Bihari?",
+        "a": "Apre al mattino e di nuovo la sera, e chiude nel pomeriggio. Gli orari cambiano tra estate e inverno."
+      },
+      {
+        "q": "Possiamo aggiungere il Taj Mahal?",
+        "a": "Sì. Agra è a poco più di un’ora da Mathura. Chiedeteci di aggiungere mezza giornata, ma non di venerdì."
+      },
+      {
+        "q": "Il viaggio è adatto agli anziani?",
+        "a": "Sì. Avete un’auto privata per tutto il viaggio. Alcuni vicoli di Vrindavan sono stretti, quindi per l’ultimo tratto può servire un e-risciò."
+      }
+    ]
+  },
+  "tamil-nadu-tour-package": {
+    "intro": "Questo tour del Tamil Nadu va dalla punta sud dell’India alle colline Nilgiri. Visitate Kanyakumari, Rameshwaram, Dhanushkodi, il tempio di Meenakshi Amman a Madurai e poi Ooty e Coonoor. Il tour inizia a Trivandrum.",
+    "bestTime": "Da novembre a marzo è il periodo migliore per la costa e i templi. Ooty è piacevole da marzo a giugno. Il monsone di nord-est porta pioggia sulla costa a ottobre, novembre e inizio dicembre.",
+    "faqs": [
+      {
+        "q": "Il trenino dei Nilgiri è incluso?",
+        "a": "È un extra facoltativo nel pacchetto indiano ed è incluso in quello internazionale. I posti finiscono presto, quindi avvisateci per tempo."
+      },
+      {
+        "q": "Come ci si veste nei templi?",
+        "a": "Con abiti che coprano spalle e gambe. Alcuni templi chiedono agli uomini di indossare un dhoti o pantaloni eleganti."
+      },
+      {
+        "q": "Si può visitare Dhanushkodi?",
+        "a": "Sì, durante il giorno. Bisogna uscire prima di sera e con il maltempo l’accesso può essere chiuso."
+      },
+      {
+        "q": "Qual è il tragitto più lungo?",
+        "a": "Da Madurai a Ooty il giorno 5: con le soste occupa quasi tutta la giornata."
+      }
+    ]
+  },
+  "kashmir-tour-package-from-goa": {
+    "intro": "Questo tour del Kashmir comprende Srinagar, Sonamarg, Gulmarg e Pahalgam, con una notte su una houseboat sul lago Dal. Colazione, cena, trasporto privato e un giro in shikara al tramonto sono inclusi. Il tour inizia e finisce all’aeroporto di Srinagar.",
+    "bestTime": "Da aprile a giugno è il periodo migliore per i giardini e il clima mite, e verso aprile apre per alcune settimane il giardino dei tulipani. Per la neve a Gulmarg andate da dicembre a febbraio. A settembre e ottobre i platani diventano dorati.",
+    "faqs": [
+      {
+        "q": "Il biglietto della cabinovia di Gulmarg è incluso?",
+        "a": "Non è tra i servizi inclusi, quindi prevedete di pagarlo. Prenotate presto online, perché in stagione i biglietti si esauriscono."
+      },
+      {
+        "q": "Il mio telefono prepagato funziona in Kashmir?",
+        "a": "Le SIM prepagate di altri stati di solito non funzionano. Usate un numero in abbonamento o comprate una SIM locale."
+      },
+      {
+        "q": "Servono abiti caldi in estate?",
+        "a": "Sì. Portate una giacca anche a maggio e giugno, perché a Gulmarg e Sonamarg fa fresco."
+      },
+      {
+        "q": "I giri sui pony sono inclusi?",
+        "a": "No. I pony e i taxi locali a Pahalgam e Sonamarg si pagano sul posto."
+      }
+    ]
+  },
+  "sikkim-darjeeling-gangtok-tour-from-goa": {
+    "intro": "Questo tour del Sikkim e di Darjeeling parte da Bagdogra e sale a Gangtok, al lago Tsomgo, a Pelling e a Darjeeling. Tutti i pasti, i permessi, gli hotel e un veicolo con aria condizionata sono inclusi. I viaggiatori indiani possono visitare anche il passo Nathula, al confine con la Cina.",
+    "bestTime": "Da marzo a maggio ci sono fiori e giornate limpide; da ottobre a metà dicembre la vista sulle montagne è la migliore. Durante il monsone le frane possono bloccare le strade, e in inverno Nathula può chiudere per neve.",
+    "faqs": [
+      {
+        "q": "Gli stranieri possono visitare il passo Nathula?",
+        "a": "No. È aperto solo ai cittadini indiani. Gli stranieri visitano invece il monastero di Rumtek e la Via della Seta."
+      },
+      {
+        "q": "In quali giorni è aperto Nathula?",
+        "a": "Di norma è chiuso il lunedì e il martedì, e i permessi dipendono dal tempo."
+      },
+      {
+        "q": "L’altitudine è un problema?",
+        "a": "Il lago Tsomgo e Nathula sono in alta quota, quindi alcuni hanno un leggero mal di testa. Andate piano, bevete acqua e chiedete prima al medico se avete problemi di cuore o polmoni."
+      },
+      {
+        "q": "Quali documenti servono?",
+        "a": "Per i permessi ai viaggiatori indiani servono la tessera elettorale o il passaporto e fototessere. Agli stranieri servono passaporto e visto indiano."
+      }
+    ]
+  },
+  "lakshadweep-islands-tour-package": {
+    "intro": "Questo tour delle Laccadive da Goa comprende i voli per Agatti, una camera in villa sulla spiaggia, tutti i pasti e il permesso d’ingresso. Visitate Thinnakara e Kalpitti in barca, fate snorkeling sui coralli, kayak e un giro in barca con fondo di vetro.",
+    "bestTime": "La stagione va da ottobre a metà maggio, e da dicembre a marzo la laguna è più calma. Durante il monsone barche e sport acquatici spesso si fermano.",
+    "faqs": [
+      {
+        "q": "Serve un permesso per le Laccadive?",
+        "a": "Sì, per ogni visitatore. Il permesso e la tassa per il patrimonio sono inclusi, e ci servono i vostri documenti molto prima del viaggio."
+      },
+      {
+        "q": "Si trovano alcolici ad Agatti?",
+        "a": "No. L’alcol non è permesso ad Agatti e nella maggior parte delle isole."
+      },
+      {
+        "q": "Chi non sa nuotare può partecipare?",
+        "a": "Sì. Il kayak e la barca con fondo di vetro sono facili, e lo snorkeling si fa con giubbotto di salvataggio e guida."
+      },
+      {
+        "q": "Con quanto anticipo devo prenotare?",
+        "a": "Almeno un mese prima. I voli hanno pochi posti e il permesso richiede tempo."
+      }
+    ]
+  },
+  "ajanta-ellora-caves-tour-from-goa": {
+    "intro": "Volate da Goa ad Aurangabad e visitate in una breve vacanza due siti di grotte patrimonio dell’umanità UNESCO. Il pacchetto comprende voli di andata e ritorno, hotel a 3 stelle, guida, trasporto privato e biglietti d’ingresso. Nel percorso c’è anche Bibi Ka Maqbara, spesso chiamato il piccolo Taj Mahal.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore, con temperature piacevoli per salire i gradini. Le grotte sono aperte tutto l’anno e la valle è più verde ad agosto e settembre.",
+    "faqs": [
+      {
+        "q": "Quali giorni della settimana evitare?",
+        "a": "Ajanta è chiusa il lunedì ed Ellora il martedì. I giorni migliori per partire vanno dal mercoledì al sabato."
+      },
+      {
+        "q": "Posso fotografare i dipinti?",
+        "a": "Sì, ma senza flash. Nelle grotte dipinte la luce è tenuta bassa per proteggerli."
+      },
+      {
+        "q": "I voli sono davvero inclusi?",
+        "a": "Sì, i voli di andata e ritorno tra Goa e Aurangabad fanno parte del prezzo. La maggior parte ha uno scalo."
+      },
+      {
+        "q": "Meglio Ajanta o Ellora?",
+        "a": "Ajanta è nota per i dipinti buddhisti ed Ellora per gli enormi templi scolpiti come Kailasa. Sono molto diverse, quindi vale la pena vederle entrambe."
+      }
+    ]
+  },
+  "varanasi-tour-package": {
+    "intro": "Questo tour di Varanasi da Goa comprende voli di andata e ritorno, hotel a 3 stelle e auto privata con aria condizionata. Assistete la sera al Ganga Aarti, fate un giro in barca all’alba davanti ai ghat, visitate Kashi Vishwanath e altri templi e passate del tempo a Sarnath.",
+    "bestTime": "Da ottobre a marzo è il periodo migliore. A novembre Dev Deepawali illumina i ghat con le lampade. Durante il monsone il fiume sale e i giri in barca possono essere sospesi.",
+    "faqs": [
+      {
+        "q": "Che cosa si può portare nel tempio di Kashi Vishwanath?",
+        "a": "Telefoni, borse e dispositivi elettronici non sono ammessi. Lasciateli in hotel o in un armadietto."
+      },
+      {
+        "q": "Si possono fotografare i ghat delle cremazioni?",
+        "a": "No. Non scattate foto in quel luogo, per rispetto delle famiglie."
+      },
+      {
+        "q": "Bisogna vestirsi in un certo modo?",
+        "a": "Indossate abiti sobri per i templi. Prima di entrare si tolgono le scarpe."
+      },
+      {
+        "q": "Il giro in barca è incluso?",
+        "a": "Sì, il giro in barca all’alba sul Gange fa parte del tour quando il fiume è sicuro."
+      }
+    ]
+  },
+  "bijapur-heritage-tour": {
+    "intro": "Questo tour di Bijapur da Goa unisce le cupole dei sultani Adil Shahi ai templi molto più antichi di Pattadakal e Aihole. Viaggiate in un veicolo con aria condizionata e autista privato. Hotel, colazione e biglietti d’ingresso sono inclusi.",
+    "bestTime": "Da ottobre a febbraio è il periodo migliore. L’estate a Bijapur, chiamata anche Vijayapura, è secca e molto calda, con poca ombra a Pattadakal.",
+    "faqs": [
+      {
+        "q": "Che cos’ha di speciale il Gol Gumbaz?",
+        "a": "Ha una delle cupole più grandi del mondo, e la sua galleria dei sussurri ripete più volte anche un suono leggero."
+      },
+      {
+        "q": "Pattadakal è un sito UNESCO?",
+        "a": "Sì. Il suo gruppo di templi del VII e VIII secolo è patrimonio dell’umanità UNESCO."
+      },
+      {
+        "q": "Quanto dura il viaggio da Goa?",
+        "a": "Circa sette o otto ore fino a Bijapur, quindi il primo giorno inizia presto."
+      },
+      {
+        "q": "Si può fare un viaggio più lento?",
+        "a": "Sì. Chiedeteci la versione di 3 giorni e 2 notti."
+      }
+    ]
+  },
+  "hyderabad-tour-package-from-goa": {
+    "intro": "Questo tour di Hyderabad da Goa è una vacanza di due giorni in città con voli di andata e ritorno, hotel a 3 stelle e auto privata con aria condizionata. Visitate il forte di Golconda, il Charminar, il palazzo Chowmahalla e il museo Salar Jung, ingressi inclusi.",
+    "bestTime": "Da ottobre a febbraio è il periodo più piacevole. Durante il Ramadan la città vecchia è vivace di notte e famosa per l’haleem, ma alcuni luoghi riducono gli orari di giorno.",
+    "faqs": [
+      {
+        "q": "Quale giorno evitare?",
+        "a": "Il museo Salar Jung e il palazzo Chowmahalla sono chiusi il venerdì: tenetene conto per i vostri due giorni."
+      },
+      {
+        "q": "Ramoji Film City è inclusa?",
+        "a": "No, richiede un’intera giornata. Possiamo aggiungere una notte in più."
+      },
+      {
+        "q": "Dove si assaggia il biryani di Hyderabad?",
+        "a": "L’autista può portarvi in un ristorante famoso. Oltre alla colazione, i pasti non sono inclusi."
+      },
+      {
+        "q": "Si sale molto al forte di Golconda?",
+        "a": "Ci sono circa 360 gradini fino in cima. La parte bassa del forte merita una visita anche senza salire."
+      }
+    ]
+  },
+  "jodhpur-tour-package-from-goa": {
+    "intro": "Da Goa al deserto del Thar e ritorno in quattro giorni. Questo tour comprende il forte Mehrangarh a Jodhpur, il forte abitato di Jaisalmer, il villaggio abbandonato di Kuldhara e una notte in un campo nel deserto. Voli di andata e ritorno, auto privata e ingressi sono inclusi.",
+    "bestTime": "Da ottobre a febbraio è la stagione del deserto. A dicembre e gennaio le notti al campo possono arrivare vicino allo zero. Il Festival del Deserto di Jaisalmer si tiene a febbraio.",
+    "faqs": [
+      {
+        "q": "Che cosa si fa al campo nel deserto?",
+        "a": "Si va sul cammello al tramonto, si corre in jeep sulle dune, si guarda uno spettacolo folcloristico e si cena. Si dorme in una tenda svizzera e si riparte dopo colazione."
+      },
+      {
+        "q": "Quanto dura il viaggio fino a Jaisalmer?",
+        "a": "Circa cinque ore da Jodhpur, su una buona strada."
+      },
+      {
+        "q": "Che abiti devo portare?",
+        "a": "Abiti leggeri per il giorno, strati caldi per la notte, una sciarpa contro la sabbia e scarpe chiuse."
+      },
+      {
+        "q": "Udaipur fa parte di questo tour?",
+        "a": "No. Se preferite i laghi al deserto, scegliete il nostro tour Jodhpur Udaipur."
+      }
+    ]
+  },
+  "ladakh-tour-package-from-goa": {
+    "intro": "Questo tour del Ladakh inizia a Leh con un primo giorno tranquillo, poi supera il Khardung La verso la valle di Nubra, Turtuk e il lago Pangong. Permessi, colazione, cena e auto privata con bombola di ossigeno d’emergenza sono inclusi.",
+    "bestTime": "Da giugno a settembre è il periodo migliore, con gli alti passi aperti e il lago Pangong azzurro. Maggio e ottobre sono più freddi e tranquilli. In inverno il lago gela e molti campi chiudono.",
+    "faqs": [
+      {
+        "q": "Come si evita il mal di montagna?",
+        "a": "Riposate il primo giorno, bevete molta acqua, evitate l’alcol e avvisate subito l’autista se vi sentite male. Parlate con il medico prima del viaggio."
+      },
+      {
+        "q": "I voli per Leh sono inclusi?",
+        "a": "No. Il tour inizia all’aeroporto di Leh. Possiamo prenotare voli da Goa via Delhi."
+      },
+      {
+        "q": "C’è campo per il telefono?",
+        "a": "A Leh sì. A Nubra e Pangong è limitato, e le SIM prepagate di altri stati di solito non funzionano."
+      },
+      {
+        "q": "Possono partecipare bambini e anziani?",
+        "a": "Sì, i viaggiatori in buona salute di quasi ogni età. Lo sconsigliamo ai neonati e a chi ha gravi problemi di cuore o polmoni."
+      }
+    ]
+  },
+  "meghalaya-tour-package-from-goa": {
+    "intro": "Questo tour del Meghalaya va da Guwahati a Shillong, alle cascate di Cherrapunjee, al villaggio di Mawlynnong e al fiume limpido di Dawki. Prosegue poi a Kaziranga per un safari in jeep tra i rinoceronti indiani. Tutti i pasti e gli hotel sono inclusi.",
+    "bestTime": "Da novembre ad aprile è il periodo migliore, perché Kaziranga è aperto e il fiume a Dawki è limpido. Da giugno a settembre il Meghalaya ha tra le piogge più forti del mondo e il parco è chiuso.",
+    "faqs": [
+      {
+        "q": "Il ponte di radici a due piani è incluso?",
+        "a": "L’itinerario comprende ponti di radici viventi vicino a Mawlynnong. Quello a due piani richiede un trekking di un giorno intero, che possiamo aggiungere."
+      },
+      {
+        "q": "Vedremo i rinoceronti a Kaziranga?",
+        "a": "Molto probabilmente. Il parco ospita il maggior numero di rinoceronti indiani al mondo."
+      },
+      {
+        "q": "Il fiume di Dawki è sempre limpido?",
+        "a": "È più limpido da novembre a marzo. Dopo la pioggia diventa marrone."
+      },
+      {
+        "q": "È facile trovare cibo vegetariano?",
+        "a": "Sì, negli hotel di questo percorso. Indicateci le vostre preferenze quando prenotate."
+      }
+    ]
+  },
+  "srilanka-tour-package": {
+    "intro": "Questo tour dello Sri Lanka unisce colline e costa: Kandy, Nuwara Eliya, Bentota, Galle e Colombo in otto giorni. Hotel, colazione e cena ogni giorno, cinque pranzi indiani e un veicolo con aria condizionata sono inclusi. C’è anche un safari in barca sul fiume Madu.",
+    "bestTime": "Da dicembre a marzo è il periodo migliore per questo percorso, perché le coste sud e ovest sono asciutte. Sulle colline fa fresco tutto l’anno: portate una giacca leggera per Nuwara Eliya.",
+    "faqs": [
+      {
+        "q": "Ai viaggiatori indiani serve un visto per lo Sri Lanka?",
+        "a": "Serve un’autorizzazione di viaggio elettronica prima del volo. Regole e costi sono cambiati spesso, quindi il nostro ufficio visti vi confermerà quelli attuali."
+      },
+      {
+        "q": "Sigiriya fa parte del tour?",
+        "a": "No. Sigiriya si trova a nord di Kandy. Possiamo aggiungerla con una notte in più."
+      },
+      {
+        "q": "Si trova cibo indiano?",
+        "a": "Sì. Il pacchetto comprende cinque pranzi indiani e la maggior parte degli hotel del percorso serve piatti vegetariani."
+      },
+      {
+        "q": "Si può vedere il famoso treno?",
+        "a": "La linea da Kandy a Nuwara Eliya è molto panoramica. Questo tour va su strada, ma chiedeteci di aggiungere i posti in treno."
+      }
+    ]
+  },
+  "7n-8d-bhutan-tour-package": {
+    "intro": "Questo tour del Bhutan entra via strada da Phuentsholing e visita Thimphu, Punakha e Paro. Il momento più bello è la salita al monastero del Nido della Tigre il giorno 6. Tutti i pasti, i permessi, gli hotel e una guida in inglese sono inclusi.",
+    "bestTime": "Da marzo a maggio e da fine settembre a novembre è il periodo migliore, con cielo limpido e feste locali. L’inverno è soleggiato ma freddo, e il monsone può portare frane sulla strada dal confine.",
+    "faqs": [
+      {
+        "q": "Agli indiani serve un visto per il Bhutan?",
+        "a": "Nessun visto, ma serve un permesso d’ingresso. Portate un passaporto valido sei mesi o la tessera elettorale."
+      },
+      {
+        "q": "La tassa giornaliera del Bhutan è inclusa?",
+        "a": "Il Bhutan applica per ogni notte una tassa per lo sviluppo sostenibile. Chiedeteci di confermare per iscritto come è considerata nel vostro preventivo."
+      },
+      {
+        "q": "Quanto è difficile la salita al Nido della Tigre?",
+        "a": "È una salita costante di circa quattro o cinque ore in tutto. Per la prima parte potete noleggiare un pony."
+      },
+      {
+        "q": "Come si arriva a Bagdogra da Goa?",
+        "a": "In aereo, di solito con uno scalo. I voli non sono inclusi e possiamo prenotarli per voi."
+      }
+    ]
+  },
+  "bali-tour-package": {
+    "intro": "Questo viaggio a Bali vi offre quattro notti vicino a Kuta tra spiaggia, isola e riposo. Una giornata intera a Nusa Penida con pranzo, un massaggio balinese di 120 minuti, la Bali Swing e un giro in banana boat sono inclusi. Scegliete un hotel a 3, 4 o 5 stelle.",
+    "bestTime": "Da aprile a ottobre è la stagione secca e il periodo migliore per Nusa Penida. Luglio e agosto sono i mesi più affollati. Da novembre a marzo aspettatevi rovesci brevi e intensi.",
+    "faqs": [
+      {
+        "q": "Ai viaggiatori indiani serve un visto per Bali?",
+        "a": "Sì. La maggior parte usa il visto all’arrivo, che si può richiedere anche online. Si paga inoltre una tassa turistica separata per Bali."
+      },
+      {
+        "q": "La traversata per Nusa Penida è mossa?",
+        "a": "Dura circa 45 minuti e può essere agitata. Prendete prima una pastiglia se soffrite il mal di mare."
+      },
+      {
+        "q": "Cinque giorni bastano per Bali?",
+        "a": "Bastano per il sud dell’isola e Nusa Penida. Aggiungete due notti a Ubud per templi e risaie a terrazza."
+      },
+      {
+        "q": "È adatto a una luna di miele?",
+        "a": "Sì. Le coppie scelgono spesso l’opzione a 5 stelle e aggiungono una villa con piscina privata per una o due notti."
+      }
+    ]
+  },
+  "7n-8d-vietnam-tour-package": {
+    "intro": "Questo tour del Vietnam di 7 notti / 8 giorni attraversa tutto il paese, da Hanoi a Ho Chi Minh City. Comprende una notte in crociera nella baia di Ha Long, il Ponte d’Oro a Ba Na Hills, il delta del Mekong e i tunnel di Cu Chi. Due voli interni, guide e ingressi sono nel prezzo.",
+    "bestTime": "Marzo, aprile, ottobre e novembre sono i mesi più adatti, perché il tempo è abbastanza buono sia al nord sia al sud. Nel Vietnam centrale possono esserci tempeste a ottobre e novembre. Hanoi è fresca da dicembre a febbraio.",
+    "faqs": [
+      {
+        "q": "Ai viaggiatori indiani serve un visto per il Vietnam?",
+        "a": "Sì. Potete richiedere un e-visa online prima del viaggio. Il nostro ufficio visti può farlo per voi."
+      },
+      {
+        "q": "La notte nella baia di Ha Long si passa sulla nave?",
+        "a": "Sì. Dormite una notte in una cabina deluxe, con i pasti a bordo."
+      },
+      {
+        "q": "Il tour visita Ho Chi Minh City?",
+        "a": "Sì, con gite al delta del Mekong e ai tunnel di Cu Chi. Il nostro tour di 5 notti non va al sud."
+      },
+      {
+        "q": "Si trovano piatti indiani o vegetariani?",
+        "a": "Sì. Nelle grandi città ci sono ristoranti indiani e avvisiamo in anticipo la crociera della vostra dieta."
+      }
+    ]
+  },
+  "vietnam-tour-package-from-goa": {
+    "intro": "Questo tour più breve copre il nord e il centro del Vietnam in sei giorni. Visitate Hanoi e Ninh Binh, fate una crociera di un giorno nella baia di Ha Long, poi volate a Da Nang per Hoi An di sera e il Ponte d’Oro. Quattro pranzi e tutti i biglietti d’ingresso sono inclusi.",
+    "bestTime": "Da febbraio ad aprile è il periodo migliore per questo percorso, con poca pioggia sia a Hanoi sia a Da Nang. Da maggio ad agosto fa caldo ed è ideale per le spiagge vicino a Da Nang.",
+    "faqs": [
+      {
+        "q": "Meglio il tour del Vietnam di 5 o di 7 notti?",
+        "a": "Scegliete 5 notti per Hanoi, la baia di Ha Long e Da Nang. Scegliete 7 notti se volete anche una notte in crociera, Ho Chi Minh City e il delta del Mekong."
+      },
+      {
+        "q": "C’è una notte in crociera?",
+        "a": "No. Questo tour prevede una crociera di un giorno nella baia di Ha Long, con rientro in hotel."
+      },
+      {
+        "q": "Da quale aeroporto si riparte?",
+        "a": "Il tour finisce nella zona di Da Nang. Confermiamo con voi il miglior volo di ritorno prima della prenotazione."
+      },
+      {
+        "q": "Che tipo di hotel usate?",
+        "a": "Hotel a 3 stelle con colazione. Potete chiedere il passaggio a 4 stelle."
+      }
+    ]
+  },
+  "singapore-malaysia-tour-package": {
+    "intro": "Visitate Singapore e Kuala Lumpur in un solo viaggio.",
+    "bestTime": "Si può andare tutto l’anno. Da febbraio ad aprile è di solito il periodo più asciutto a Singapore. Nelle vacanze scolastiche di giugno e dicembre Universal Studios e Sentosa sono affollati: prenotate presto i biglietti.",
+    "faqs": []
+  },
+  "4N-5D-bangkok-tour-package": {
+    "intro": "Questo tour di Bangkok e Pattaya è adatto alle famiglie e a chi visita la Thailandia per la prima volta. Comprende un tour di Bangkok, una gita a Coral Island, Safari World con Marine Park e lo zoo di Sri Racha. Hotel, colazione, trasferimenti e biglietti sono nel prezzo.",
+    "bestTime": "Da novembre a febbraio è il periodo migliore, con meno caldo e poca pioggia. Aprile è molto caldo e a metà mese si tiene la festa dell’acqua di Songkran.",
+    "faqs": [
+      {
+        "q": "In cosa è diverso dal viaggio di 3 notti in Thailandia?",
+        "a": "Questo tour ha una notte in più e aggiunge Safari World e lo zoo di Sri Racha. Quello di 3 notti ha invece una cena in crociera e lo spettacolo Alcazar."
+      },
+      {
+        "q": "Safari World va bene per i bambini piccoli?",
+        "a": "Sì. Si attraversa lo zoo aperto in auto e poi si guardano gli spettacoli. C’è molto da vedere già dal veicolo."
+      },
+      {
+        "q": "Che cosa serve per entrare nei templi?",
+        "a": "Abiti che coprano spalle e ginocchia. All’interno si tolgono le scarpe."
+      },
+      {
+        "q": "Il pranzo è incluso?",
+        "a": "Sì, nei giorni di Coral Island e Safari World. La colazione è inclusa ogni giorno."
+      }
+    ]
+  },
+  "7N-8D-thailand-tour-package": {
+    "intro": "Questo tour della Thailandia unisce città e isole: Pattaya, Bangkok, Krabi e Phuket in otto giorni. Andate in motoscafo a Coral Island e a Phi Phi, con pranzo. Il volo da Bangkok a Krabi, i trasferimenti privati e la colazione sono inclusi.",
+    "bestTime": "Da novembre ad aprile è il periodo migliore per Krabi e Phuket, quando il mare delle Andamane è calmo. Da maggio a ottobre il mare mosso può far annullare la barca per Phi Phi, ma gli hotel costano meno.",
+    "faqs": [
+      {
+        "q": "Quante notti si passano in ogni luogo?",
+        "a": "Due a Pattaya, due a Bangkok, una a Krabi e due a Phuket, tutte in hotel a 3 stelle."
+      },
+      {
+        "q": "C’è tempo libero?",
+        "a": "Sì. Il giorno 4 a Bangkok è libero per lo shopping o il riposo."
+      },
+      {
+        "q": "Ai viaggiatori indiani serve un visto per la Thailandia?",
+        "a": "Le regole per i passaporti indiani sono cambiate più volte. Verifichiamo quella valida per la vostra data e vi aiutiamo con la carta d’arrivo online."
+      },
+      {
+        "q": "Possiamo saltare Krabi e restare di più a Phuket?",
+        "a": "Sì. Possiamo cambiare le notti prima della prenotazione."
+      }
+    ]
+  },
+  "3N-4D-thailand-tour-package": {
+    "intro": "Un viaggio breve e vivace in Thailandia: due notti a Pattaya e una a Bangkok, in hotel a 4 stelle. Comprende il motoscafo per Coral Island con pranzo indiano, il cabaret Alcazar, un tour di Bangkok e una cena in crociera sul Chao Phraya.",
+    "bestTime": "Da dicembre a febbraio le serate sono più piacevoli per la crociera. Settembre e ottobre sono i mesi più piovosi a Bangkok, con brevi allagamenti in alcune strade.",
+    "faqs": [
+      {
+        "q": "È il vostro viaggio più economico in Thailandia?",
+        "a": "Sì, è il più breve e il meno caro dei nostri tour in Thailandia."
+      },
+      {
+        "q": "Lo spettacolo Alcazar è adatto alle famiglie?",
+        "a": "È uno spettacolo con musica e costumi, e ci vanno anche le famiglie. Piace di più ai bambini più grandi."
+      },
+      {
+        "q": "Si trova cibo indiano?",
+        "a": "Sì. Il pranzo a Coral Island è un buffet indiano e a Pattaya ci sono molti ristoranti indiani."
+      },
+      {
+        "q": "A che ora dovrebbero essere i miei voli?",
+        "a": "Cercate di atterrare a Bangkok nel primo pomeriggio del giorno 1, perché andiamo a Pattaya lo stesso giorno."
+      }
+    ]
+  },
+  "8n-9d-turkey-tour-package": {
+    "intro": "Questo tour di nove giorni in Turchia va oltre Istanbul e la Cappadocia, fino alla costa mediterranea. Passate da Konya per raggiungere Antalya, salite su una funivia e visitate le terrazze bianche di Pamukkale. Due voli interni, trasferimenti privati e ingressi sono inclusi.",
+    "bestTime": "Da aprile a giugno e da settembre a ottobre è il periodo migliore, con clima mite in ogni regione. Luglio e agosto sono caldi ad Antalya e Pamukkale. A gennaio in Cappadocia c’è spesso la neve.",
+    "faqs": [
+      {
+        "q": "Il volo in mongolfiera è incluso?",
+        "a": "No. In Cappadocia è un extra facoltativo e dipende dal vento. Prenotatelo per la prima mattina, così avete una seconda possibilità."
+      },
+      {
+        "q": "Quale tour della Turchia scegliere?",
+        "a": "Questo, se volete Antalya e Pamukkale. Se avete sei giorni, il nostro tour più breve comprende Istanbul e la Cappadocia."
+      },
+      {
+        "q": "I viaggiatori indiani possono avere un e-visa per la Turchia?",
+        "a": "Solo a certe condizioni, per esempio con un visto valido per Stati Uniti, Regno Unito, Schengen o Irlanda. Gli altri chiedono un visto adesivo, e possiamo aiutarvi."
+      },
+      {
+        "q": "Quanto dura il viaggio dalla Cappadocia ad Antalya?",
+        "a": "Occupa quasi tutto il giorno 5, con una lunga sosta a Konya."
+      }
+    ]
+  },
+  "turkey-tour-package": {
+    "intro": "Questo tour di sei giorni in Turchia si concentra su due luoghi e dedica loro il giusto tempo. Passate tre notti a Istanbul e due in Cappadocia, in hotel a 4 stelle. Una crociera sul Bosforo, visite guidate, cene turche e voli di andata e ritorno tra le due mete sono inclusi.",
+    "bestTime": "Aprile, maggio, settembre e ottobre hanno il clima migliore e i voli in mongolfiera in Cappadocia sono più affidabili. In inverno Istanbul è piovosa, ma i prezzi sono più bassi.",
+    "faqs": [
+      {
+        "q": "Posso aggiungere un volo in mongolfiera in Cappadocia?",
+        "a": "Sì, con un supplemento. I voli partono all’alba e vengono annullati se il vento è troppo forte."
+      },
+      {
+        "q": "Quali luoghi di Istanbul si visitano?",
+        "a": "Il tour comprende i principali monumenti della città vecchia, e il giorno 2 prevede la crociera sul Bosforo e il Bazar delle Spezie."
+      },
+      {
+        "q": "Serve un’assicurazione di viaggio?",
+        "a": "Non è inclusa, ma la consigliamo. Potrebbe anche essere richiesta per il visto."
+      },
+      {
+        "q": "Come si arriva in Cappadocia?",
+        "a": "Con un breve volo interno da Istanbul, incluso all’andata e al ritorno."
+      }
+    ]
+  },
+  "dubai-tour-package": {
+    "intro": "In questo tour di Dubai le grandi attrazioni sono già pagate: il 124° piano del Burj Khalifa, un safari nel deserto con cena barbecue, una crociera in dhow, Aquaventure e le Lost Chambers. È inclusa una giornata intera ad Abu Dhabi. Dormite in un hotel a 4 stelle con colazione.",
+    "bestTime": "Da novembre a marzo è il periodo migliore, con giornate calde per deserto e spiaggia. Da giugno a settembre si superano spesso i 40°C, quindi molte attività si spostano al chiuso, ma gli hotel costano meno.",
+    "faqs": [
+      {
+        "q": "Potete occuparvi del visto per gli Emirati?",
+        "a": "Sì. Il visto non è nel prezzo e il nostro ufficio visti può richiederlo con copia del passaporto e foto."
+      },
+      {
+        "q": "Come ci si veste alla moschea Sheikh Zayed?",
+        "a": "Con abiti larghi che coprano braccia e gambe. Le donne coprono anche i capelli."
+      },
+      {
+        "q": "Il safari nel deserto è sicuro per i bambini?",
+        "a": "La guida sulle dune è sconsigliata a neonati, donne incinte e persone con problemi alla schiena. Possono raggiungere direttamente il campo su una strada normale."
+      },
+      {
+        "q": "Ci sono voli diretti da Goa a Dubai?",
+        "a": "In alcune stagioni sì. Verifichiamo le opzioni per le vostre date e vi facciamo un preventivo a parte."
+      }
+    ]
+  },
+  "5n-6d-hongkong-tour-package": {
+    "intro": "Questo tour di Hong Kong e Macao vi offre tre notti a Hong Kong e due a Macao. Comprende tour guidati di entrambe le città, un ingresso giornaliero a Ocean Park e i biglietti del traghetto. Anche colazione e trasferimenti aeroportuali sono inclusi.",
+    "bestTime": "Da ottobre a dicembre è il periodo migliore, con tempo asciutto e mite. Da giugno a settembre fa caldo umido e i tifoni a volte fermano i traghetti.",
+    "faqs": [
+      {
+        "q": "Disneyland è inclusa?",
+        "a": "No, questo pacchetto prevede Ocean Park. Possiamo sostituirlo con Hong Kong Disneyland o aggiungerla un altro giorno."
+      },
+      {
+        "q": "Ai viaggiatori indiani serve un visto?",
+        "a": "Chi ha il passaporto indiano deve di solito fare una registrazione online prima dell’arrivo a Hong Kong. Verifichiamo le regole attuali per Hong Kong e Macao."
+      },
+      {
+        "q": "Quanto dura il traghetto per Macao?",
+        "a": "Circa un’ora."
+      },
+      {
+        "q": "C’è tempo libero?",
+        "a": "Sì. Il giorno 1 a Hong Kong e il giorno 4 a Macao sono liberi."
+      }
+    ]
+  },
+  "baku-tour-package": {
+    "intro": "Visitate Baku e le montagne dell’Azerbaigian in una settimana.",
+    "bestTime": "Da aprile a giugno e da settembre a ottobre è il periodo migliore per Baku e le montagne. Andate da dicembre a marzo se volete la neve a Shahdag. Luglio e agosto sono caldi in città ma piacevoli a Gabala.",
+    "faqs": []
+  },
+  "cambodia-tour-package": {
+    "intro": "Questo tour unisce Laos e Cambogia in nove giorni. Assistete alla questua mattutina dei monaci a Luang Prabang, vi godete il fiume e le colline di Vang Vieng e concludete con l’alba ad Angkor Wat. Due voli regionali, hotel, colazione e trasferimenti privati sono inclusi.",
+    "bestTime": "Da novembre a febbraio è il periodo migliore, con mattine fresche e strade asciutte. Da marzo a maggio fa molto caldo intorno ad Angkor. Nella stagione verde, da giugno a ottobre, piove di solito nel pomeriggio.",
+    "faqs": [
+      {
+        "q": "Servono due visti?",
+        "a": "Sì, uno per il Laos e uno per la Cambogia. Entrambi offrono visti online o all’arrivo per molti passaporti, compreso quello indiano. Verifichiamo per le vostre date."
+      },
+      {
+        "q": "A che ora si parte per l’alba ad Angkor Wat?",
+        "a": "Di solito prima delle 5:00. La guida vi riporta poi per la colazione."
+      },
+      {
+        "q": "Come ci si comporta durante la questua?",
+        "a": "Restate in silenzio, tenete le distanze, vestitevi in modo sobrio e non usate il flash. La guida vi spiegherà tutto."
+      },
+      {
+        "q": "Dove inizia e finisce il tour?",
+        "a": "Inizia a Luang Prabang e finisce a Siem Reap, quindi si arriva in una città e si riparte dall’altra."
+      }
+    ]
+  },
+  "georgia-tour-package": {
+    "intro": "Questo tour della Georgia comprende Tbilisi, la regione vinicola della Cachezia, Borjomi, la città rupestre di Vardzia e le montagne di Gudauri e Kazbegi. Sette degustazioni di vino, una passeggiata a cavallo e una lezione di sci per principianti fanno parte del programma. Tutti i trasferimenti sono in auto privata.",
+    "bestTime": "Da maggio a ottobre è il periodo migliore per i vigneti e le strade di montagna, e la vendemmia è a settembre e ottobre. Per sciare a Gudauri, viaggiate tra fine dicembre e marzo.",
+    "faqs": [
+      {
+        "q": "Si può sciare in estate?",
+        "a": "No. La lezione di sci richiede la neve, quindi si svolge solo in inverno. Negli altri mesi chiedeteci quale attività a Gudauri può sostituirla."
+      },
+      {
+        "q": "La chiesa della Trinità di Gergeti è inclusa?",
+        "a": "Sì, la visitate nel giorno di Kazbegi. Dopo forti nevicate la strada può chiudere."
+      },
+      {
+        "q": "Il viaggio va bene se non bevo vino?",
+        "a": "Sì. La giornata in Cachezia comprende anche città antiche, monasteri e panorami, e le cantine di solito offrono succhi."
+      },
+      {
+        "q": "Ai viaggiatori indiani serve un visto?",
+        "a": "La maggior parte richiede un e-visa. Alcuni titolari di visti o permessi di soggiorno di lunga durata non ne hanno bisogno. Verifichiamo il vostro caso."
+      }
+    ]
+  },
+  "japan-tour-package": {
+    "intro": "Questo tour del Giappone vi offre tre notti a Tokyo e quattro a Osaka. Comprende il treno ad alta velocità tra le due, una giornata al Monte Fuji e Hakone, una giornata intera a Kyoto e Nara e un tour a piedi di Osaka. Gli hotel sono deluxe, con colazione.",
+    "bestTime": "Da fine marzo a inizio aprile è la stagione dei ciliegi in fiore, e a novembre ci sono le foglie rosse d’autunno. Entrambi i periodi sono affollati: prenotate da tre a quattro mesi prima. Maggio e ottobre sono piacevoli e meno affollati.",
+    "faqs": [
+      {
+        "q": "Si vedrà bene il Monte Fuji?",
+        "a": "Dipende dal tempo. Le mattine d’inverno sono di solito le più limpide, mentre l’estate è spesso nuvolosa."
+      },
+      {
+        "q": "Ai viaggiatori indiani serve un visto per il Giappone?",
+        "a": "Sì. Richiedetelo almeno un mese prima del viaggio. Il nostro ufficio visti può preparare i documenti."
+      },
+      {
+        "q": "È facile trovare cibo vegetariano?",
+        "a": "Serve un po’ di organizzazione, perché molti piatti usano brodo di pesce. Vi diamo un elenco di ristoranti indiani e vegetariani vicino ai vostri hotel."
+      },
+      {
+        "q": "Avete anche una crociera in Giappone?",
+        "a": "Sì. Abbiamo una crociera separata da Tokyo, da 7 o da 11 notti."
+      }
+    ]
+  },
+  "kazakhstan-almaty-explorer": {
+    "intro": "Questo tour del Kazakistan è una breve vacanza ad Almaty, città ai piedi di montagne innevate. Salite in cabinovia a Shymbulak e in funivia a Kok Tobe, e visitate il Bazar Verde e una fabbrica di cioccolato. Trasferimenti privati e colazione sono inclusi.",
+    "bestTime": "Da giugno a settembre è il periodo migliore per le passeggiate in montagna e i laghi. Da dicembre a marzo è la stagione sciistica a Shymbulak. Aprile, maggio e ottobre sono miti e tranquilli.",
+    "faqs": [
+      {
+        "q": "Agli indiani serve un visto per il Kazakistan?",
+        "a": "Chi ha il passaporto indiano può entrare senza visto per brevi soggiorni. Confermiamo il limite attuale prima della prenotazione."
+      },
+      {
+        "q": "Possiamo vedere il canyon di Charyn?",
+        "a": "Non è in questo itinerario, ma possiamo aggiungerlo come gita di un giorno da Almaty."
+      },
+      {
+        "q": "Fa molto freddo in inverno?",
+        "a": "Sì. Da dicembre a febbraio la temperatura resta spesso sotto zero: portate una vera giacca invernale e stivali."
+      },
+      {
+        "q": "I principianti possono sciare a Shymbulak?",
+        "a": "Sì. Potete noleggiare l’attrezzatura e prenotare una lezione sul posto, con un costo extra."
+      }
+    ]
+  },
+  "nepal-tour-package": {
+    "intro": "Questo tour del Nepal comprende i templi di Kathmandu, un safari in jeep nel parco nazionale di Chitwan e i laghi e le vedute sulle montagne di Pokhara. Guida in inglese, hotel e colazione ogni giorno sono inclusi. Assistete anche a uno spettacolo culturale Tharu.",
+    "bestTime": "Ottobre e novembre offrono la vista più limpida sulle montagne, seguiti da marzo e aprile. Durante il monsone, da giugno a settembre, le nuvole coprono le cime e le strade di montagna possono essere bloccate.",
+    "faqs": [
+      {
+        "q": "Agli indiani serve un visto o un passaporto per il Nepal?",
+        "a": "Ai cittadini indiani non serve il visto. Se viaggiate in aereo, portate il passaporto o la tessera elettorale."
+      },
+      {
+        "q": "Si può vedere l’Everest?",
+        "a": "Non dai luoghi di questo percorso. Possiamo aggiungere un volo panoramico sull’Everest al mattino presto da Kathmandu."
+      },
+      {
+        "q": "Quali animali vivono a Chitwan?",
+        "a": "Rinoceronti indiani, cervi, coccodrilli e molti uccelli. Ci sono anche le tigri, ma si vedono di rado."
+      },
+      {
+        "q": "Si possono usare rupie indiane in Nepal?",
+        "a": "Sì, nella maggior parte dei luoghi turistici, ma le banconote più grandi possono essere rifiutate. Portate banconote da 100 rupie e un po’ di valuta nepalese."
+      }
+    ]
+  }
+}

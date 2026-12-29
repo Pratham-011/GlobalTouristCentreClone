@@ -1,7 +1,11 @@
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import { SITE_URL } from "@/lib/site";
 import { dayTrips, domesticTrips, internationalTrips } from "./destinations";
-import { TOUR_CONTENT } from "./tour-content";
+import { TOUR_CONTENT, type TourContent } from "./tour-content";
+import de from "./tour-content/de.json";
+import fr from "./tour-content/fr.json";
+import it from "./tour-content/it.json";
+import ru from "./tour-content/ru.json";
 import {
   CITY_NAMES,
   EXCLUSION_LABELS,
@@ -12,6 +16,15 @@ import {
 import { getTourCategory, getTourHref } from "./tour-links";
 
 /* Runs on the server only. Client components receive the result as props. */
+
+type TranslatedText = Pick<TourContent, "intro" | "bestTime" | "faqs">;
+
+const TRANSLATED_TEXT: Record<string, Record<string, TranslatedText>> = {
+  de,
+  fr,
+  it,
+  ru,
+};
 
 export type RelatedTour = {
   slug: string;
@@ -127,19 +140,20 @@ export function getTourExtras(slug: string, locale: string): TourExtras {
   const content = TOUR_CONTENT[slug];
   const language = locale as TourLocale;
   const isEnglish = locale === "en";
+  const pageText = isEnglish ? content : TRANSLATED_TEXT[locale]?.[slug];
   const written = getTourData(slug, locale)?.exclusions as
     | { title: string; description: string }[]
     | undefined;
 
   return {
     text: getTourText(locale),
-    intro: isEnglish ? content.intro : null,
+    intro: pageText?.intro ?? null,
     facts: getFacts(slug, language),
     exclusions: written?.length
       ? written.map((item) => `${item.title}: ${item.description}`)
       : content.exclusions.map((key) => EXCLUSION_LABELS[key][language]),
-    bestTime: isEnglish ? content.bestTime : null,
-    faqs: isEnglish ? content.faqs : [],
+    bestTime: pageText?.bestTime ?? null,
+    faqs: pageText?.faqs ?? [],
     related: getRelatedTours(content.related, locale),
     visaHref:
       getTourCategory(slug) === "international"
