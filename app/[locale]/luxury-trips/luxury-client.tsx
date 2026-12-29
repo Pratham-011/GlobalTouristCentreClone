@@ -49,7 +49,7 @@ const luxuryDestinations = [
     alt: "Ornate red-domed Mysore Palace architecture against a dramatic sky, Karnataka South India",
   },
   {
-    slug:"mahraja-train-tour-package",
+    slug:"maharaja-train-tour-package",
     image:"/assets/Luxury/Maharaja/hero.webp",
     alt: "Woman in traditional saree boarding the luxury Maharajas' Express train at an Indian railway platform"
   }
@@ -219,7 +219,7 @@ export default function LuxuryDestinationsPage() {
                     </p>
 
                     {/* CTA */}
-                    <Link href={`/${locale}/luxury-trips/${item.slug}`}>
+                    <Link href={`/${locale}/luxury-trips/${item.slug}/`}>
                       <button
                         className="
                     w-full group/btn relative

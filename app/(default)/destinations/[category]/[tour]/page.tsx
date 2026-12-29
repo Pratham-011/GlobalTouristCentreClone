@@ -6,6 +6,14 @@ import TourClient from "./tour-detail-client";
 
 import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import { getTranslations } from "@/lib/i18n/getTranslations";
+import {
+  getFaqSchema,
+  getTourExtras,
+  getTourSchema,
+} from "@/lib/data/tour-extras";
+import { MERGED_TOURS } from "@/lib/data/tour-links";
+import { ogImage } from "@/lib/seo/og-image";
+import { JsonLd } from "@/components/seo/json-ld";
 import type { TripId } from "@/lib/i18n/translations/index";
 
 
@@ -33,6 +41,8 @@ export function generateStaticParams() {
   for (const locale of LOCALES) {
     for (const [category, tours] of Object.entries(TOUR_CATEGORIES)) {
       for (const tour of tours) {
+        // Merged into a country page, so there is no tour page in English
+        if (MERGED_TOURS[tour]) continue;
         params.push({ locale, category, tour });
       }
     }
@@ -63,7 +73,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = data.title;
   const description = data.description;
 
-  const image = t.tourData?.[tour]?.page?.hero?.backgroundImage;
+  const image = ogImage(t.tourData?.[tour]?.page?.hero?.backgroundImage);
   const canonical = `https://globaltouristcentre.com/destinations/${category}/${tour}/`;
 
 
@@ -85,7 +95,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title: title,
       description: description,
-      images: [image],
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
       siteName: t.metadata.brandname,
       type: "website",
       url: canonical,
@@ -123,7 +133,17 @@ export default function TourDetailPage({ params }: PageProps) {
 
   /* 2️⃣ Validate tour belongs to category */
   if (!(validTours as readonly string[]).includes(tour)) notFound();
+  if (MERGED_TOURS[tour]) notFound();
 
   /* 3️⃣ Render client */
-  return <TourClient tourId={tour as TripId} />;
+  const heroImage = getTranslations("en").tourData[tour].page.hero.backgroundImage;
+  const extras = getTourExtras(tour, "en");
+
+  return (
+    <>
+      <JsonLd data={getTourSchema(tour, "en", ogImage(heroImage))} />
+      <JsonLd data={getFaqSchema(extras.faqs)} />
+      <TourClient tourId={tour as TripId} extras={extras} />
+    </>
+  );
 }

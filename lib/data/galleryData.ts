@@ -830,7 +830,7 @@ export const galleryData: Record<string, any> = {
       },
     ],
   },
-  "dudhsagar-waterfal-excursion": {
+  "dudhsagar-waterfall-excursion": {
     gallery: [
       {
         title: "Dudhsagar Falls",
@@ -1401,7 +1401,7 @@ export const galleryData: Record<string, any> = {
       },
     ],
   },
-  "south-goa-day-exursion": {
+  "south-goa-day-excursion": {
     gallery: [
       {
         title: "Palolem Beach",

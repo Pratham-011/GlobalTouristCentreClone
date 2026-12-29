@@ -1,6 +1,7 @@
 // @ts-nocheck
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 import { getDestinationBySlug } from "../get-destination";
@@ -145,7 +146,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const image = `/assets/hero/${data.heroImageQuery}`;
+  const image = ogImage(`/assets/hero/${data.heroImageQuery}.webp`);
   const canonical = `https://globaltouristcentre.com/destinations/${category}/`;
 
 

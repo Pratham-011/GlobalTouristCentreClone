@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "seo:files": "node scripts/generate-seo-files.js",
+    "prebuild": "npm run seo:files",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",

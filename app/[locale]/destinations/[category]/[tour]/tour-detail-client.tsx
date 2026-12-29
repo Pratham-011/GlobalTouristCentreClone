@@ -20,9 +20,18 @@ import type {
 import { TourVisualJourney } from "@/components/tours/tour-visual-journey";
 import { TourInclusions } from "@/components/tours/tour-inclusions";
 import { HorizontalLeadForm } from "@/components/tours/horizontal-lead-form";
+import {
+  RelatedTours,
+  TourBestTime,
+  TourExclusions,
+  TourFaq,
+  TourOverview,
+} from "@/components/tours/tour-extras";
+import type { TourExtras } from "@/lib/data/tour-extras";
 
 type TourClientProps = {
   tourId: TripId;
+  extras: TourExtras;
 };
 
 /** True when a tour ships a pricing block (Indian and/or international fare). */
@@ -52,7 +61,7 @@ function isSplitItinerary(itinerary: unknown): itinerary is ItineraryTracks {
   );
 }
 
-export default function TourClient({ tourId }: TourClientProps) {
+export default function TourClient({ tourId, extras }: TourClientProps) {
   const { t } = useI18n();
 
   const data = t.tourData?.[tourId];
@@ -102,6 +111,8 @@ export default function TourClient({ tourId }: TourClientProps) {
         meta={meta}
       />
 
+      <TourOverview intro={extras.intro} facts={extras.facts} />
+
       <TourCtaBar
         tourName={toTitleCase(tourId.replace(/-/g, " "))}
         phoneNumber={cta?.contact?.phone}
@@ -138,11 +149,23 @@ export default function TourClient({ tourId }: TourClientProps) {
         <TourItinerary items={flatItinerary} />
       )}
 
+      {inclusions?.length > 0 && <TourInclusions items={inclusions} />}
+
+      <TourExclusions
+        text={extras.text}
+        exclusions={extras.exclusions}
+        visaHref={extras.visaHref}
+      />
+
+      <TourBestTime text={extras.text} bestTime={extras.bestTime} />
+
       {gallery?.length > 0 && (
         <TourVisualJourney items={gallerydata} gallery={gallery} />
       )}
 
-      {inclusions?.length > 0 && <TourInclusions items={inclusions} />}
+      <TourFaq text={extras.text} faqs={extras.faqs} />
+
+      <RelatedTours title={extras.text.related} tours={extras.related} />
     </main>
   );
 }

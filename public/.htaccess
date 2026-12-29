@@ -1,8 +1,53 @@
+# Written by scripts/generate-seo-files.js. Edit scripts/redirects.js instead.
 ErrorDocument 404 /custom-404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteRule ^((?:fr|it|de|ru)/)?destinations/domestic/wondrous-wildernest-tour-package/?$ https://%{HTTP_HOST}/$1destinations/domestic/goa-honeymoon-package/ [R=301,L]
+  RewriteRule ^destinations/domestic/wondrous-wildernest-tour-package/?$ https://%{HTTP_HOST}/destinations/domestic/goa-honeymoon-package/ [R=301,L]
+  RewriteRule ^destinations/international/vitnam-tour-package-from-goa/?$ https://%{HTTP_HOST}/destinations/international/vietnam-tour-package-from-goa/ [R=301,L]
+  RewriteRule ^destinations/international/7n-8d-vietam-tour-package/?$ https://%{HTTP_HOST}/destinations/international/7n-8d-vietnam-tour-package/ [R=301,L]
+  RewriteRule ^destinations/international/combodia-tour-package/?$ https://%{HTTP_HOST}/destinations/international/cambodia-tour-package/ [R=301,L]
+  RewriteRule ^destinations/international/phuket-krabi-tour-package/?$ https://%{HTTP_HOST}/destinations/international/ [R=301,L]
+  RewriteRule ^destinations/day-trips/hampi-day-excursions/?$ https://%{HTTP_HOST}/destinations/domestic/hampi-badami-tour-package/ [R=301,L]
+  RewriteRule ^destinations/day-trips/delhi-agra-1n-2d-trip-package/?$ https://%{HTTP_HOST}/destinations/domestic/delhi-agra-1n-2d-trip-package/ [R=301,L]
+  RewriteRule ^destinations/day-trips/aurangabad-day-excursions/?$ https://%{HTTP_HOST}/destinations/domestic/aurangabad-day-excursions/ [R=301,L]
+  RewriteRule ^destinations/day-trips/1n-2d-shimoga-trip-package/?$ https://%{HTTP_HOST}/destinations/domestic/1n-2d-shimoga-trip-package/ [R=301,L]
+  RewriteRule ^destinations/day-trips/dudhsagar-waterfal-excursion/?$ https://%{HTTP_HOST}/destinations/day-trips/dudhsagar-waterfall-excursion/ [R=301,L]
+  RewriteRule ^destinations/day-trips/south-goa-day-exursion/?$ https://%{HTTP_HOST}/destinations/day-trips/south-goa-day-excursion/ [R=301,L]
+  RewriteRule ^services/domestice-and-international-trips/?$ https://%{HTTP_HOST}/services/domestic-and-international-trips/ [R=301,L]
+  RewriteRule ^luxury-trips/mahraja-train-tour-package/?$ https://%{HTTP_HOST}/luxury-trips/maharaja-train-tour-package/ [R=301,L]
+  RewriteRule ^cruises/international/japan-cruise-11-nights-12-days/?$ https://%{HTTP_HOST}/cruises/international/japan-cruise/ [R=301,L]
+  RewriteRule ^cruises/international/japan-korea-cruise-7-nights-8-days/?$ https://%{HTTP_HOST}/cruises/international/japan-cruise/ [R=301,L]
+  RewriteRule ^destinations/day-trips/goa-sightseeing-tour/?$ https://%{HTTP_HOST}/destinations/day-trips/ [R=301,L]
+  RewriteRule ^destinations/international/singapore-malaysia-tour-package/?$ https://%{HTTP_HOST}/singapore-malaysia-tour-packages/ [R=301,L]
+  RewriteRule ^destinations/international/singapore-tour-package/?$ https://%{HTTP_HOST}/singapore-malaysia-tour-packages/ [R=301,L]
+  RewriteRule ^destinations/international/baku-tour-package/?$ https://%{HTTP_HOST}/azerbaijan-tour-packages/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package/?$ https://%{HTTP_HOST}/$1/destinations/domestic/goa-honeymoon-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/international/vitnam-tour-package-from-goa/?$ https://%{HTTP_HOST}/$1/destinations/international/vietnam-tour-package-from-goa/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/international/7n-8d-vietam-tour-package/?$ https://%{HTTP_HOST}/$1/destinations/international/7n-8d-vietnam-tour-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/international/combodia-tour-package/?$ https://%{HTTP_HOST}/$1/destinations/international/cambodia-tour-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/international/phuket-krabi-tour-package/?$ https://%{HTTP_HOST}/$1/destinations/international/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/hampi-day-excursions/?$ https://%{HTTP_HOST}/$1/destinations/domestic/hampi-badami-tour-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/delhi-agra-1n-2d-trip-package/?$ https://%{HTTP_HOST}/$1/destinations/domestic/delhi-agra-1n-2d-trip-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/aurangabad-day-excursions/?$ https://%{HTTP_HOST}/$1/destinations/domestic/aurangabad-day-excursions/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/1n-2d-shimoga-trip-package/?$ https://%{HTTP_HOST}/$1/destinations/domestic/1n-2d-shimoga-trip-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/dudhsagar-waterfal-excursion/?$ https://%{HTTP_HOST}/$1/destinations/day-trips/dudhsagar-waterfall-excursion/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/south-goa-day-exursion/?$ https://%{HTTP_HOST}/$1/destinations/day-trips/south-goa-day-excursion/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/services/domestice-and-international-trips/?$ https://%{HTTP_HOST}/$1/services/domestic-and-international-trips/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/luxury-trips/mahraja-train-tour-package/?$ https://%{HTTP_HOST}/$1/luxury-trips/maharaja-train-tour-package/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/cruises/international/japan-cruise-11-nights-12-days/?$ https://%{HTTP_HOST}/$1/cruises/international/japan-cruise/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/cruises/international/japan-korea-cruise-7-nights-8-days/?$ https://%{HTTP_HOST}/$1/cruises/international/japan-cruise/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/day-trips/goa-sightseeing-tour/?$ https://%{HTTP_HOST}/$1/destinations/day-trips/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/international/singapore-tour-package/?$ https://%{HTTP_HOST}/$1/destinations/international/singapore-malaysia-tour-package/ [R=301,L]
+  RewriteRule ^destinations/luxury(/.*)?$ https://%{HTTP_HOST}/luxury-trips/ [R=301,L]
+  RewriteRule ^(fr|it|de|ru)/destinations/luxury(/.*)?$ https://%{HTTP_HOST}/$1/luxury-trips/ [R=301,L]
+  RewriteRule ^en/?$ https://%{HTTP_HOST}/ [R=301,L]
+  RewriteRule ^en/(.+?)/?$ https://%{HTTP_HOST}/$1/ [R=301,L]
+
+  # Every page URL ends with a slash
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^(.+[^/])$ https://%{HTTP_HOST}/$1/ [R=301,L]
+
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 </IfModule>

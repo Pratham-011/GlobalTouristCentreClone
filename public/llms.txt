@@ -18,7 +18,7 @@
 ## Services
 
 - [All services](https://globaltouristcentre.com/services/): Overview of travel services
-- [Domestic and international trips](https://globaltouristcentre.com/services/domestice-and-international-trips/): Planned trips in India and abroad
+- [Domestic and international trips](https://globaltouristcentre.com/services/domestic-and-international-trips/): Planned trips in India and abroad
 - [Customized tour packages](https://globaltouristcentre.com/services/customize-tour-package/): Itineraries built around the traveller
 - [Customized group tours](https://globaltouristcentre.com/services/customized-group-tours/): Tours for groups
 - [Visa agent in Goa](https://globaltouristcentre.com/services/visa-agent-in-goa/): Visa assistance
@@ -29,14 +29,14 @@
 
 - [All day trips](https://globaltouristcentre.com/destinations/day-trips/): One-day tours, mostly from Goa
 - [Dandeli Elephant Safari](https://globaltouristcentre.com/destinations/day-trips/dandeli-elephant-day-excursion/): 1 Day. Thrilling wildlife adventure featuring elephant safaris, white water rafting, and jungle exploration in the lush landscapes of Dandeli.
-- [Dudhsagar Waterfall & Spice Plantation](https://globaltouristcentre.com/destinations/day-trips/dudhsagar-waterfal-excursion/): 1 Day. Experience the majestic Dudhsagar Falls with jeep safari through Bhagwan Mahaveer Sanctuary followed by authentic Goan lunch at a spice plantation.
+- [Dudhsagar Waterfall & Spice Plantation](https://globaltouristcentre.com/destinations/day-trips/dudhsagar-waterfall-excursion/): 1 Day. Experience the majestic Dudhsagar Falls with jeep safari through Bhagwan Mahaveer Sanctuary followed by authentic Goan lunch at a spice plantation.
 - [Gokarna Murdeshwar Trip](https://globaltouristcentre.com/destinations/day-trips/gokarna-murdeshwar-day-excursion/): 1 Day. Spiritual journey visiting ancient Mahabaleshwar Temple in Gokarna and the magnificent Murdeshwar Temple with its towering Shiva statue.
 - [Luxury Yacht Dusk to Dine Experience](https://globaltouristcentre.com/destinations/day-trips/luxury-yacht-day-tour-goa/): 4 PM / 10 PM. Enjoy an exclusive evening yacht experience with infinity pool access, live DJ, gourmet barbeque or sushi, premium drinks, full-course meals, and desserts.
 - [Mumbai in a Day Trip](https://globaltouristcentre.com/destinations/day-trips/mumbai-one-day-excursion/): 1 Day. Comprehensive Mumbai tour covering iconic landmarks including Gateway of India, Dharavi Slum, Dhobi Ghat, and overnight train return to Goa.
 - [Netravali Day Trip](https://globaltouristcentre.com/destinations/day-trips/netravali-wildlife-day-excursion/): 1 Day. Explore Netravali's mystical Bubbling Lake, trek to pristine waterfalls, and discover rich biodiversity in this untouched wildlife sanctuary.
 - [North Goa – Portuguese Goa](https://globaltouristcentre.com/destinations/day-trips/north-goa-day-excursion/): Full Day. Explore Calangute, Baga, and Anjuna beaches, Fort Aguada, Portuguese-era churches, and Vagator viewpoint on a full-day private tour.
 - [Palolem Cola Full-Day Tour](https://globaltouristcentre.com/destinations/day-trips/south-goa-1-day-trip-package/): Full Day. Experience island hopping, dolphin watching, Butterfly Beach, kayaking in Cola's Blue Lagoon, Agonda Beach, and Cabo de Rama Fort on a full-day private tour.
-- [South Goa Coastal Adventure](https://globaltouristcentre.com/destinations/day-trips/south-goa-day-exursion/): 1 Day. Discover Palolem, Butterfly Beach, Cola Blue Lagoon kayaking, Cabo de Rama Fort, Galgibaga Turtle Beach, and a stunning sunset at Talpona.
+- [South Goa Coastal Adventure](https://globaltouristcentre.com/destinations/day-trips/south-goa-day-excursion/): 1 Day. Discover Palolem, Butterfly Beach, Cola Blue Lagoon kayaking, Cabo de Rama Fort, Galgibaga Turtle Beach, and a stunning sunset at Talpona.
 - [South Goa Cultural Tour](https://globaltouristcentre.com/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package/): Full Day. Immerse yourself in Old Goa's UNESCO churches, Shanta Durga and Mangeshi temples, Miramar Beach, Dona Paula viewpoint, and Panjim market.
 
 ## Domestic tours (India)
@@ -73,14 +73,14 @@
 ## International tours
 
 - [All international tours](https://globaltouristcentre.com/destinations/international/): Tour packages outside India
-- [Azerbaijan - Baku Discovery](https://globaltouristcentre.com/destinations/international/baku-tour-package/): 6 Nights / 7 Days. Discover ancient history and modern architecture in Azerbaijan. Visit Baku, Gabala, Sheki, and Quba with cable car rides and UNESCO heritage sites.
+- [Azerbaijan - Baku Discovery](https://globaltouristcentre.com/azerbaijan-tour-packages/): 6 Nights / 7 Days. Discover ancient history and modern architecture in Azerbaijan. Visit Baku, Gabala, Sheki, and Quba with cable car rides and UNESCO heritage sites.
 - [Bali Luxury Getaway](https://globaltouristcentre.com/destinations/international/bali-tour-package/): 4 Nights / 5 Days. Unwind in Bali's tropical paradise with beaches, rice terraces, temples, and spa retreats. Includes water sports, Bali swing, and Nusa Penida island tour.
 - [Bangkok & Pattaya Experience](https://globaltouristcentre.com/destinations/international/3N-4D-thailand-tour-package/): 3 Nights / 4 Days. Experience the vibrant nightlife, beautiful islands, and rich cultural heritage of Thailand with a curated journey covering Pattaya and Bangkok, including Coral Island, Alcazar Show, and a Chao Phraya dinner cruise.
 - [Beautiful Nepal](https://globaltouristcentre.com/destinations/international/nepal-tour-package/): 6 Nights / 7 Days. Experience the best of Nepal with visits to Kathmandu, Chitwan National Park, and Pokhara. Includes jungle safari, cultural sites, and Himalayan views.
 - [Best of Vietnam](https://globaltouristcentre.com/destinations/international/vietnam-tour-package-from-goa/): 5 Nights / 6 Days. Discover the highlights of Vietnam including Hanoi, Halong Bay, Da Nang, and Hoi An. Perfect for those with limited time wanting to experience Vietnam's beauty.
 - [Bhutan – Land of Happiness](https://globaltouristcentre.com/destinations/international/7n-8d-bhutan-tour-package/): 7 Nights / 8 Days. Explore the mystical kingdom of Bhutan with visits to Thimphu, Punakha, and Paro. Includes the iconic hike to Tiger's Nest Monastery and cultural experiences.
 - [Cambodia & Laos Discovery](https://globaltouristcentre.com/destinations/international/cambodia-tour-package/): 8 Nights / 9 Days. Explore ancient temples and lush landscapes across two incredible Southeast Asian nations. Includes Angkor Wat sunrise and cultural experiences.
-- [Classic Singapore and Malaysia](https://globaltouristcentre.com/destinations/international/singapore-malaysia-tour-package/): 6 Nights / 7 Days. Twin-city experience with modern marvels, cultural diversity, and tropical beauty. Includes Sentosa Island, Universal Studios, and Kuala Lumpur highlights.
+- [Classic Singapore and Malaysia](https://globaltouristcentre.com/singapore-malaysia-tour-packages/): 6 Nights / 7 Days. Twin-city experience with modern marvels, cultural diversity, and tropical beauty. Includes Sentosa Island, Universal Studios, and Kuala Lumpur highlights.
 - [Dubai - Luxury Escape](https://globaltouristcentre.com/destinations/international/dubai-tour-package/): 5 Nights / 6 Days. Experience Dubai's modern marvels with dhow cruise, desert safari, Burj Khalifa, Dubai Aquarium, and thrilling waterpark adventures.
 - [Georgia - Caucasus Adventure](https://globaltouristcentre.com/destinations/international/georgia-tour-package/): 7 Nights / 8 Days. Discover ancient churches, wine country, and mountain landscapes in the Caucasus. Includes wine tasting, horseback riding, and ski lessons.
 - [Glimpse of Turkey](https://globaltouristcentre.com/destinations/international/turkey-tour-package/): 5 Nights / 6 Days. Comprehensive Turkey tour covering Istanbul, Cappadocia, Antalya, and the stunning Pamukkale terraces. Rich history and diverse landscapes.
@@ -92,9 +92,7 @@
 - [Thailand - Bangkok & Pattaya Special](https://globaltouristcentre.com/destinations/international/4N-5D-bangkok-tour-package/): 4 Nights / 5 Days. Bangkok & Pattaya trip with Sri Racha Zoo, Coral Island, and Safari World. Perfect short getaway with beaches, temples, and entertainment.
 - [Turkey - Istanbul & Cappadocia](https://globaltouristcentre.com/destinations/international/8n-9d-turkey-tour-package/): 8 Nights / 9 Days. Explore Istanbul's historic sites and Cappadocia's unique landscapes. Includes Hagia Sophia, Blue Mosque, and underground cities.
 - [Wonders of Vietnam](https://globaltouristcentre.com/destinations/international/7n-8d-vietnam-tour-package/): 7 Nights / 8 Days. Comprehensive Vietnam tour covering Hanoi, Halong Bay, Da Nang, Hoi An, and Ho Chi Minh City. Experience cultural highlights, scenic cruises, and historic sites.
-- [Singapore and Malaysia tour packages](https://globaltouristcentre.com/singapore-malaysia-tour-packages/): Package overview
-- [Vietnam tour packages](https://globaltouristcentre.com/vietnam-tour-packages/): Package overview
-- [Azerbaijan tour packages](https://globaltouristcentre.com/azerbaijan-tour-packages/): Package overview
+- [Vietnam tour packages](https://globaltouristcentre.com/vietnam-tour-packages/): Compares the 5-night and 7-night Vietnam tours
 
 ## Cruises
 
@@ -102,8 +100,7 @@
 - [Domestic cruises](https://globaltouristcentre.com/cruises/domestic/): Cruises in India
 - [International cruises](https://globaltouristcentre.com/cruises/international/): Cruises outside India
 - [Cordelia Cruise Packages](https://globaltouristcentre.com/cruises/domestic/cordelia-cruise-package/): 2 to 10 nights. Sailings along India's west and east coasts, with meals and entertainment included.
-- [Japan Cruise](https://globaltouristcentre.com/cruises/international/japan-cruise-11-nights-12-days/): 11 Nights / 12 Days. Round trip from Tokyo (Yokohama) on Diamond Princess, 16 to 27 March 2027, with stops in Japan and South Korea.
-- [Japan & Korea Cruise](https://globaltouristcentre.com/cruises/international/japan-korea-cruise-7-nights-8-days/): 7 Nights / 8 Days. Round trip from Tokyo on Sapphire Princess, 28 August to 4 September 2027, with stops at Toba, Kochi, Jeju and Kagoshima.
+- [Japan Cruise from Tokyo](https://globaltouristcentre.com/cruises/international/japan-cruise/): Two sailings from Tokyo. 7 Nights / 8 Days on Sapphire Princess, 28 August to 4 September 2027, with stops at Toba, Kochi, Jeju and Kagoshima. 11 Nights / 12 Days on Diamond Princess, 16 to 27 March 2027, with stops in Japan and South Korea.
 
 ## Luxury trips
 
@@ -113,7 +110,7 @@
 - [Golden Triangle luxury](https://globaltouristcentre.com/luxury-trips/golden-triangle-luxury/): Delhi, Agra and Jaipur with heritage palace stays
 - [Mumbai luxury](https://globaltouristcentre.com/luxury-trips/mumbai-luxury/): 5-star hotels, private chauffeur and city tours
 - [Rajasthan luxury](https://globaltouristcentre.com/luxury-trips/rajasthan-luxury/): Palace and heritage hotel stays with private guides
-- [Maharaja Express train](https://globaltouristcentre.com/luxury-trips/mahraja-train-tour-package/): Luxury train tour including the Taj Mahal and a Ranthambore safari
+- [Maharaja Express train](https://globaltouristcentre.com/luxury-trips/maharaja-train-tour-package/): Luxury train tour including the Taj Mahal and a Ranthambore safari
 
 ## Optional
 
@@ -121,5 +118,7 @@
 - [Andaman guide](https://globaltouristcentre.com/blog/andaman/): Blog article
 - [Kerala guide](https://globaltouristcentre.com/blog/kerala/): Blog article
 - [Colonial heritage of Goa and India](https://globaltouristcentre.com/blog/colonial-heritage-of-goa-and-india/): Blog article
+- [A day in South Goa](https://globaltouristcentre.com/blog/a-day-in-south-goa/): Blog article
+- [Goa packing list for women](https://globaltouristcentre.com/blog/goa-packing-list-for-women/): Blog article
 - [Terms and conditions](https://globaltouristcentre.com/legal/terms-and-conditions/): Booking terms
 - [Privacy policy](https://globaltouristcentre.com/legal/privacy-policy/): How personal data is handled

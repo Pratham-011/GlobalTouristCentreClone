@@ -54,9 +54,6 @@ const faqs = [
   },
 ];
 
-const keywords =
-  "South Goa day trip, Things to do in South Goa, South Goa trip plan for 4 day, South Goa one day trip, South Goa trip plan for 3 day, day South Goa trip, 2 day trip in south goa, 2 days trip to south goa, 3 days trip to south goa, 4 day south goa trip planner, day trip to south goa, day trips from south goa, south goa sightseeing package by car, south goa sightseeing package by bus, south goa tour package, north goa sightseeing, top 10 places to visit in south goa, south goa beaches, north goa tour, north goa tour package, south goa day tour, south goa day trip itinerary, south goa day tour package, south goa day chart, south goa 3 days itinerary, south goa one day tour package, south goa 2 days itinerary, south goa one day itinerary, south goa 4 days itinerary, south goa airport name, south goa airport, south goa airbnb, south goa nearest airport, south goa to dudhsagar distance, south goa beaches name";
-
 export function SouthGoaDayBlogContent({ basePath = "" }: { basePath?: string }) {
   return (
     <article className="py-12">
@@ -189,9 +186,8 @@ export function SouthGoaDayBlogContent({ basePath = "" }: { basePath?: string })
           </div>
         </section>
 
-        <p className="sr-only">{keywords}</p>
         <div className="border-t pt-8">
-          <Link href={`${basePath}/contact-us`} className="inline-flex rounded-lg bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-700">
+          <Link href={`${basePath}/contact-us/`} className="inline-flex rounded-lg bg-teal-600 px-5 py-3 font-semibold text-white hover:bg-teal-700">
             Plan your South Goa trip
           </Link>
         </div>

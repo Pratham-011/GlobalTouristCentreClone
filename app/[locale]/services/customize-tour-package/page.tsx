@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import CustomizeTripPackagePage from "./customizedtripclient";
 
 
@@ -16,7 +17,7 @@ type PageProps = {
    SEO Metadata
 ================================ */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 export function generateMetadata({ params }: PageProps): Metadata {
@@ -27,7 +28,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const description = t.servicePages.customizeTripPackage.metadata.description;
 
     /** 2️⃣ Page hero image (ABSOLUTE URL preferred) */ 
-  const image = "/assets/services/custom-tour-about.webp";
+  const image = ogImage("/assets/services/custom-tour-about.webp");
 
   /** 3️⃣ Canonical URL */
   const canonical = `https://globaltouristcentre.com/${locale}/services/customize-tour-package/`;
@@ -48,6 +49,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       type: "article",

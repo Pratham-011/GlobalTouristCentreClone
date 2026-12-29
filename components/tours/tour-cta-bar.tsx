@@ -32,9 +32,9 @@ export function TourCtaBar({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-6">
         {/* Text */}
         <div>
-          <h3 className="font-serif text-2xl font-semibold text-slate-900">
+          <p className="font-serif text-2xl font-semibold text-slate-900">
            {t.destinations.tour.ctaTitle}
-          </h3>
+          </p>
           <p className="text-slate-600 mt-1">
             {t.destinations.tour.ctaSubtitle}
           </p>

@@ -4,8 +4,9 @@ import { AboutValues } from "./AboutValues";
 import { AboutTeam } from "./AboutTeam";
 import { AboutTestimonials } from "./AboutTestimonials";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 
 type PageProps = {
   params: {
@@ -14,7 +15,7 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({
@@ -25,7 +26,7 @@ export async function generateMetadata({
   const t = getTranslations(params.locale);
   const title = t.metadata?.about?.title || "About Us | Global Tourist Centre";
   const description = t.metadata?.about?.description || "Learn about Global Tourist Centre - your trusted travel partner since 2010.";
-  const image = "/assets/hero/About-hero.webp";
+  const image = ogImage("/assets/hero/About-hero.webp");
   const canonical = `https://globaltouristcentre.com/${params.locale}/about/`; 
 
   return {

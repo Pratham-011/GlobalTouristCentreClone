@@ -3,7 +3,7 @@
     "inclusions": "Im Paket enthalten",
     "accommodation": "Luxusunterkünfte",
     "shared": "Gemeinsame Ausflüge",
-    "heroTitle": "Dubai Urlaubspakete",
+    "heroTitle": "Luxusreisen in Indien",
     "discount": "Bis zu 35% RABATT",
     "getDiscount": "Holen Sie sich 35% RABATT auf Dubai-Pakete",
     "bestPrice": "Bestpreisgarantie",
@@ -33,7 +33,7 @@
         "title": "Bangalore, Mysore & Ooty",
         "description": "Eine perfekte Mischung aus urbanem Luxus und der Ruhe der Hill Stations in Südindien."
       },
-      "mahraja-train-tour-package": {
+      "maharaja-train-tour-package": {
         "title": "Maharajas-Express",
         "description": "Eine königliche Eisenbahn-Odyssee durch die ikonischen Festungen, Wildparks und Seestädte von Rajasthan an Bord des legendären Maharajas' Express."
       }
@@ -48,7 +48,7 @@
         "image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Mumbai Luxus-Reisepaket | Global Tourist Centre – Premium Mumbai Getaway",
+        "title": "Mumbai-Luxusreise | GTC",
         "description": "Erkunden Sie das exklusive Mumbai Luxus-Reisepaket vom Global Tourist Centre. Erleben Sie 5-Sterne-Hotels, private Chauffeurfahrten, erstklassige Gastronomie und kuratierte Stadttouren in der Stadt der Träume."
       },
       "toursSection": {
@@ -60,7 +60,7 @@
             "title": "2N/3D Mumbai Luxus-Paket",
             "location": "Mumbai Stadt-Highlights",
             "description": "Erleben Sie das Beste von Mumbai mit ikonischen Wahrzeichen, historischen Stätten und Luxusunterkünften auf dieser perfekt kuratierten 3-tägigen Reise.",
-            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package"
+            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package/"
           }
         ]
       },
@@ -95,7 +95,7 @@
         "image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Luxuriöse Goldene-Dreieck-Tour | Premiumroute Delhi–Agra–Jaipur – GTC",
+        "title": "Goldenes Dreieck Luxusreise: Delhi, Agra, Jaipur | GTC",
         "description": "Genießen Sie eine exklusive Luxus-Golden-Triangle-Tour mit Global Tourist Centre: Aufenthalte in Heritage-Palästen, private Chauffeur-Transfers, VIP-Besichtigungen in Delhi, Agra und Jaipur sowie kuratierte Erlebnisse für anspruchsvolle Reisende."
       },
       "toursSection": {
@@ -107,7 +107,7 @@
             "title": "4N/5D Goldenes Dreieck Luxus-Paket",
             "location": "Delhi, Agra & Jaipur",
             "description": "Eine kompakte Luxustour, die alle Highlights mit 5-Sterne-Aufenthalten abdeckt.",
-            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package"
+            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Golden Triangle/Golden Triangle2.webp",
@@ -115,7 +115,7 @@
             "title": "6N/7D Goldenes Dreieck Luxus-Paket",
             "location": "Delhi, Agra & Jaipur",
             "description": "Unsere beliebteste Reiseroute mit Palastaufenthalten und Gourmet-Küche.",
-            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package"
+            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package/"
           }
         ]
       },
@@ -150,7 +150,7 @@
         "image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Kerala Luxusreisepaket | Global Tourist Centre – Premium Kerala Urlaub",
+        "title": "Kerala-Luxusreise | GTC",
         "description": "Erleben Sie unser exklusives Kerala Luxusreisepaket mit Global Tourist Centre. Genießen Sie luxuriöse Unterkünfte, private Hausboote, malerische Bergstationen und Backwaters sowie personalisierten Service und unvergessliche Momente in „God’s Own Country“."
       },
       "toursSection": {
@@ -162,7 +162,7 @@
             "title": "4N/5D Kerala Luxus-Paket",
             "location": "Cochin, Munnar & Alleppey",
             "description": "Backwaters, Bergstationen und kulturelles Erbe auf einer kuratierten Reise.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Kerala/kerala2.webp",
@@ -170,7 +170,7 @@
             "title": "6N/7D Kerala Luxus-Paket",
             "location": "Cochin, Munnar, Thekkady & Alleppey",
             "description": "Luxuriöse Hausboote, Naturerlebnisse und Premium-Resorts in den Bergen.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package/"
           }
         ]
       },
@@ -205,7 +205,7 @@
         "image": "/assets/Luxury/Rajasthan/Rajasthan-Luxury-hero.webp"
       },
       "metadata": {
-        "title": "Luxusreise Rajasthan | Global Tourist Centre – Königliches Erbe & 5★ Komfort",
+        "title": "Rajasthan-Luxusreise: Paläste und Festungen | GTC",
         "description": "Entdecken Sie das ultimative Rajasthan Luxusreisepaket mit Global Tourist Centre – Übernachtungen in Palästen und Heritage-Hotels, private Guides, kuratierte Erlebnisse und nahtlose Transfers durch Jaipur, Udaipur, Jodhpur und mehr."
       },
       "toursSection": {
@@ -217,7 +217,7 @@
             "title": "4N/5D Rajasthan Luxus-Paket",
             "location": "Jaipur & Udaipur",
             "description": "Königliche Paläste und romantische Seen in einer kuratierten Auszeit.",
-            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan3.webp",
@@ -225,7 +225,7 @@
             "title": "6N/7D Rajasthan Luxus-Paket",
             "location": "Jaipur, Jodhpur & Udaipur",
             "description": "Palastaufenthalte und kulturelles Eintauchen in königlichen Städten.",
-            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan4.webp",
@@ -233,7 +233,7 @@
             "title": "8N/9D Rajasthan Luxus-Paket",
             "location": "Jaipur, Udaipur, Jodhpur & Ranthambore",
             "description": "Paläste, Festungen und Wildlife-Safaris auf einer Reise.",
-            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package/"
           }
         ]
       },
@@ -268,7 +268,7 @@
         "image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Karnataka Luxusreise – Maßgeschneiderte Heritage- & Wildlife-Erlebnisse | GTC",
+        "title": "Karnataka-Luxusreise: Kultur und Natur | GTC",
         "description": "Begeben Sie sich auf eine unvergessliche Karnataka-Luxusreise mit Global Tourist Centre. Übernachten Sie in königlichen Palästen, entdecken Sie das Erbe von Mysore, erleben Sie Safaris im Bandipur-Nationalpark, entspannen Sie in den Western Ghats und genießen Sie private Guides sowie Gourmetküche."
       },
       "toursSection": {
@@ -280,7 +280,7 @@
             "title": "7N/8D Karnataka Luxus-Paket",
             "location": "Bangalore, Mysore & Ooty",
             "description": "Kulturelles Erbe, Wildtiere und Rückzugsorte in den Bergen auf einer Reise.",
-            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package"
+            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package/"
           }
         ]
       },
@@ -309,7 +309,7 @@
     }
   },
   "luxuryTrain": {
-    "mahraja-train-tour-package": {
+    "maharaja-train-tour-package": {
       "hero": {
         "type": "package-hero",
         "badge": "Signature-Paket",
@@ -590,7 +590,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj1-hero.webp"
       },
       "metadata": {
-        "title": "Rajasthan Luxusreise 4N/5T | Global Tourist Centre",
+        "title": "Luxusreise: Rajasthan, 4 Nächte/5 Tage | GTC",
         "description": "Ein luxuriöses 4N/5T Rajasthan-Reisepaket mit Global Tourist Centre – Übernachten Sie in königlichen Heritage-Hotels, erkunden Sie Jaipur, Udaipur und Jodhpur und genießen Sie private Transfers, kuratierte Erlebnisse und erstklassigen Service."
       },
       "itinerary": {
@@ -749,7 +749,7 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Luxus-Golden-Triangle-Tour 6N/7T | Global Tourist Centre",
+        "title": "Luxusreise: Goldenes Dreieck, 6 Nächte/7 Tage | GTC",
         "description": "Erleben Sie unsere 6 Nächte/7 Tage Luxus-Golden-Triangle-Tour mit Global Tourist Centre – Aufenthalte in erstklassigen Heritage-Palästen, private Chauffeur-Transfers, Taj Mahal bei Sonnenaufgang, königliche Hotels in Jaipur und erstklassiger Service für anspruchsvolle Reisende."
       },
       "itinerary": {
@@ -895,7 +895,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj2-hero.webp"
       },
       "metadata": {
-        "title": "Rajasthan Luxusreise 6N/7T | Global Tourist Centre",
+        "title": "Luxusreise: Rajasthan, 6 Nächte/7 Tage | GTC",
         "description": "Begeben Sie sich auf eine 6N/7T Rajasthan Luxusreise mit Global Tourist Centre – Übernachten Sie in Palast- und Heritage-Hotels, erkunden Sie Jaipur, Udaipur, Jodhpur und Jaisalmer und genießen Sie private Transfers, kuratierte Erlebnisse und königlichen Service."
       },
       "footer": {
@@ -1149,7 +1149,7 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Luxus-Golden-Triangle-Reise 4N/5T | Global Tourist Centre",
+        "title": "Luxusreise: Goldenes Dreieck, 4 Nächte/5 Tage | GTC",
         "description": "Entdecken Sie unser exklusives Luxus-Golden-Triangle-Reisepaket 4N/5T mit Global Tourist Centre. Übernachten Sie in historischen Palästen, reisen Sie mit privatem Chauffeur von Delhi nach Agra und Jaipur und genießen Sie VIP-Besichtigungen sowie luxuriöse Erlebnisse für anspruchsvolle Reisende."
       },
       "itinerary": {
@@ -1277,7 +1277,7 @@
         "background_image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Karnataka Luxusreise 7N/8T | Global Tourist Centre – Heritage-Hotels & private Safari",
+        "title": "Luxusreise: Karnataka, 7 Nächte/8 Tage | GTC",
         "description": "Erleben Sie ein exklusives 7N/8T Karnataka Luxusreisepaket mit Global Tourist Centre: von Bangalores kosmopolitischem 5-Sterne-Komfort bis zu den königlichen Palästen von Mysore, einer privaten Safari in Bandipur und Aufenthalten auf Teeplantagen in Ooty."
       },
       "footer": {
@@ -1493,7 +1493,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Kerala Luxusreise 4N/5T – 30% Rabatt | Global Tourist Centre",
+        "title": "Luxusreise: Kerala, 4 Nächte/5 Tage | GTC",
         "description": "Buchen Sie Ihr 4N/5T Kerala Luxusreisepaket mit 30% Rabatt bei Global Tourist Centre. Genießen Sie Overwater-Villen, private Backwater-Kreuzfahrten, Ausblicke auf Bergstationen, personalisierten Service und luxuriöse Unterkünfte in „God’s Own Country“."
       },
       "itinerary": {
@@ -1621,7 +1621,7 @@
         "background_image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Mumbai Luxusreise 2N/3T | Premium Mumbai Kurzurlaub – Global Tourist Centre",
+        "title": "Luxusreise: Mumbai, 2 Nächte/3 Tage | GTC",
         "description": "Unser exklusives 2N/3T Mumbai Luxusreisepaket mit Global Tourist Centre. Übernachten Sie in 5-Sterne-Hotels, genießen Sie private Chauffeur-Transfers, erstklassige Stadttouren und ausgewählte Erlebnisse in Indiens „Stadt der Träume“."
       },
       "footer": {
@@ -1810,7 +1810,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj3-hero.webp"
       },
       "metadata": {
-        "title": "Rajasthan Luxusreise 8N/9T | Global Tourist Centre – Königliches Erbe & 5★ Komfort",
+        "title": "Luxusreise: Rajasthan, 8 Nächte/9 Tage | GTC",
         "description": "Das ultimative 8N/9T Rajasthan Luxusreisepaket mit Global Tourist Centre – Übernachten Sie in Palast- und Heritage-Hotels in Jaipur, Udaipur, Jodhpur und Jaisalmer, genießen Sie private Transfers, kuratierte königliche Erlebnisse und nahtlosen VIP-Service."
       },
       "itinerary": {
@@ -2001,7 +2001,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-comprehensive.webp"
       },
       "metadata": {
-        "title": "7N/8D Kerala Luxus-Reisepaket – 30% Rabatt | Global Tourist Centre",
+        "title": "Luxusreise: Kerala, 7 Nächte/8 Tage | GTC",
         "description": "Genießen Sie unser exklusives 7N/8D Kerala Luxus-Reisepaket mit 30% Rabatt. Erleben Sie Ultra-Luxus-Aufenthalte, private Backwater-Kreuzfahrten, Ausblicke auf Bergstationen und personalisierten Service in 'God's Own Country' mit dem Global Tourist Centre."
       },
       "itinerary": {

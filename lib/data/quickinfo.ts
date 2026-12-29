@@ -143,7 +143,7 @@ export const QuickInfoData: Record<string, any> = {
       }
     ]
   },
-  "south-goa-day-exursion": {
+  "south-goa-day-excursion": {
     "quickInfo": [
       {
         "title": "Small Groups",
@@ -647,7 +647,7 @@ export const QuickInfoData: Record<string, any> = {
       }
     ]
   },
-  "dudhsagar-waterfal-excursion": {
+  "dudhsagar-waterfall-excursion": {
     "quickInfo": [
       {
         "title": "Small Groups",

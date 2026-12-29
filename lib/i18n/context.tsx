@@ -1,11 +1,7 @@
 "use client";
 
 import { createContext, useContext, useMemo } from "react";
-import {
-  translations,
-  type Locale,
-  type TranslationKeys,
-} from "./translations/index";
+import type { Locale } from "./translations/index";
 
 interface I18nContextType {
   locale: Locale;
@@ -16,18 +12,14 @@ const I18nContext = createContext<I18nContextType | null>(null);
 
 export function I18nProvider({
   locale,
+  t,
   children,
 }: {
   locale: Locale;
+  t: I18nContextType["t"];
   children: React.ReactNode;
 }) {
-  const value = useMemo(
-    () => ({
-      locale,
-      t: translations[locale],
-    }),
-    [locale]
-  );
+  const value = useMemo(() => ({ locale, t }), [locale, t]);
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }

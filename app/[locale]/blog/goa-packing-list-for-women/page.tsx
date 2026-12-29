@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import GoaPackingListClient from "./goa-packing-list-client";
 import { getFaqSchema } from "./faq-schema";
 import { getContent } from "./content";
@@ -11,13 +13,14 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = params;
-  const { title, description } = getContent(locale).ui;
-  const image = "/assets/blog/goa/goa-packing-list-thumbnail.jpeg";
+  const { title: heading, metaTitle, description } = getContent(locale).ui;
+  const title = metaTitle ?? heading;
+  const image = ogImage("/assets/blog/goa/goa-packing-list-thumbnail.jpeg");
   const canonical = `https://globaltouristcentre.com/${locale}/blog/goa-packing-list-for-women/`;
 
   return {
@@ -35,6 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       type: "article",
@@ -61,6 +65,7 @@ export default function GoaPackingListBlog({ params }: PageProps) {
     <>
       <GoaPackingListClient locale={params.locale} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqSchema(params.locale)) }} />
+      <BlogExtras slug="goa-packing-list-for-women" locale={params.locale} />
     </>
   );
 }

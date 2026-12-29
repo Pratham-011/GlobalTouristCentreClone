@@ -3,7 +3,7 @@
     "inclusions": "Что включено в пакет",
     "accommodation": "Роскошное размещение",
     "shared": "Совместные экскурсии",
-    "heroTitle": "Пакетные туры в Дубай",
+    "heroTitle": "Роскошные туры по Индии",
     "discount": "Скидка до 35%",
     "getDiscount": "Получите скидку 35% на тур в Дубай",
     "bestPrice": "Гарантия лучшей цены",
@@ -33,7 +33,7 @@
         "title": "Бангалор, Майсур и Ути",
         "description": "Идеальное сочетание городского стиля и спокойствия горных станций в Южной Индии."
       },
-      "mahraja-train-tour-package": {
+      "maharaja-train-tour-package": {
         "title": "Махараджас Экспресс",
         "description": "Королевская железнодорожная одиссея по легендарным фортам Раджастхана, заповедникам и городам на озерах на борту легендарного поезда Maharajas' Express."
       }
@@ -60,7 +60,7 @@
             "title": "2Н/3Д Роскошный пакет в Мумбаи",
             "location": "Главные достопримечательности Мумбаи",
             "description": "Познакомьтесь с лучшим в Мумбаи: культовые достопримечательности, объекты наследия и роскошное жилье в этом идеально спланированном 3-дневном путешествии.",
-            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package"
+            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package/"
           }
         ]
       },
@@ -95,7 +95,7 @@
         "image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур «Золотой треугольник» | Премиум маршрут Дели–Агра–Джайпур – GTC",
+        "title": "Золотой треугольник люкс: Дели, Агра, Джайпур | GTC",
         "description": "Насладитесь эксклюзивным роскошным туром «Золотой треугольник» с Global Tourist Centre: проживание в исторических дворцах, частные трансферы с водителем, VIP-экскурсии по Дели, Агре и Джайпуру, а также тщательно подобранные впечатления для взыскательных путешественников."
       },
       "toursSection": {
@@ -107,7 +107,7 @@
             "title": "4Н/5Д Роскошный пакет по Золотому треугольнику",
             "location": "Дели, Агра и Джайпур",
             "description": "Насыщенный люкс-тур, охватывающий все основные достопримечательности с проживанием в 5-звездочных отелях.",
-            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package"
+            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Golden Triangle/Golden Triangle2.webp",
@@ -115,7 +115,7 @@
             "title": "6Н/7Д Роскошный пакет по Золотому треугольнику",
             "location": "Дели, Агра и Джайпур",
             "description": "Наш самый популярный маршрут с проживанием во дворцах и изысканными ужинами.",
-            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package"
+            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package/"
           }
         ]
       },
@@ -150,7 +150,7 @@
         "image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Керале | Global Tourist Centre – Премиальный отдых в Керале",
+        "title": "Люкс-туры в Кералу | GTC",
         "description": "Откройте для себя эксклюзивный роскошный тур по Керале с Global Tourist Centre. Насладитесь роскошным проживанием, частными хаусботами, живописными горными курортами и заводями, а также персонализированным сервисом и незабываемыми моментами в «стране, созданной Богом»."
       },
       "toursSection": {
@@ -162,7 +162,7 @@
             "title": "4Н/5Д Роскошный пакет в Кералу",
             "location": "Кочин, Муннар и Аллеппи",
             "description": "Заводи, горные станции и культурное наследие в тщательно продуманном путешествии.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Kerala/kerala2.webp",
@@ -170,7 +170,7 @@
             "title": "6Н/7Д Роскошный пакет в Кералу",
             "location": "Кочин, Муннар, Теккади и Аллеппи",
             "description": "Роскошные хаусботы, знакомство с дикой природой и премиальные горные курорты.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package/"
           }
         ]
       },
@@ -205,7 +205,7 @@
         "image": "/assets/Luxury/Rajasthan/Rajasthan-Luxury-hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Раджастхану | Global Tourist Centre – Королевское наследие и комфорт 5★",
+        "title": "Люкс-тур по Раджастхану: дворцы и форты | GTC",
         "description": "Откройте для себя лучший роскошный тур по Раджастхану с Global Tourist Centre — проживание в дворцах и исторических отелях, частные гиды, тщательно подобранные впечатления и удобные трансферы по Джайпуру, Удайпуру, Джодхпуру и другим городам."
       },
       "toursSection": {
@@ -217,7 +217,7 @@
             "title": "4Н/5Д Роскошный пакет в Раджастхан",
             "location": "Джайпур и Удайпур",
             "description": "Королевские дворцы и романтические озера в продуманном побеге от реальности.",
-            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan3.webp",
@@ -225,7 +225,7 @@
             "title": "6Н/7Д Роскошный пакет в Раджастхан",
             "location": "Джайпур, Джодхпур и Удайпур",
             "description": "Проживание во дворцах и культурное погружение в королевских городах.",
-            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan4.webp",
@@ -233,7 +233,7 @@
             "title": "8Н/9Д Роскошный пакет в Раджастхан",
             "location": "Джайпур, Удайпур, Джодхпур и Рантхамбор",
             "description": "Дворцы, форты и сафари на дикую природу в одном путешествии.",
-            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package/"
           }
         ]
       },
@@ -268,7 +268,7 @@
         "image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Карнатаке – Индивидуальный опыт наследия и дикой природы | GTC",
+        "title": "Люкс-тур по Карнатаке: история и природа | GTC",
         "description": "Отправьтесь в незабываемое роскошное путешествие по Карнатаке с Global Tourist Centre. Остановитесь в королевских дворцах, исследуйте наследие Майсура, отправьтесь на сафари в Бандипуре, отдохните в Западных Гатах и наслаждайтесь частными гидами и изысканной кухней."
       },
       "toursSection": {
@@ -280,7 +280,7 @@
             "title": "7Н/8Д Роскошный пакет в Карнатаку",
             "location": "Бангалор, Майсур и Ути",
             "description": "Культурное наследие, дикая природа и отдых в горах в одном путешествии.",
-            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package"
+            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package/"
           }
         ]
       },
@@ -309,7 +309,7 @@
     }
   },
   "luxuryTrain": {
-    "mahraja-train-tour-package": {
+    "maharaja-train-tour-package": {
       "hero": {
         "type": "package-hero",
         "badge": "Фирменный пакет",
@@ -321,7 +321,7 @@
       },
       "metadata": {
         "title": "Тур на поезде Махараджа Экспресс | Роскошный поезд Индии",
-        "description": "Откройте для себя тур на поезде Махараджа Экспресс с отелями 5★, посещением Тадж-Махала, сафари в Рантхамборе и королевскими люксами. Забронируйте роскошный тур на поезде по Индии."
+        "description": "Откройте для себя тур на поезде Махараджа Экспресс с отелями 5★, посещением Тадж-Махала, сафари в Рантхамборе и королевскими люксами."
       },
       "itinerary": {
         "title": "Индийское великолепие",
@@ -590,7 +590,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj1-hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Раджастхану 4Н/5Д | Global Tourist Centre",
+        "title": "Люкс-тур по Раджастхану, 4Н/5Д | GTC",
         "description": "Роскошный тур по Раджастхану на 4Н/5Д с Global Tourist Centre — проживание в королевских исторических отелях, посещение Джайпура, Удайпура и Джодхпура, частные трансферы, тщательно подобранные впечатления и безупречный сервис."
       },
       "itinerary": {
@@ -749,7 +749,7 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур «Золотой треугольник» 6Н/7Д | Global Tourist Centre",
+        "title": "Люкс-тур по Золотому треугольнику, 6Н/7Д | GTC",
         "description": "Отправьтесь в роскошный тур «Золотой треугольник» на 6 ночей и 7 дней с Global Tourist Centre — проживание в премиальных исторических дворцах, частные трансферы с водителем, рассвет у Тадж-Махала, королевские отели Джайпура и безупречный сервис для взыскательных путешественников."
       },
       "itinerary": {
@@ -895,7 +895,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj2-hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Раджастхану 6Н/7Д | Global Tourist Centre",
+        "title": "Люкс-тур по Раджастхану, 6Н/7Д | GTC",
         "description": "Отправьтесь в роскошное путешествие по Раджастхану 6Н/7Д с Global Tourist Centre — проживание в дворцах и исторических отелях, посещение Джайпура, Удайпура, Джодхпура и Джайсалмера, частные трансферы, тщательно подобранные впечатления и королевский сервис."
       },
       "footer": {
@@ -1149,7 +1149,7 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур «Золотой треугольник» 4Н/5Д | Global Tourist Centre",
+        "title": "Люкс-тур по Золотому треугольнику, 4Н/5Д | GTC",
         "description": "Откройте для себя эксклюзивный роскошный тур «Золотой треугольник» 4Н/5Д с Global Tourist Centre. Проживание в исторических дворцах, путешествие с личным водителем из Дели в Агру и Джайпур, VIP-экскурсии и роскошные впечатления для взыскательных путешественников."
       },
       "itinerary": {
@@ -1277,7 +1277,7 @@
         "background_image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Карнатаке 7Н/8Д | Global Tourist Centre – Исторические отели и частное сафари",
+        "title": "Люкс-тур по Карнатаке, 7Н/8Д | GTC",
         "description": "Насладитесь изысканным роскошным туром по Карнатаке 7Н/8Д с Global Tourist Centre: от космополитичного Бенгалуру с 5-звёздочным комфортом до королевских дворцов Майсура, частного сафари в Бандипуре и проживания на чайных плантациях в Ути."
       },
       "footer": {
@@ -1493,7 +1493,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Роскошный тур 4N/5D по Керале – скидка 30% | Global Tourist Centre",
+        "title": "Люкс-тур по Керале, 4Н/5Д | GTC",
         "description": "Забронируйте роскошный тур 4N/5D по Керале со скидкой 30% в Global Tourist Centre. Виллы над водой, частные круизы по заводям, виды горных станций, персонализированный сервис и роскошное проживание в «стране Бога»."
       },
       "itinerary": {
@@ -1621,7 +1621,7 @@
         "background_image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур в Мумбаи 2Н/3Д | Премиальный отдых в Мумбаи – Global Tourist Centre",
+        "title": "Люкс-тур в Мумбаи, 2Н/3Д | GTC",
         "description": "Наш эксклюзивный роскошный тур в Мумбаи 2Н/3Д с Global Tourist Centre. Проживание в 5-звёздочных отелях, частные трансферы с водителем, премиальные экскурсии по городу и тщательно подобранные впечатления в «городе мечты» Индии."
       },
       "footer": {
@@ -1810,7 +1810,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj3-hero.webp"
       },
       "metadata": {
-        "title": "Роскошный тур по Раджастхану 8Н/9Д | Global Tourist Centre – Королевское наследие и комфорт 5★",
+        "title": "Люкс-тур по Раджастхану, 8Н/9Д | GTC",
         "description": "Идеальный роскошный тур по Раджастхану 8Н/9Д с Global Tourist Centre — проживание в дворцах и исторических отелях Джайпура, Удайпура, Джодхпура и Джайсалмера, частные трансферы, тщательно подобранные королевские впечатления и безупречный VIP-сервис."
       },
       "itinerary": {
@@ -2001,7 +2001,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-comprehensive.webp"
       },
       "metadata": {
-        "title": "7Н/8Д Люкс-тур в Кералу – скидка 30% | Global Tourist Centre",
+        "title": "Люкс-тур по Керале, 7Н/8Д | GTC",
         "description": "Эксклюзивный люкс-тур в Кералу (7 ночей/8 дней) со скидкой 30%: ультра-люкс проживание, частные круизы по заводям, горные курорты."
       },
       "itinerary": {

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import GoaBlogPage from "./goaclient";
 
 type PageProps = {
@@ -13,7 +15,7 @@ type PageProps = {
 /* STATIC PARAMS */
 /* ------------------------------------------------------------------ */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 /* ------------------------------------------------------------------ */
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const title = t.blogGoa.metadata.title;
   const description = t.blogGoa.metadata.description;
-  const image = "/assets/blog/goa/Basilica.png";
+  const image = ogImage("/assets/blog/goa/Basilica.png");
   const canonical = `https://globaltouristcentre.com/${locale}/blog/colonial-heritage-of-goa-and-india/`;
 
   return {
@@ -44,6 +46,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       type: "article",
@@ -68,6 +71,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 /* ------------------------------------------------------------------ */
 /* PAGE */
 /* ------------------------------------------------------------------ */
-export default function GoaBlog() {
-  return <GoaBlogPage />;
+export default function GoaBlog({ params }: PageProps) {
+  return (
+    <>
+      <GoaBlogPage />
+      <BlogExtras slug="colonial-heritage-of-goa-and-india" locale={params.locale} />
+    </>
+  );
 }

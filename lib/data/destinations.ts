@@ -22,7 +22,7 @@ export const domesticTrips: Destination[] = [
     alt: "Carved stone mandapa at Vittala Temple, ancient pillared pavilion ruins and the Lotus Mahal at sunset, Hampi and Badami heritage sites, Karnataka India",
   },
   {
-    id: "dom-aurangabad-015",
+    id: "dom-delhi-agra-016",
     slug: "delhi-agra-1n-2d-trip-package",
     rating: 4.7,
     imageQuery: "/destinations/Thumbnails/agra.webp",
@@ -454,15 +454,15 @@ export const dayTrips: Destination[] = [
   },
   {
     id: "day-dudhsagar-002",
-    slug: "dudhsagar-waterfal-excursion",
+    slug: "dudhsagar-waterfall-excursion",
     rating: 4.4,
     imageQuery: "/destinations/Thumbnails/Dudhsagar.webp",
     category: "day-trips",
     alt: "Dudhsagar waterfall cascading down lush green Western Ghats cliffs with milky white water streams through dense rainforest, Bhagwan Mahaveer Wildlife Sanctuary Goa India",
   },
   {
-    id: "day-dudhsagar-002",
-    slug: "south-goa-day-exursion",
+    id: "day-dudhsagar-003",
+    slug: "south-goa-day-excursion",
     rating: 4.4,
     imageQuery: "/hero/Goa-1-hero.webp",
     alt: "South Goa palm-lined coastline and beach scenery on a day excursion from Goa, India",

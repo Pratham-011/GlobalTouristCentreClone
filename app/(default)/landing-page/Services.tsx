@@ -35,27 +35,27 @@ const Services = () => {
     {
       id: "custom",
       icon: Sparkles,
-      link: `/services/custom-tour`,
+      link: `/services/customize-tour-package/`,
     },
     {
       id: "luxury",
       icon: Hotel,
-      link: `/services/hotel-booking`,
+      link: `/services/hotel-booking/`,
     },
     {
       id: "group",
       icon: Users,
-      link: `/services/group-tours`,
+      link: `/services/customized-group-tours/`,
     },
     {
       id: "visa",
       icon: FileText,
-      link: `/services/visa-assistance`,
+      link: `/services/visa-agent-in-goa/`,
     },
     {
       id: "flight",
       icon: Plane,
-      link: `/services/flight-booking`,
+      link: `/services/flight-booking/`,
     },
   ];
 

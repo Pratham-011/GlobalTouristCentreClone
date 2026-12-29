@@ -2,6 +2,7 @@ import LuxuryDestinationsPage from "./luxury-client"
 
 import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 /* ================================
@@ -34,7 +35,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const title = t.metadata?.luxuryDestinations?.title || "Luxury Destinations | Global Tourist Centre";
   const description = t.metadata?.luxuryDestinations?.description || "Discover luxury destinations with Global Tourist Centre - the perfect blend of comfort and style.";
 
-  const image = "/assets/dubai-skyline-burj-khalifa-luxury-evening.webp";
+  const image = ogImage("/assets/dubai-skyline-burj-khalifa-luxury-evening.webp");
   const canonical = `https://globaltouristcentre.com/luxury-trips/`;
 
   return {
@@ -52,6 +53,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       siteName: title,

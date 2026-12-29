@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import AndamanBlogPage from "./andamanclent";
 
 type PageProps = {
@@ -13,7 +15,7 @@ type PageProps = {
 /* STATIC PARAMS */
 /* ------------------------------------------------------------------ */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 /* ------------------------------------------------------------------ */
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const title = t.blogAndaman.metadata.title;
   const description = t.blogAndaman.metadata.description;
-  const image = "/assets/hero/Andaman-hero.webp";
+  const image = ogImage("/assets/hero/Andaman-hero.webp");
   const canonical = `https://globaltouristcentre.com/${locale}/blog/andaman/`;
 
   return {
@@ -43,6 +45,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       type: "article",
@@ -67,6 +70,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 /* ------------------------------------------------------------------ */
 /* PAGE */
 /* ------------------------------------------------------------------ */
-export default function AndamanBlog() {
-  return <AndamanBlogPage />;
+export default function AndamanBlog({ params }: PageProps) {
+  return (
+    <>
+      <AndamanBlogPage />
+      <BlogExtras slug="andaman" locale={params.locale} />
+    </>
+  );
 }

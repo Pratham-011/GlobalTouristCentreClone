@@ -1,7 +1,8 @@
 import LuxuryDestinationsPage from "./luxury-client"
 
-import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 /* ================================
@@ -17,7 +18,7 @@ type PageProps = {
 export async function generateStaticParams() {
   const params: { locale: string}[] = [];
 
-  for (const locale of LOCALES) {
+  for (const locale of TRANSLATED_LOCALES) {
     for (const category of Object.keys(TOUR_CATEGORIES)) {
       params.push({ locale });
     }
@@ -34,7 +35,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const title = t.metadata?.luxuryDestinations?.title || "Luxury Destinations | Global Tourist Centre";
   const description = t.metadata?.luxuryDestinations?.description || "Discover luxury destinations with Global Tourist Centre - the perfect blend of comfort and style.";
 
-  const image = "/assets/dubai-skyline-burj-khalifa-luxury-evening.webp";
+  const image = ogImage("/assets/dubai-skyline-burj-khalifa-luxury-evening.webp");
   const canonical = `https://globaltouristcentre.com/${locale}/luxury-trips/`;
 
   return {
@@ -52,6 +53,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       siteName: title,

@@ -1,6 +1,7 @@
 // @ts-nocheck
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 import { getDestinationBySlug } from "../get-destination";
@@ -8,7 +9,7 @@ import { DestinationsGridSection } from "./DestinationsGridSection";
 import { HeroSection } from "@/components/hero-section";
 import HomeForm from "../../(home)/HomeForm";
 
-import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 
 /* ------------------------------------------------------------------ */
 /* TYPES */
@@ -32,7 +33,7 @@ function isDestinationCategory(category: string): category is DestinationCategor
 export function generateStaticParams() {
   const categories = Object.keys(TOUR_CATEGORIES);
 
-  return LOCALES.flatMap((locale) =>
+  return TRANSLATED_LOCALES.flatMap((locale) =>
     categories.map((category) => ({
       locale,
       category,
@@ -146,7 +147,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const image = `/assets/hero/${data.heroImageQuery}`;
+  const image = ogImage(`/assets/hero/${data.heroImageQuery}.webp`);
   const canonical = `https://globaltouristcentre.com/${locale}/destinations/${category}/`;
 
 

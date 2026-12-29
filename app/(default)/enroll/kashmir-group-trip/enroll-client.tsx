@@ -621,11 +621,11 @@ export default function EnrollClient() {
                     </span>
                     <span>
                       I agree to the{" "}
-                      <Link href="/legal/terms-and-conditions" target="_blank" className="text-[#008081] hover:underline">
+                      <Link href="/legal/terms-and-conditions/" target="_blank" className="text-[#008081] hover:underline">
                         Terms & Conditions
                       </Link>{" "}
                       and{" "}
-                      <Link href="/legal/privacy-policy" target="_blank" className="text-[#008081] hover:underline">
+                      <Link href="/legal/privacy-policy/" target="_blank" className="text-[#008081] hover:underline">
                         Privacy Policy
                       </Link>
                     </span>

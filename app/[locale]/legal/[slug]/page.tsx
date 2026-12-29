@@ -3,6 +3,7 @@ import LegalHero from "@/components/LegalHero";
 import LegalPageContent from "@/components/LegalPageContent";
 import { legalPages } from "@/lib/legalPages";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { locales } from "@/lib/i18n/config";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
     const translation = pageData.translations[locale as keyof typeof pageData.translations] || pageData.translations.en;
         
-    const image = pageData.heroImage;
+    const image = ogImage(pageData.heroImage);
 
     const canonical = `https://globaltouristcentre.com/${locale}/legal/${slug}/`;
 

@@ -53,11 +53,11 @@ export function Footer() {
   const popularTours = [
     {
       label: t.footer.goaBeach,
-      href: `/${locale}/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package`,
+      href: `/${locale}/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package/`,
     },
     {
       label: t.footer.exploreSikkim,
-      href: `/${locale}/destinations/domestic/sikkim-darjeeling-gangtok-tour-from-goa`,
+      href: `/${locale}/destinations/domestic/sikkim-darjeeling-gangtok-tour-from-goa/`,
     },
     {
       label: t.footer.keralaBackwaters,
@@ -146,11 +146,11 @@ export function Footer() {
             <ul className="space-y-2">
               {[
                 { href: `/`, label: t.nav.home },
-                { href: `/destinations`, label: t.nav.destinations },
-                { href: `/about`, label: t.nav.about },
-                { href: `/services`, label: t.nav.services },
-                { href: `/contact-us`, label: t.nav.contact },
-                { href: `/blog`, label: t.nav.blog },
+                { href: `/destinations/`, label: t.nav.destinations },
+                { href: `/about/`, label: t.nav.about },
+                { href: `/services/`, label: t.nav.services },
+                { href: `/contact-us/`, label: t.nav.contact },
+                { href: `/blog/`, label: t.nav.blog },
               ].map((link) => (
                 <li key={link.href}>
                   <Link
@@ -193,7 +193,7 @@ export function Footer() {
               <span className="absolute bottom-0 left-0 w-6 h-[2px] bg-gradient-to-r from-[#f8d56b] to-transparent" />
             </h2>
             <div className="space-y-3 text-gray-400 text-sm">
-              <p className="flex gap-3">
+              <div className="flex gap-3">
                 <div className="w-4 flex justify-center pt-0.5">
                   <MapPin className="w-4 h-4 text-[#f8d56b]" />
                 </div>
@@ -203,8 +203,8 @@ export function Footer() {
                     {t.footer.addressLine1} {t.footer.addressLine2}
                   </a>
                 </span>
-              </p>
-              <p className="flex gap-3">
+              </div>
+              <div className="flex gap-3">
                 <div className="w-4 flex justify-center pt-0.5">
                   <Phone className="w-4 h-4  text-[#f8d56b]" />
                 </div>
@@ -216,9 +216,9 @@ export function Footer() {
                     {t.footer.phone}
                   </a>
                 </span>
-              </p>
+              </div>
 
-              <p className="flex gap-3">
+              <div className="flex gap-3">
                 <div className="w-4 flex justify-center pt-0.5">
                   <Mail className="w-4 h-4  text-[#f8d56b]" aria-hidden />
                 </div>
@@ -230,7 +230,7 @@ export function Footer() {
                     {t.footer.email}
                   </a>
                 </span>
-              </p>
+              </div>
             </div>
           </div>
 
@@ -264,13 +264,13 @@ export function Footer() {
 
           <div className="flex gap-3">
             <Link
-              href={`/${locale}/legal/privacy-policy`}
+              href={`/${locale}/legal/privacy-policy/`}
               className="lg:hover:text-[#f8d56b]"
             >
               {t.form.privacyPolicy}
             </Link>
             <Link
-              href={`/${locale}/legal/terms-and-conditions`}
+              href={`/${locale}/legal/terms-and-conditions/`}
               className="lg:hover:text-[#f8d56b]"
             >
               {t.footer.termsConditions}

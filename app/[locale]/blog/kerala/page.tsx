@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import KeralaBlogPage from "./keralaclient";
 
 type PageProps = {
@@ -13,7 +15,7 @@ type PageProps = {
 /* STATIC PARAMS */
 /* ------------------------------------------------------------------ */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 /* ------------------------------------------------------------------ */
@@ -25,7 +27,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
 
   const title = t.blogKerala.metadata.title;
   const description = t.blogKerala.metadata.description;
-  const image = "/assets/hero/Kerala-hero.webp";
+  const image = ogImage("/assets/hero/Kerala-hero.webp");
   const canonical = `https://globaltouristcentre.com/${locale}/blog/kerala/`;
 
   return {
@@ -43,6 +45,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       type: "article",
@@ -67,6 +70,11 @@ export function generateMetadata({ params }: PageProps): Metadata {
 /* ------------------------------------------------------------------ */
 /* PAGE */
 /* ------------------------------------------------------------------ */
-export default function KeralaBlog() {
-  return <KeralaBlogPage />;
+export default function KeralaBlog({ params }: PageProps) {
+  return (
+    <>
+      <KeralaBlogPage />
+      <BlogExtras slug="kerala" locale={params.locale} />
+    </>
+  );
 }

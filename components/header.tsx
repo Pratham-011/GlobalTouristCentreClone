@@ -42,49 +42,49 @@ export function Header() {
 
   const destinationsSubmenu = [
     {
-      href: `/${locale}/destinations`,
+      href: `/${locale}/destinations/`,
       label: t.nav.destinations,
     },
     {
-      href: `/${locale}/destinations/domestic`,
+      href: `/${locale}/destinations/domestic/`,
       label: t.nav.domesticTrip,
     },
     {
-      href: `/${locale}/destinations/international`,
+      href: `/${locale}/destinations/international/`,
       label: t.nav.internationalTrip,
     },
     {
-      href: `/${locale}/destinations/day-trips`,
+      href: `/${locale}/destinations/day-trips/`,
       label: t.nav.dayTrip,
     },
     {
-      href: `/${locale}/cruises/domestic`,
+      href: `/${locale}/cruises/domestic/`,
       label: t.nav.domesticCruise,
     },
     {
-      href: `/${locale}/cruises/international`,
+      href: `/${locale}/cruises/international/`,
       label: t.nav.internationalCruise,
     },
   ];
 
   const navLinks = [
-    { href: `/${locale}`, label: t.nav.home },
+    { href: `/${locale}/`, label: t.nav.home },
     {
-      href: `/${locale}/destinations`,
+      href: `/${locale}/destinations/`,
       label: t.nav.destinations,
       submenu: destinationsSubmenu,
     },
     {
-      href: `/${locale}/luxury-trips`,
+      href: `/${locale}/luxury-trips/`,
       label: t.nav.luxuryDestinations,
     },
-    { href: `/${locale}/about`, label: t.nav.about },
-    { href: `/${locale}/services`, label: t.nav.services },
+    { href: `/${locale}/about/`, label: t.nav.about },
+    { href: `/${locale}/services/`, label: t.nav.services },
     {
-      href: `/${locale}/contact-us`,
+      href: `/${locale}/contact-us/`,
       label: t.nav.contact,
     },
-    { href: `/${locale}/blog`, label: t.nav.blog },
+    { href: `/${locale}/blog/`, label: t.nav.blog },
   ];
 
   return (
@@ -92,7 +92,7 @@ export function Header() {
       <div className="flex items-center justify-between px-[5%] py-4">
         {/* LOGO */}
         <Link
-          href={`/${locale}`}
+          href={`/${locale}/`}
           aria-label="Global Tourist Centre home"
           className="flex items-center"
         >

@@ -5,6 +5,7 @@ import { AboutTeam } from "./AboutTeam";
 import { AboutTestimonials } from "./AboutTestimonials";
 
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 /* ------------------------------------------------------------------ */
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     description:
       t.metadata?.about?.description ||
       "Learn about Global Tourist Centre - your trusted travel partner since 2010.",
-    images: ["/assets/hero/About-hero.webp"],
+    images: [ogImage("/assets/hero/About-hero.webp")],
     siteName: t.metadata?.brandname,
     type: "website",
     url: "https://globaltouristcentre.com/about",
@@ -55,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     images: [
       {
-        url: "/assets/hero/About-hero.webp",
+        url: ogImage("/assets/hero/About-hero.webp"),
         width: 1200,
         height: 630,
         alt: "About Global Tourist Centre",

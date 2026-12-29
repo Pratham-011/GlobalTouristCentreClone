@@ -4,8 +4,13 @@ import type { Metadata } from "next";
 
 import TourClient from "./tour-detail-client";
 
-import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import { getTranslations } from "@/lib/i18n/getTranslations";
+import { getTourExtras, getTourSchema } from "@/lib/data/tour-extras";
+import { getTourHref } from "@/lib/data/tour-links";
+import { SITE_URL } from "@/lib/site";
+import { ogImage } from "@/lib/seo/og-image";
+import { JsonLd } from "@/components/seo/json-ld";
 import type { TripId } from "@/lib/i18n/translations/index";
 
 
@@ -30,7 +35,7 @@ export function generateStaticParams() {
     tour: string;
   }[] = [];
 
-  for (const locale of LOCALES) {
+  for (const locale of TRANSLATED_LOCALES) {
     for (const [category, tours] of Object.entries(TOUR_CATEGORIES)) {
       for (const tour of tours) {
         params.push({ locale, category, tour });
@@ -63,7 +68,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = data.title;
   const description = data.description;
 
-  const image = t.tourData?.[tour]?.page?.hero?.backgroundImage;
+  const image = ogImage(t.tourData?.[tour]?.page?.hero?.backgroundImage);
   const canonical = `https://globaltouristcentre.com/${locale}/destinations/${category}/${tour}/`;
 
 
@@ -73,18 +78,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     alternates: {
       canonical,
         languages: {
-        en:  `https://globaltouristcentre.com/destinations/${category}/${tour}/`,
+        en: `${SITE_URL}${getTourHref(tour)}`,
         it:`https://globaltouristcentre.com/it/destinations/${category}/${tour}/`,
         fr:  `https://globaltouristcentre.com/fr/destinations/${category}/${tour}/`,
         de:  `https://globaltouristcentre.com/de/destinations/${category}/${tour}/`,
         ru:  `https://globaltouristcentre.com/ru/destinations/${category}/${tour}/`,
-        "x-default":  `https://globaltouristcentre.com/destinations/${category}/${tour}/`,
+        "x-default": `${SITE_URL}${getTourHref(tour)}`,
       }
     },
     openGraph: {
       title: title,
       description: description,
-      images: [image],
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
       siteName: t.metadata.brandname,
       type: "website",
       url: canonical,
@@ -124,5 +129,12 @@ export default function TourDetailPage({ params }: PageProps) {
   if (!(validTours as readonly string[]).includes(tour)) notFound();
 
   /* 3️⃣ Render client */
-  return <TourClient tourId={tour as TripId} />;
+  const heroImage = getTranslations(locale).tourData[tour].page.hero.backgroundImage;
+
+  return (
+    <>
+      <JsonLd data={getTourSchema(tour, locale, ogImage(heroImage))} />
+      <TourClient tourId={tour as TripId} extras={getTourExtras(tour, locale)} />
+    </>
+  );
 }

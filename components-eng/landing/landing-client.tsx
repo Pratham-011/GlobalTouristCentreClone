@@ -8,7 +8,6 @@ import { useRouter } from "next/navigation";
 import {
   CalendarDays,
   Check,
-  ChevronDown,
   Clock,
   IndianRupee,
   Mail,
@@ -21,7 +20,14 @@ import {
   Users,
 } from "lucide-react";
 
-import { AboutTestimonials } from "@/app/(default)/about/AboutTestimonials";
+import {
+  RelatedTours,
+  TourBestTime,
+  TourExclusions,
+  TourFaq,
+} from "@/components/tours/tour-extras";
+import { TourInclusions } from "@/components-eng/tours/tour-inclusions";
+import TourItinerary from "@/components-eng/tours/tour-itinerary";
 import { Input } from "@/components-eng/ui/input";
 import { Label } from "@/components-eng/ui/label";
 import {
@@ -31,6 +37,8 @@ import {
   TRAVEL_WITH,
   type LandingPageData,
 } from "@/lib/data/landing-pages";
+import type { LandingExtras } from "@/lib/data/landing-extras";
+import { useI18n } from "@/lib/i18n/context";
 
 /** Web3Forms access key (public by design). Enquiries are emailed to the inbox it was created for. */
 const WEB3FORMS_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "";
@@ -93,12 +101,25 @@ function FieldLabel({ icon: Icon, children, required }: { icon: any; children: R
 const selectClass =
   "h-11 w-full rounded-md border border-slate-200 bg-white px-3 text-sm text-slate-900 focus:border-[#008081] focus:outline-none focus:ring-1 focus:ring-[#008081]";
 
-export function LandingClient({ data }: { data: LandingPageData }) {
+/** "/assets/destinations/Baku/Flame_Towers.webp" becomes "Flame Towers, Azerbaijan". */
+function describeImage(src: string, destination: string) {
+  const name = src.split("/").pop()!.replace(/\.\w+$/, "").replace(/_/g, " ");
+  return `${name}, ${destination}`;
+}
+
+export function LandingClient({
+  data,
+  extras,
+}: {
+  data: LandingPageData;
+  extras: LandingExtras;
+}) {
+  const { t } = useI18n();
+  const tour = data.tourSlug ? t.tourData[data.tourSlug] : null;
   const router = useRouter();
   const [form, setForm] = useState<FormState>(EMPTY_FORM);
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
-  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const set = <K extends keyof FormState>(key: K, value: FormState[K]) => {
     setForm((prev) => ({ ...prev, [key]: value }));
@@ -210,7 +231,7 @@ export function LandingClient({ data }: { data: LandingPageData }) {
             <div className="relative col-span-1 row-span-2 aspect-[3/4] overflow-hidden rounded-2xl">
               <Image
                 src={data.heroCollage[0]}
-                alt={`${data.destination} highlights`}
+                alt={describeImage(data.heroCollage[0], data.destination)}
                 fill
                 className="object-cover"
                 sizes="(min-width: 1024px) 25vw, 50vw"
@@ -219,7 +240,7 @@ export function LandingClient({ data }: { data: LandingPageData }) {
             </div>
             {data.heroCollage.slice(1).map((src) => (
               <div key={src} className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-                <Image src={src} alt={`${data.destination} highlights`} fill className="object-cover" sizes="(min-width: 1024px) 25vw, 50vw" />
+                <Image src={src} alt={describeImage(src, data.destination)} fill className="object-cover" sizes="(min-width: 1024px) 25vw, 50vw" />
               </div>
             ))}
           </div>
@@ -510,12 +531,37 @@ export function LandingClient({ data }: { data: LandingPageData }) {
                   >
                     Ask an expert
                   </a>
+                  {p.href && (
+                    <Link
+                      href={p.href}
+                      className="mt-3 block text-center text-sm font-semibold underline"
+                      style={{ color: TEAL }}
+                    >
+                      See the {p.duration} Vietnam itinerary
+                    </Link>
+                  )}
                 </div>
               </article>
             ))}
           </div>
         </div>
       </section>
+
+      {/* ---------------- TOUR DETAILS ---------------- */}
+      {tour && (
+        <>
+          <TourItinerary items={tour.itinerary} />
+          <TourInclusions items={tour.inclusions} />
+        </>
+      )}
+      {extras.exclusions && (
+        <TourExclusions
+          text={extras.text}
+          exclusions={extras.exclusions}
+          visaHref={extras.visaHref}
+        />
+      )}
+      <TourBestTime text={extras.text} bestTime={extras.bestTime} />
 
       {/* ---------------- DESTINATION TILES ---------------- */}
       <section className="bg-white py-14 sm:py-20">
@@ -544,11 +590,6 @@ export function LandingClient({ data }: { data: LandingPageData }) {
         </div>
       </section>
 
-      {/* ---------------- REVIEWS (real Google reviews + link to Google) ---------------- */}
-      <section className="bg-slate-50">
-        <AboutTestimonials />
-      </section>
-
       {/* ---------------- GALLERY ---------------- */}
       <section className="bg-slate-900 py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -556,14 +597,14 @@ export function LandingClient({ data }: { data: LandingPageData }) {
           <span className="mx-auto mt-3 block h-[3px] w-14 rounded-full" style={{ backgroundColor: TEAL }} />
 
           <div className="mt-8 flex gap-4 overflow-x-auto pb-4 snap-x snap-mandatory scrollbar-hide">
-            {data.gallery.map((src, i) => (
+            {data.gallery.map((src) => (
               <div
                 key={src}
                 className="relative aspect-[3/4] w-[70%] flex-shrink-0 snap-center overflow-hidden rounded-2xl sm:w-[38%] lg:w-[23%]"
               >
                 <Image
                   src={src}
-                  alt={`${data.destination} gallery image ${i + 1}`}
+                  alt={describeImage(src, data.destination)}
                   fill
                   className="object-cover"
                   sizes="(min-width: 1024px) 23vw, 70vw"
@@ -575,48 +616,11 @@ export function LandingClient({ data }: { data: LandingPageData }) {
       </section>
 
       {/* ---------------- FAQ ---------------- */}
-      <section className="bg-white py-14 sm:py-20">
+      <TourFaq text={extras.text} faqs={data.faqs} />
+
+      <section className="bg-white pb-14 pt-10 sm:pb-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-center font-serif text-2xl font-bold text-slate-900 sm:text-3xl">
-            Frequently asked questions
-          </h2>
-          <span className="mx-auto mt-3 block h-[3px] w-14 rounded-full" style={{ backgroundColor: TEAL }} />
-
-          <dl className="mt-8 divide-y divide-slate-200 border-y border-slate-200">
-            {data.faqs.map((faq, i) => {
-              const open = openFaq === i;
-              return (
-                <div key={faq.q}>
-                  <dt>
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(open ? null : i)}
-                      aria-expanded={open}
-                      className="flex w-full items-start justify-between gap-4 py-4 text-left"
-                    >
-                      <span className="flex gap-3">
-                        <span className="font-mono text-xs font-bold text-slate-400">
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <span className="text-sm font-semibold text-slate-900">{faq.q}</span>
-                      </span>
-                      <ChevronDown
-                        className={`mt-0.5 h-4 w-4 flex-shrink-0 text-slate-400 transition-transform ${
-                          open ? "rotate-180" : ""
-                        }`}
-                        aria-hidden="true"
-                      />
-                    </button>
-                  </dt>
-                  {open && (
-                    <dd className="pb-4 pl-9 pr-8 text-sm leading-relaxed text-slate-600">{faq.a}</dd>
-                  )}
-                </div>
-              );
-            })}
-          </dl>
-
-          <div className="mt-10 rounded-2xl p-6 text-center" style={{ backgroundColor: `${TEAL}0f` }}>
+          <div className="rounded-2xl p-6 text-center" style={{ backgroundColor: `${TEAL}0f` }}>
             <p className="flex items-center justify-center gap-1 text-sm font-medium text-slate-700">
               <Star className="h-4 w-4 fill-[#d8972f] text-[#d8972f]" aria-hidden="true" />
               Rated 4.9/5 by travellers
@@ -630,7 +634,16 @@ export function LandingClient({ data }: { data: LandingPageData }) {
               <Send className="h-4 w-4" aria-hidden="true" />
             </a>
             <p className="mt-3 text-xs text-slate-500">
-              Prefer to talk?{" "}
+              <a
+                href="https://www.google.com/search?q=global+tourist+centre#lrd=0x3bbfb5f661fd84d3:0x24fa4475c2ab159b,1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold hover:underline"
+                style={{ color: TEAL }}
+              >
+                Read our Google reviews
+              </a>{" "}
+              · Prefer to talk?{" "}
               <Link href="/contact-us/" className="font-semibold hover:underline" style={{ color: TEAL }}>
                 Contact our team
               </Link>
@@ -638,6 +651,8 @@ export function LandingClient({ data }: { data: LandingPageData }) {
           </div>
         </div>
       </section>
+
+      <RelatedTours title={extras.text.related} tours={extras.related} />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import BlogClient from "./BlogClient";
 
@@ -11,7 +12,7 @@ type PageProps = {
 export async function generateMetadata({params}: PageProps): Promise<Metadata> {
   const t = getTranslations(params.locale);
 
-  const image ="/assets/hero/blog-hero.webp";
+  const image =ogImage("/assets/hero/blog-hero.webp");
 
   return {
     title: t.metadata?.blog?.title || "Blog | Global Tourist Centre",

@@ -7,6 +7,9 @@ import HomeForm from "./(home)/HomeForm";
 import { AboutTestimonials } from "./about/AboutTestimonials";
 
 import { getTranslations } from "@/lib/i18n/getTranslations";
+import { JsonLd } from "@/components/seo/json-ld";
+import { ogImage } from "@/lib/seo/og-image";
+import { TRAVEL_AGENCY_SCHEMA } from "@/lib/seo/schema";
 
 const t = getTranslations("en");
 
@@ -25,7 +28,7 @@ export async function generateMetadata({
   const description =
     t.metadata?.home?.description ??
     "Plan your perfect vacation with GTC - Goa's leading travel agency.";
-  const image = "/assets/hero/Index-hero.webp";
+  const image = ogImage("/assets/hero/Index-hero.webp");
   const canonical = "https://globaltouristcentre.com/";
 
   return {
@@ -84,6 +87,7 @@ export async function generateMetadata({
 export default function Page() {
   return (
     <>
+      <JsonLd data={TRAVEL_AGENCY_SCHEMA} />
       <HomeHero />
       <Homeintro />
       <HomeForm />

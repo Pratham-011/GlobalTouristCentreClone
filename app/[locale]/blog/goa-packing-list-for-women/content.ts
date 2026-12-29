@@ -7,7 +7,7 @@ import ru from "./content/ru.json";
 export type Block = { p?: string; h3?: string; ul?: string[] };
 export type Section = { title?: string; blocks?: Block[]; img?: string; alt?: string };
 export type PackingContent = {
-  ui: { title: string; description: string; date: string; category: string; team: string };
+  ui: { title: string; metaTitle?: string; description: string; date: string; category: string; team: string };
   sections: Section[];
 };
 

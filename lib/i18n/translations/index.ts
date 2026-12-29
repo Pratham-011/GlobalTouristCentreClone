@@ -17,7 +17,7 @@ type RawTranslationKeys = typeof translations.en;
 export type TourDataItem = RawTranslationKeys["tourData"]["aurangabad-day-excursions"];
 export type TripItem = RawTranslationKeys["trips"]["north-goa-day-excursion"];
 
-export type LuxuryTrainItem = RawTranslationKeys["luxuryTrain"]["mahraja-train-tour-package"];
+export type LuxuryTrainItem = RawTranslationKeys["luxuryTrain"]["maharaja-train-tour-package"];
 export type LuxuryPageItem = RawTranslationKeys["luxuryPages"]["mumbai-luxury"];
 
 

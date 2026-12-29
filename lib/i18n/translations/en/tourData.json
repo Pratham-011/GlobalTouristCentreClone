@@ -7,7 +7,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "Goa Honeymoon Package: 3-Day Wildernest Forest Retreat",
-          "herotitle": "Goa Honeymoon Package: 3-Day Wildernest Forest Retreat",
+          "herotitle": "Goa Honeymoon Package: 2 Nights / 3 Days at Wildernest",
           "subtitle": "A magical 2-night, 3-day escape into the wilderness of Goa's nature resort",
           "backgroundImage": "/assets/hero/wildernest-hero.webp",
           "meta": {
@@ -18,8 +18,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "3D/2N Goa Honeymoon Tour Package | Global Tourist Centre",
-          "description": "Looking for a Goa honeymoon package away from the crowds? Spend 2 nights at Wildernest in the Chorla Ghats, with sunset walks and all meals included."
+          "title": "Goa Honeymoon Package, 2N/3D Forest Stay | GTC",
+          "description": "Goa honeymoon package, 2 nights / 3 days at Wildernest Nature Resort in the Chorla Ghats. All meals, forest treks and Goa pickup included. Get a quote."
         }
       },
       "cta": {
@@ -387,7 +387,7 @@
         "type": "day-trip",
         "hero": {
           "title": "North Goa – Portuguese Goa",
-          "herotitle": "North Goa – Portuguese Goa",
+          "herotitle": "North Goa Day Tour: Beaches, Fort Aguada and Markets",
           "subtitle": "Full Day tour exploring North Goa's beaches, forts, and Portuguese heritage",
           "backgroundImage": "/assets/hero/Goa-1-hero.webp",
           "meta": {
@@ -398,8 +398,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "North Goa Tour: Explore Beaches, Fort Aguada & Coastal Highlights",
-          "description": "North Goa in a day with beaches, forts & vibrant markets on an guided tour. Enjoy scenic views & local culture. Book your trip now!"
+          "title": "North Goa Day Tour: Beaches, Forts & Markets | GTC",
+          "description": "North Goa day tour covering Calangute, Baga, Anjuna and Vagator, Fort Aguada and Portuguese-era churches. Breakfast, guide and entry fees included."
         }
       },
       "cta": {
@@ -783,12 +783,13 @@
             "locations": "5+ Islands & Beaches",
             "rating": "4.6/5 Rating",
             "guide": "Russian Guide"
-          }
+          },
+          "herotitle": "South Goa Day Trip with Dolphins, Islands and Kayaking"
         },
         "language": "en",
         "metadata": {
-          "title": "South Goa Day Trip: Dolphin & Beach Adventure",
-          "description": "Explore South Goa’s Palolem & Cola beaches, dolphin spotting, Butterfly Beach, kayaking, and Cabo de Rama Fort on a private one-day tour."
+          "title": "South Goa Dolphin, Island & Kayak Day Tour | GTC",
+          "description": "Private South Goa day trip from Palolem: dolphin watching, Butterfly Beach, Cola Beach kayaking and Cabo de Rama Fort. Breakfast and fees included."
         }
       },
       "cta": {
@@ -1002,12 +1003,13 @@
             "locations": "3",
             "includes": "Transport, Breakfast, Guide, Entrances",
             "rating": "4.2/5 Rating"
-          }
+          },
+          "herotitle": "South Goa Cultural Day Tour: Old Goa Churches, Temples and Beaches"
         },
         "language": "en",
         "metadata": {
-          "title": "South Goa Day Tour: Heritage, Beaches & Dinner Cruise",
-          "description": "Explore South Goa's Old Goa churches, temples, pristine beaches, and enjoy a Mandovi River dinner cruise on a private 1-day tour from Camilsons Beach Resort."
+          "title": "South Goa Culture Tour: Churches & Temples | GTC",
+          "description": "South Goa cultural day tour with Old Goa churches, three temples, Miramar Beach and Panjim Market. Breakfast, guide and entry fees included. Book now."
         }
       },
       "cta": {
@@ -1183,7 +1185,7 @@
         }
       ]
     },
-    "south-goa-day-exursion": {
+    "south-goa-day-excursion": {
       "file_name": "One-Day-South-Goa-trip-package.html",
       "page": {
         "slug": "One-Day-South-Goa-trip-package",
@@ -1196,12 +1198,13 @@
             "duration": "1 Day",
             "locations": "6 Locations",
             "rating": "4.4/5 Rating"
-          }
+          },
+          "herotitle": "South Goa Beaches Tour: Palolem to Talpona Sunset"
         },
         "language": "en",
         "metadata": {
-          "title": "South Goa One-Day Tour for Foreign Travelers in India",
-          "description": "Explore South Goa in one day—Agonda, Palolem, Butterfly & Cola beaches, kayaking, Cabo de Rama Fort & sunset. Perfect for foreign travelers in India."
+          "title": "South Goa Beaches Tour with Talpona Sunset | GTC",
+          "description": "South Goa beaches tour with a Palolem boat ride, Cola Beach kayaking, Galgibaga Turtle Beach and sunset at Talpona. Up to 6 travellers. Book today."
         }
       },
       "cta": {
@@ -1393,12 +1396,13 @@
             "duration": "1 Night / 2 Days",
             "locations": "6+ Locations",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Delhi to Agra Tour Package (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Delhi to Agra 1N/2D Tour with Taj Mahal & Agra Fort",
-          "description": "Explore 1N/2D Agra to Delhi tour. Visit the Taj Mahal at sunrise, explore Agra Fort and Baby Taj, and enjoy sunset views from Mehtab Bagh."
+          "title": "Delhi to Agra Tour Package, 1N/2D: Taj Mahal | GTC",
+          "description": "Delhi to Agra tour package, 1 night / 2 days: Taj Mahal at sunrise, Agra Fort, Baby Taj and Mehtab Bagh. Private AC car, hotel and tickets included."
         }
       },
       "cta": {
@@ -1606,12 +1610,13 @@
             "rating": "4.7/5 Rating",
             "duration": "2 Days",
             "locations": "5"
-          }
+          },
+          "herotitle": "Aurangabad Tour Package with Ajanta and Ellora (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Aurangabad 1N/2D Tour with Ajanta & Ellora Caves",
-          "description": "Ajanta & Ellora Caves, Bibi Ka Maqbara & Daulatabad Fort with a 1N/2D Aurangabad trip. Includes hotel stay, guided tours & monument entry."
+          "title": "Aurangabad Tour Package, 1N/2D: Ajanta & Ellora | GTC",
+          "description": "Aurangabad tour package, 1 night / 2 days: Ajanta Caves, Ellora Caves, Bibi Ka Maqbara and Daulatabad Fort. Hotel, guide and entry tickets included."
         }
       },
       "cta": {
@@ -1990,12 +1995,13 @@
           "meta": {
             "duration": "3 Nights / 4 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Thailand 3 Nights / 4 Days: Pattaya and Bangkok"
         },
         "language": "en",
         "metadata": {
-          "title": "3N/4D Bangkok & Pattaya Trip package @30% Off Only from Goa",
-          "description": "Book 3 Nights 4 Days Bangkok & Pattaya tour from Goa at 30% off. Includes Coral Island Tour, Alcazar Show, Bangkok City Tour & Chao Phraya Dinner Cruise."
+          "title": "Thailand Tour Package, 3N/4D: Pattaya & Bangkok | GTC",
+          "description": "Thailand tour package, 3 nights / 4 days in Pattaya and Bangkok with Coral Island, the Alcazar show and a dinner cruise. 4-star hotels included. Enquire."
         }
       },
       "cta": {
@@ -2149,12 +2155,13 @@
           "meta": {
             "duration": "4 Nights / 5 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Bangkok Pattaya Tour Package (4 Nights / 5 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Book Bangkok & Pattaya 4N/5D Tour @30% Off Only from Goa",
-          "description": "Book 4 Nights 5 Days Bangkok & Pattaya tour from Goa at 30% off. Includes Coral Island Tour, Safari World, city tour, Sri Racha Zoo, hotels & transfers."
+          "title": "Bangkok Pattaya Tour Package, 4N/5D | GTC",
+          "description": "Bangkok Pattaya tour package, 4 nights / 5 days: temples, Coral Island and Safari World with lunch. Hotels, breakfast and entry tickets included. Enquire."
         }
       },
       "cta": {
@@ -2315,12 +2322,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Thailand Tour Package (7 Nights / 8 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Book Thailand 7N/8D Tour Package @30% Off Only from Goa",
-          "description": "Book 7 Nights 8 Days Thailand trip from Goa with 30% off. Visit Bangkok, Pattaya, Krabi & Phuket with Coral Island, Phi Phi Islands, city tours & transfers."
+          "title": "Thailand Tour Package, 7N/8D: Phuket & Krabi | GTC",
+          "description": "Thailand tour package, 7 nights / 8 days: Pattaya, Bangkok, Krabi and Phuket with a Phi Phi Island speedboat tour. Domestic flight included. Get a quote."
         }
       },
       "cta": {
@@ -2505,12 +2513,13 @@
           "meta": {
             "duration": "5 Nights / 6 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Hong Kong Macau Tour Package (5 Nights / 6 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "5n/6d Hong Kong Tour – 30% Off Only for Goa Residents",
-          "description": "Book your 5n/6d Hong Kong tour now with an exclusive 30% off for Goa only — iconic skyline views, shopping, luxury stays & seamless transfers."
+          "title": "Hong Kong Macau Tour Package, 5N/6D | GTC",
+          "description": "Hong Kong Macau tour package, 5 nights / 6 days: city tours, a full day at Ocean Park and return ferry tickets. Hotels with breakfast included. Enquire."
         }
       },
       "cta": {
@@ -2678,12 +2687,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Bhutan Tour Package (7 Nights / 8 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "7N/8D Bhutan Tour Package @30% Off Only from Goa",
-          "description": "Book 7 Nights 8 Days Bhutan trip from Goa at 30% off. Explore Thimphu,Punakha, Paro & Tiger’s Nest with guided tours, transfers, meals & hotel stay."
+          "title": "Bhutan Tour Package, 7N/8D with Tiger’s Nest | GTC",
+          "description": "Bhutan tour package, 7 nights / 8 days from Bagdogra: Thimphu, Punakha, Paro and the Tiger’s Nest hike. All meals, guide and permits included. Enquire."
         }
       },
       "cta": {
@@ -2862,12 +2872,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "Vietnam 7 Nights / 8 Days Tour Package"
         },
         "language": "en",
         "metadata": {
-          "title": "Vietnam 7N8D Tour Package @30% Off Only from Goa",
-          "description": "Grab 30% off on 8 Days Vietnam tour from Goa. Explore Hanoi, Ninh Binh, Ha Long Bay, Da Nang, Hoi An & Ho Chi Minh with cruises, tours & transfers. Book now!"
+          "title": "Vietnam 7N/8D Itinerary & Price from Goa | GTC",
+          "description": "Vietnam 7 nights / 8 days itinerary with Hanoi, Ninh Binh, a Ha Long Bay cruise, Da Nang and Ho Chi Minh City. Domestic flights included. See the price."
         }
       },
       "cta": {
@@ -3047,12 +3058,13 @@
           "meta": {
             "duration": "8 Nights / 9 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Turkey Tour Package (8 Nights / 9 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Turkey 8N/9D Tour Package @30% Off Only from Goa",
-          "description": "Book 8 Nights 9 Days Turkey tour from Goa at 30% off. Explore Istanbul, Cappadocia, Antalya & Pamukkale with flights, hotels, tours & private transfers."
+          "title": "Turkey Tour Package, 8N/9D with Pamukkale | GTC",
+          "description": "Turkey tour package, 8 nights / 9 days: Istanbul, Cappadocia, Konya, Antalya and Pamukkale. Two domestic flights and guides included. Get a quote now."
         }
       },
       "cta": {
@@ -3233,7 +3245,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "Ajanta & Ellora Tour",
-          "herotitle": " Ajanta Ellora Tour",
+          "herotitle": "Ajanta Ellora Tour Package from Goa (1 Night / 2 Days)",
           "subtitle": "1 Night 2 Days exploring UNESCO World Heritage Sites Ajanta & Ellora Caves from Goa",
           "backgroundImage": "/assets/hero/Ajanta-hero.webp",
           "meta": {
@@ -3244,8 +3256,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Ajanta Ellora Tour Package from Goa | Heritage Trip",
-          "description": "Book your Ajanta Ellora tour package from Goa. Explore UNESCO caves, ancient art, and heritage sites with guided tours, hotels, and hassle-free travel."
+          "title": "Ajanta Ellora Tour Package from Goa, 1N/2D | GTC",
+          "description": "Ajanta Ellora tour package from Goa, 1 night / 2 days with return flights to Aurangabad, hotel, guide and entry tickets. See both cave sites. Book now."
         }
       },
       "cta": {
@@ -3604,12 +3616,13 @@
             "duration": "2 Nights / 3 Days",
             "rating": "4.9/5 Rating",
             "description": "Experience Amritsar with our 3D/2N tour package—Golden Temple, Jallianwala Bagh, Partition Museum, Wagah Border ceremony & city sightseeing."
-          }
+          },
+          "herotitle": "Amritsar Tour Package from Goa (2 Nights / 3 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Best Amritsar Tour Package from Goa | Hotel, Sightseeing & Darshan",
-          "description": "Book Amritsar tour package from Goa with hotel, Golden Temple darshan & Wagah Border visit. Enjoy a 2N/3D spiritual trip. Limited seats—enquire now!."
+          "title": "Amritsar Tour Package from Goa, 2N/3D | GTC",
+          "description": "Amritsar tour package from Goa, 2 nights / 3 days: Golden Temple by day and night, Wagah Border and Jallianwala Bagh. Return flights included. Book now."
         }
       },
       "cta": {
@@ -3800,12 +3813,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Andaman Tour Package from Goa (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Andaman & Nicobar Tour from Goa - 6 Nights & 7 Days full tour",
-          "description": "Escape Goa for a vibrant Andaman & Nicobar adventure—discover coral beaches, island hopping, water sports, and expert-guided sightseeing. Book your island getaway now!"
+          "title": "Andaman Tour Package from Goa, 6N/7D | GTC",
+          "description": "Andaman tour package from Goa, 6 nights / 7 days: Port Blair, Havelock, Neil and Baratang. Return flights, ferries and snorkelling included. Get a quote."
         }
       },
       "cta": {
@@ -4044,12 +4058,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Baku Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": " 4n/5d Baku Luxury Tour – 30% Off Only for Goa Residents",
-          "description": "Explore Azerbaijan with our 6N/7D Baku Tour Package. Visit Gabala, Sheki, Shahdag, Quba, Gobustan, Yanar Dag and iconic Baku attractions. Book now!"
+          "title": "Baku Tour Package, 6N/7D: Gabala & Quba | GTC",
+          "description": "Baku tour package, 6 nights / 7 days: Gabala, Sheki, Shahdag, Quba and Gobustan. Cable cars, most meals and insurance included. See the itinerary."
         }
       },
       "cta": {
@@ -4236,12 +4251,13 @@
           "meta": {
             "duration": "2 Nights / 3 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Cabo Serai Goa Getaway (2 Nights / 3 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Cabo Serai Luxury Escape: Goa 2N/3D Getaway",
-          "description": "Experience Goa's hidden gem – Cabo Serai. Enjoy luxury cottages, nature walks, kayaking, spa, and breathtaking Arabian Sea views on a 2-night getaway."
+          "title": "Cabo Serai Goa Stay Package, 2N/3D | GTC",
+          "description": "Cabo Serai Goa getaway, 2 nights / 3 days in a luxury cottage with sea and forest views near Cabo de Rama. Breakfast and transfers included. Ask us now."
         }
       },
       "cta": {
@@ -4516,12 +4532,13 @@
           "meta": {
             "duration": "8 Nights / 9 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Cambodia and Laos Tour Package (8 Nights / 9 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "8N/9D Cambodia Tour Package from India | Exclusive Journey",
-          "description": "Explore Cambodia with our 8 N/9 D Cambodia tour package from India — ancient temples, vibrant culture, seamless travel. Book now for a truly unforgettable adventure!"
+          "title": "Cambodia Laos Tour Package, 8N/9D: Angkor Wat | GTC",
+          "description": "Cambodia and Laos tour package, 8 nights / 9 days: Luang Prabang, Vang Vieng, Phnom Penh and sunrise at Angkor Wat. Domestic flights included. Enquire."
         }
       },
       "cta": {
@@ -4709,12 +4726,13 @@
             "duration": "1 Day",
             "locations": 4,
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Dandeli Day Trip from Goa with Rafting and Safari"
         },
         "language": "en",
         "metadata": {
-          "title": "Dandeli Elephant Safari & Adventure Day Trip Package",
-          "description": "Experience a one-day Dandeli trip with elephant safari, jeep ride, river rafting, kayaking & natural jacuzzi. Perfect for wildlife & adventure lovers"
+          "title": "Dandeli Day Trip from Goa: Rafting & Safari | GTC",
+          "description": "Dandeli day trip from Goa with white-water rafting, kayaking, a natural jacuzzi, elephant safari and jungle jeep safari. Lunch and activity fees included."
         }
       },
       "cta": {
@@ -4892,7 +4910,7 @@
         "slug": "dandeli-2-day-tour-from-goa",
         "type": "domestic-trip",
         "hero": {
-          "herotitle": "Dandeli Tour Package with Elephant & Tiger Safari",
+          "herotitle": "Dandeli Tour Package from Goa (1 Night / 2 Days)",
           "subtitle": "1 Night 2 Days exploring Dandeli Wildlife Sanctuary with elephant interaction and tiger safari",
           "backgroundImage": "/assets/hero/Dandeli-hero.webp",
           "meta": {
@@ -4903,8 +4921,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Best Dandeli Tour Package from Goa | 1N/2D Adventure Trip Deals",
-          "description": "Experience thrilling rafting, kayaking & jungle stay in Dandeli from Goa. Perfect 2-day getaway. Book your adventure today!."
+          "title": "Dandeli Tour Package from Goa, 1N/2D | GTC",
+          "description": "Dandeli tour package from Goa, 1 night / 2 days: jungle safari, elephant camp, Syntheri Rocks and the Kali River. AC car and stay included. Book today."
         }
       },
       "cta": {
@@ -5269,12 +5287,13 @@
           "meta": {
             "duration": "5 Nights / 6 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Dubai Tour Package (5 Nights / 6 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Book Dubai Tour Package @30% off Only From Goa",
-          "description": "Enjoy a 5N/6D Dubai tour from Goa with 30% off. Includes Dhow Cruise, Desert Safari, Burj Khalifa, Aquarium, waterpark fun & city tours with transfers."
+          "title": "Dubai Tour Package, 5N/6D with Abu Dhabi | GTC",
+          "description": "Dubai tour package, 5 nights / 6 days: Burj Khalifa, desert safari, dhow cruise, Aquaventure and Abu Dhabi. 4-star hotel and tickets included. Enquire."
         }
       },
       "cta": {
@@ -5430,7 +5449,7 @@
         }
       }
     },
-    "dudhsagar-waterfal-excursion": {
+    "dudhsagar-waterfall-excursion": {
       "file_name": "Dudhsagar-and-Spice-Plantation-Day-Trip-package.html",
       "page": {
         "slug": "Dudhsagar-and-Spice-Plantation-Day-Trip-package",
@@ -5443,12 +5462,13 @@
             "duration": "1 Day",
             "locations": 3,
             "rating": "4.4/5 Rating"
-          }
+          },
+          "herotitle": "Dudhsagar Waterfall Day Trip from Goa with Spice Plantation"
         },
         "language": "en",
         "metadata": {
-          "title": "Dudhsagar Falls & Spice Plantation Day Trip for Foreigners",
-          "description": "Experience Goa’s Dudhsagar Falls, guided spice plantation excursion & traditional lunch on a full-day adventure. Private transport and scenic views await!."
+          "title": "Dudhsagar Waterfall & Spice Plantation Tour | GTC",
+          "description": "Dudhsagar Waterfall day trip from Goa with a forest jeep ride, spice plantation tour and Goan lunch. Small group of up to 6, entry fees paid. Book now."
         }
       },
       "cta": {
@@ -5626,12 +5646,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Georgia Tour Package (7 Nights / 8 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "6N/7D Georgia Tour Package – Flat 30% Off Only for Goa Residents | Book Now",
-          "description": "Explore Georgia with our 6N/7D tour package from Goa. Visit Tbilisi, Kazbegi & scenic Caucasus landscapes with special deals. Book your trip today!"
+          "title": "Georgia Tour Package, 7N/8D: Tbilisi & Gudauri | GTC",
+          "description": "Georgia tour package, 7 nights / 8 days: Tbilisi, Kakheti wine tasting, Borjomi, Vardzia, Gudauri and Kazbegi. Private car and breakfast included. Enquire."
         }
       },
       "cta": {
@@ -5812,12 +5833,13 @@
             "duration": "1 Day",
             "locations": 5,
             "rating": "4.1/5 Rating"
-          }
+          },
+          "herotitle": "Gokarna and Murdeshwar Day Trip from Goa"
         },
         "language": "en",
         "metadata": {
-          "title": "One-Day Gokarna & Murdeshwar Trip from Goa for Foreigners",
-          "description": "Explore Gokarna & Murdeshwar in a one-day trip from Goa. Visit ancient temples, Om Beach & Shiva statue—perfect for foreign travelers in India."
+          "title": "Gokarna & Murdeshwar Day Trip from Goa | GTC",
+          "description": "Gokarna and Murdeshwar day trip from Goa: Mahabaleshwar Temple, Om Beach and the giant Shiva statue by the sea. Private AC car, breakfast included."
         }
       },
       "cta": {
@@ -6003,7 +6025,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "4D/3N Golden Triangle Tour Package – Delhi Agra Jaipur Trip",
-          "herotitle": "Golden Triangle Express Getaway",
+          "herotitle": "Golden Triangle Tour Package from Goa (3 Nights / 4 Days)",
           "subtitle": "3 Nights 4 Days exploring Delhi, Agra, and Jaipur with guided tours and cultural experiences",
           "backgroundImage": "/assets/hero/Golden-Triangle-hero.webp",
           "meta": {
@@ -6014,8 +6036,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Golden Triangle Tour Package from Goa | 4 Day 3 Nights",
-          "description": "Book a 4 Day 3 Nights Golden Triangle tour package from Goa covering Delhi, Agra & Jaipur. Includes guided tours, hotels & transfers"
+          "title": "Golden Triangle Tour Package from Goa, 3N/4D | GTC",
+          "description": "Golden Triangle tour package from Goa, 3 nights / 4 days: Delhi, Agra and Jaipur. Return flights, 3-star hotels and monument tickets included. Book now."
         }
       },
       "cta": {
@@ -6228,12 +6250,13 @@
             "locations": 15,
             "rating": "4.8/5 Rating",
             "description": "Explore Karnataka’s heritage with our 2D/1N Hampi & Badami tour package from Goa. Includes hotel, breakfast, guides, cave temples, Stone Chariot & sightseeing"
-          }
+          },
+          "herotitle": "Hampi and Badami Tour Package from Goa (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Hampi & Badami Tour Package from Goa with Stay & Sightseeing",
-          "description": "Explore Hampi & Badami UNESCO heritage sites with a 1N/2D trip from Goa. Includes hotel stay, guided sightseeing, coracle ride & monument entry tickets."
+          "title": "Hampi & Badami Tour Package from Goa, 1N/2D | GTC",
+          "description": "Hampi and Badami tour package from Goa: temples and ruins on day 1, Badami cave temples and fort on day 2. AC vehicle, hotel and guide included. Book now."
         }
       },
       "cta": {
@@ -6471,12 +6494,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Japan Tour Package (7 Nights / 8 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "7n/8d Japan Luxury Tour Package – 30% Off Only for Goa",
-          "description": "Explore Japan in style with our 7n/8d luxury tour package — 30% off exclusively for Goa residents. Tokyo, Kyoto, Osaka, bullet train rides & premium stays. Limited seats!"
+          "title": "Japan Tour Package, 7N/8D: Tokyo, Kyoto, Osaka | GTC",
+          "description": "Japan tour package, 7 nights / 8 days: Tokyo, Mount Fuji, Kyoto, Nara and Osaka with bullet train tickets and guided tours included. Get a quote today."
         }
       },
       "cta": {
@@ -6651,7 +6675,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "Jodhpur & Udaipur (4 Nights - 5 days)",
-          "herotitle": "Royal Rajasthan: Jodhpur & Udaipur Escapey",
+          "herotitle": "Jodhpur Udaipur Tour Package (4 Nights / 5 Days)",
           "subtitle": "4 nights and 5 days exploring Jodhpur and Udaipur with guided tours and rich cultural experiences",
           "backgroundImage": "/assets/hero/Jodhpur-Udaipur-hero.webp",
           "meta": {
@@ -6662,8 +6686,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "4N/5D Jodhpur Udaipur Tour Package from Goa | GTC",
-          "description": "Book your Jodhpur Udaipur tour package from Goa and explore forts, palaces & lakes. Enjoy 4N/5D itinerary, hotels, sightseeing & hassle-free travel planning."
+          "title": "Jodhpur Udaipur Tour Package, 4N/5D | GTC",
+          "description": "Jodhpur Udaipur tour package, 4 nights / 5 days: Mehrangarh Fort, City Palace and the Bagore Ki Haveli show. AC car and breakfast included. Get a quote."
         }
       },
       "cta": {
@@ -6890,12 +6914,13 @@
             "duration": "5 Nights / 6 Days",
             "locations": 4,
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Kashmir Tour Package (5 Nights / 6 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Kashmir Tour Package from Goa | Best Deals & Itinerary",
-          "description": "Book your Kashmir tour package from Goa with best deals. Explore Srinagar, Gulmarg & Pahalgam with customized itinerary, hotels, and hassle-free travel."
+          "title": "Kashmir Tour Package, 5N/6D with Houseboat | GTC",
+          "description": "Kashmir tour package, 5 nights / 6 days: Srinagar, Gulmarg, Pahalgam and Sonamarg with a houseboat night and shikara ride. Dinner included. Get a quote."
         }
       },
       "cta": {
@@ -7122,12 +7147,13 @@
           "meta": {
             "duration": "4 Nights / 5 Days",
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "Kazakhstan Tour Package: Almaty (4 Nights / 5 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "4N/5D Kazakhstan Tour Package from Goa – Mountains, Lakes & City Escape Deal",
-          "description": "Explore Almaty with our 4N/5D Kazakhstan tour package from Goa. Visit ski resorts, lakes & city attractions with special deals. Book your international escape today!"
+          "title": "Kazakhstan Tour Package, 4N/5D: Almaty | GTC",
+          "description": "Kazakhstan tour package, 4 nights / 5 days in Almaty: Shymbulak gondola, Kok Tobe Hill, Green Bazaar and a city tour. Hotel and breakfast included."
         }
       },
       "cta": {
@@ -7282,7 +7308,7 @@
         "slug": "luxury-yacht-day-tour-goa",
         "type": "",
         "hero": {
-          "herotitle": "Luxury Yacht Tour: Sunset to Dinner Experience",
+          "herotitle": "Luxury Yacht Tour in Goa: Sunset, Pool and Dinner",
           "subtitle": "An exclusive  premium experience with infinity pool, live DJ, gourmet dining, and sunset views",
           "backgroundImage": "/assets/hero/Luxury-Yacht-Goa-hero.webp",
           "meta": {
@@ -7293,8 +7319,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Luxury Yacht Day Tour Goa: Private Cruise, Sunset & Premium Experience",
-          "description": "Enjoy a luxury yacht day tour in Goa with private cruise, sunset views & premium onboard experience. Perfect for parties, couples & unforgettable moments!"
+          "title": "Luxury Yacht Tour in Goa with Dinner & DJ | GTC",
+          "description": "Luxury yacht tour in Goa from 4 PM to 10 PM with an infinity pool, live DJ, welcome drinks, BBQ and sushi dinner. Hotel transfers included. Book now."
         }
       },
       "cta": {
@@ -7485,12 +7511,13 @@
             "duration": "Full Day",
             "rating": "4.6/5 Rating",
             "description": "Book a Mumbai Day Tour Package from Goa featuring flights, breakfast, Taj Tea, guided sightseeing, Dharavi tour, markets & iconic landmarks."
-          }
+          },
+          "herotitle": "Mumbai Day Trip from Goa with Flight and Guide"
         },
         "language": "en",
         "metadata": {
-          "title": "Mumbai Day Trip from Goa for Foreign Travelers",
-          "description": "Fly from Goa for a one-day Mumbai tour. Explore Gateway of India,Dharavi, Dhobi Ghat & UNESCO sites with a guide—perfect for foreign travelers in India."
+          "title": "Mumbai Day Trip from Goa with Flight & Guide | GTC",
+          "description": "Mumbai day trip from Goa with a morning flight, English-speaking guide, Gateway of India, CST and Dharavi, then an overnight AC train back. Book now."
         }
       },
       "cta": {
@@ -7714,12 +7741,13 @@
             "duration": "1 Day",
             "locations": 5,
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Netravali Day Trip: Wildlife Sanctuary, Waterfall and Villages"
         },
         "language": "en",
         "metadata": {
-          "title": "Netravali Day Trip: Wildlife, Waterfalls & Goan Villages",
-          "description": "Explore Netravali Wildlife Sanctuary, Bubbling Lake, waterfalls & scenic Goan villages on a one-day trip. Perfect nature escape for travelers in India!"
+          "title": "Netravali Wildlife & Waterfall Day Trip, Goa | GTC",
+          "description": "Netravali day trip in Goa: wildlife sanctuary, waterfall trek, the Bubbling Lake and quiet Goan villages. Guide, Goan lunch and entry fees included."
         }
       },
       "cta": {
@@ -7922,12 +7950,13 @@
             "duration": "1 Night / 2 Days",
             "rating": "4.9/5 Rating",
             "description": "Explore Gol Gumbaz, Aihole & Pattadakal with our 2D/1N Bijapur tour package from Goa. Includes hotel stay, guide, taxi & sightseeing for a perfect heritage getaway"
-          }
+          },
+          "herotitle": "Bijapur Tour Package from Goa (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Bijapur Heritage Tour Package from Goa | 2N/3D Historical Trip – Book Now",
-          "description": "Book Bijapur heritage tour package from Goa with hotel & sightseeing. Explore Gol Gumbaz, forts & monuments. Limited slots—enquire now!."
+          "title": "Bijapur Tour Package from Goa, 1N/2D | GTC",
+          "description": "Bijapur tour package from Goa, 1 night / 2 days: Gol Gumbaz, Ibrahim Rauza, Pattadakal and Aihole temples. AC car, hotel and tickets included. Book now."
         }
       },
       "cta": {
@@ -8101,7 +8130,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "Hyderabad Trip",
-          "herotitle": "Hyderabad Heritage Tour",
+          "herotitle": "Hyderabad Tour Package from Goa (1 Night / 2 Days)",
           "subtitle": "1 Night 2 Days exploring Hyderabad's heritage including Golconda Fort, Charminar, and Chowmahalla Palace",
           "backgroundImage": "/assets/hero/Hyderabad-hero.webp",
           "meta": {
@@ -8112,8 +8141,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Hyderabad Tour Package from Goa – Culture & City Highlights",
-          "description": "Explore Hyderabad’s iconic sights from Goa — Charminar, Golconda Fort, local culture & cuisine with flights, transfers & guided experiences included."
+          "title": "Hyderabad Tour Package from Goa, 1N/2D | GTC",
+          "description": "Hyderabad tour package from Goa, 1 night / 2 days: Charminar, Golconda Fort, Chowmahalla Palace and Salar Jung Museum. Flights included. Book now."
         }
       },
       "cta": {
@@ -8289,12 +8318,13 @@
             "duration": "3 Nights / 4 Days",
             "rating": "4.9/5 Rating",
             "description": "Explore Jodhpur and Jaisalmer with our 3N/4D Jodhpur tour package. Visit forts, dunes, temples, and enjoy guided sightseeing with comfortable stays."
-          }
+          },
+          "herotitle": "Jodhpur Jaisalmer Tour Package from Goa (3 Nights / 4 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Jodhpur Tour Package from Goa | 2N/3D Blue City Trip – Book Now",
-          "description": "Experience the royal beauty of Jodhpur from Goa. Visit forts, palaces & local markets. Book your Rajasthan trip today!"
+          "title": "Jodhpur Jaisalmer Tour Package from Goa, 3N/4D | GTC",
+          "description": "Jodhpur Jaisalmer tour package from Goa, 3 nights / 4 days: Mehrangarh Fort, Jaisalmer Fort and a Sam Sand Dunes camp. Return flights included. Book now."
         }
       },
       "cta": {
@@ -8506,12 +8536,13 @@
             "duration": "5 Nights / 6 Days",
             "locations": 4,
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Kerala Tour Package from Goa (5 Nights / 6 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Kerala Group Tour from Goa – 6 Days of Scenic Beauty",
-          "description": "Experience the serene beauty of Kerala with this 5 nights 6 days trip through Cochin, Munnar, Thekkady & Alleppey"
+          "title": "Kerala Tour Package from Goa, 5N/6D | GTC",
+          "description": "Kerala tour package from Goa, 5 nights / 6 days: Cochin, Munnar, Thekkady and an Alleppey houseboat. Private car and breakfast included. Get a quote."
         }
       },
       "cta": {
@@ -8739,12 +8770,13 @@
             "duration": "6 Nights / 7 Days",
             "locations": "7+ Locations",
             "rating": "4.8/5"
-          }
+          },
+          "herotitle": "Ladakh Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Ladakh Tour Package from Goa | 6 Nights, 7 Days",
-          "description": "Plan a 7-day Ladakh tour from Goa covering Leh, Nubra Valley, Turtuk and Pangong Lake, with mountain passes, monasteries and local culture."
+          "title": "Ladakh Tour Package, 6N/7D: Nubra & Pangong | GTC",
+          "description": "Ladakh tour package, 6 nights / 7 days: Leh, Khardung La, Nubra, Turtuk and Pangong Lake. Permits, breakfast, dinner and oxygen support included. Enquire."
         }
       },
       "cta": {
@@ -8983,12 +9015,13 @@
           "meta": {
             "duration": "3 Nights / 4 Days",
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Lakshadweep Tour Package from Goa (3 Nights / 4 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Lakshadweep 3N4D Tour Package | Global Tourist Centre",
-          "description": "Book a 3 Nights 4 Days Lakshadweep tour from Goa. Includes hotel stay, guide, and transportation."
+          "title": "Lakshadweep Tour Package from Goa, 3N/4D | GTC",
+          "description": "Lakshadweep tour package from Goa, 3 nights / 4 days in Agatti with flights, beach villa, all meals, permit, snorkelling and kayaking included. Book early."
         }
       },
       "cta": {
@@ -9187,12 +9220,13 @@
             "duration": "2 Nights / 3 Days",
             "rating": "4.6/5 Rating",
             "description": "Book a 3D/2N Mathura Tour Package covering Vrindavan, Govardhan & top Krishna temples. Includes transfers, sightseeing & hotel stay. Perfect spiritual getaway."
-          }
+          },
+          "herotitle": "Mathura Vrindavan Tour Package from Goa (2 Nights / 3 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Book Mathura Tour Package from Goa – Vrindavan Darshan & Temple Tour",
-          "description": "Experience a divine journey to Mathura & Vrindavan from Goa. Includes temple darshan, stay & transfers. Book your Krishna yatra today!"
+          "title": "Mathura Vrindavan Tour Package from Goa, 2N/3D | GTC",
+          "description": "Mathura Vrindavan tour package from Goa, 2 nights / 3 days: Krishna Janmabhoomi, Banke Bihari and Prem Mandir. Return flights and hotel included. Book now."
         }
       },
       "cta": {
@@ -9387,12 +9421,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Meghalaya Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "6N7D Meghalaya Tour Package | Scotland of the East",
-          "description": "Explore Meghalaya's living root bridges, crystal-clear rivers, waterfalls, and Kaziranga National Park in this 7-day adventure."
+          "title": "Meghalaya Tour Package, 6N/7D with Kaziranga | GTC",
+          "description": "Meghalaya tour package, 6 nights / 7 days: Shillong, Cherrapunjee, Dawki and a Kaziranga rhino safari. All meals and permits included. Get a quote today."
         }
       },
       "cta": {
@@ -9633,12 +9668,13 @@
           "meta": {
             "duration": "9 Nights / 10 Days",
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "North India Tour Package (9 Nights / 10 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "North India Tour Package from Goa | Heritage Tour Deals",
-          "description": "Book your North India tour package from Goa and explore Delhi, Agra & Jaipur. Enjoy heritage sites, guided tours, hotels, and hassle-free travel planning."
+          "title": "North India Tour Package, 9N/10D with Safari | GTC",
+          "description": "North India tour package, 9 nights / 10 days: Golden Temple, Delhi, Taj Mahal, Jaipur and a Ranthambore tiger safari. Hotels and AC car included. Enquire now."
         }
       },
       "cta": {
@@ -9915,12 +9951,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Rajasthan Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Rajasthan Tour Package – 7-Day Royal Rajasthan Experience | Global Tourist Centre",
-          "description": "Explore majestic forts, palaces & heritage cities with our premium Rajasthan tour package. 7 days, private AC transport, heritage hotels. Book now & embark on your royal journey!"
+          "title": "Rajasthan Tour Package, 6N/7D: 3 Royal Cities | GTC",
+          "description": "Rajasthan tour package, 6 nights / 7 days in Jaipur, Jodhpur and Udaipur. Heritage hotels, AC car and a Lake Pichola boat ride included. Get a quote."
         }
       },
       "cta": {
@@ -10162,12 +10199,13 @@
             "duration": "1 Night / 2 Days",
             "locations": 5,
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "Shimoga Tour Package from Goa (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Goa to Shimoga Safari: Yana Caves & Jog Falls 2D Trip",
-          "description": "Experience a 2-day nature & wildlife retreat from Goa. Explore Yana Caves, Shimoga safari, Aghoreshwara Temple & Jog Falls with guided tours."
+          "title": "Shimoga Tour Package from Goa, 1N/2D | GTC",
+          "description": "Shimoga tour package from Goa, 1 night / 2 days: Yana rock formations, forest safari, Ikkeri temple and Jog Falls. Hotel, dinner and breakfast included."
         }
       },
       "cta": {
@@ -10369,12 +10407,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Sikkim and Darjeeling Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Sikkim Tour from Goa – 6 Nights & 7 Days | Global Tourist Centre",
-          "description": "Book a 6 Nights 7 Days Sikkim tour from Goa. Includes hotel stay, guide, and transportation."
+          "title": "Sikkim Darjeeling Tour Package, 6N/7D | GTC",
+          "description": "Sikkim Darjeeling tour package, 6 nights / 7 days: Gangtok, Tsomgo Lake, Nathula, Pelling and Darjeeling. All meals and permits included. Enquire now."
         }
       },
       "cta": {
@@ -10615,12 +10654,13 @@
             "duration": "6 Nights / 7 Days",
             "locations": 15,
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Tamil Nadu Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Tamil Nadu 7-day Tour Package | Global Tourist Centre",
-          "description": "Book a 7 Nights 8 Days Tamil Nadu tour from Goa. Includes hotel stay, guide, and transportation."
+          "title": "Tamil Nadu Tour Package, 6N/7D: Temples & Ooty | GTC",
+          "description": "Tamil Nadu tour package, 6 nights / 7 days: Kanyakumari, Rameshwaram, Madurai, Ooty and Coonoor. AC cab, hotels and daily breakfast included. Enquire now."
         }
       },
       "cta": {
@@ -10855,7 +10895,7 @@
         "type": "domestic-trip",
         "hero": {
           "title": "2N/3D Varanasi Tour Package",
-          "herotitle": "3D/2N Spiritual Varanasi Journey",
+          "herotitle": "Varanasi Tour Package from Goa (2 Nights / 3 Days)",
           "subtitle": "A spiritual journey to the ancient city of Varanasi with Sarnath, Ganga Aarti, temple tours, and Ganges boat ride",
           "backgroundImage": "/assets/hero/Varanasi-hero.webp",
           "meta": {
@@ -10866,8 +10906,8 @@
         },
         "language": "en",
         "metadata": {
-          "title": "Varanasi Tour Package from Goa | 2N/3D Spiritual Trip – Book Now",
-          "description": "Experience the spiritual charm of Varanasi with our Goa tour package. Includes temples, Ganga Aarti & stay. Book your divine journey today!"
+          "title": "Varanasi Tour Package from Goa, 2N/3D | GTC",
+          "description": "Varanasi tour package from Goa, 2 nights / 3 days: Ganga Aarti, Kashi Vishwanath, Sarnath and a sunrise boat ride. Return flights included. Book now."
         }
       },
       "cta": {
@@ -11057,12 +11097,13 @@
           "meta": {
             "duration": "4 Nights / 5 Days",
             "rating": "4.7/5 Rating"
-          }
+          },
+          "herotitle": "Bali Tour Package (4 Nights / 5 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "4n/5d Bali Luxury Tour – 30% Off Only for Goa Residents | Global Tourist Centre",
-          "description": "Unwind on a premium 4n/5d Bali luxury tour with Global Tourist Centre — Escape to Bali's beaches, rice-terraces, temples & spa retreats. Exclusive 30% off for Goa residents only. Limited seats — book your tropical escape now!"
+          "title": "Bali Tour Package, 4N/5D with Nusa Penida | GTC",
+          "description": "Bali tour package, 4 nights / 5 days: Nusa Penida island tour, Balinese spa, Bali Swing and water sports. Hotel and breakfast included. Get a free quote."
         }
       },
       "cta": {
@@ -11224,12 +11265,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "Nepal Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Nepal 6N/7D Tour Package @30% Off Only from Goa",
-          "description": "Explore Nepal 6N/7D trip from Goa with 30% off. Visit Kathmandu, Chitwan Jungle Safari & Pokhara. Includes hotels, transfers, guide & cultural tours."
+          "title": "Nepal Tour Package, 6N/7D: Pokhara & Chitwan | GTC",
+          "description": "Nepal tour package, 6 nights / 7 days: Kathmandu, Chitwan jungle safari and Pokhara. Hotels, breakfast, guide and airport transfers included. Enquire now."
         }
       },
       "cta": {
@@ -11716,12 +11758,13 @@
           "meta": {
             "duration": "6 Nights / 7 Days",
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Singapore Malaysia Tour Package (6 Nights / 7 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "6N7D Singapore & Malaysia Tour Package @30% Off Only from Goa",
-          "description": "Book 6N/7D Singapore & Malaysia tour from Goa with 30% off. Includes city tour, Sentosa, Universal Studios, Gardens by the Bay, Marina Bay Sands & Night Safari."
+          "title": "Singapore Malaysia Tour Package, 6N/7D | GTC",
+          "description": "Singapore Malaysia tour package with Universal Studios, Sentosa, Night Safari, Gardens by the Bay and Kuala Lumpur. See the itinerary and get a quote."
         }
       },
       "cta": {
@@ -11902,12 +11945,13 @@
           "meta": {
             "duration": "7 Nights / 8 Days",
             "rating": "4.6/5 Rating"
-          }
+          },
+          "herotitle": "Sri Lanka Tour Package (7 Nights / 8 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "7n/8d Sri Lanka Luxury Tour – 30% Off Only for Goa Residents",
-          "description": "Explore Sri Lanka in 7n/8d with top-luxury stays, private transfers & curated experiences — now at 30% off only for Goa residents. Limited-time offer, book now!"
+          "title": "Sri Lanka Tour Package, 7N/8D: Hills & Beach | GTC",
+          "description": "Sri Lanka tour package, 7 nights / 8 days: Kandy, Nuwara Eliya, Bentota, Galle and Colombo. Breakfast, dinner and a river safari included. Get a quote."
         }
       },
       "cta": {
@@ -12087,12 +12131,13 @@
           "meta": {
             "duration": "5 Nights / 6 Days",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "Turkey 5 Nights / 6 Days: Istanbul and Cappadocia"
         },
         "language": "en",
         "metadata": {
-          "title": "Book 5N/6D Turkey Tour Package @30% Off Only from Goa",
-          "description": "Book 5 Nights 6 Days Turkey tour from Goa with 30% off. Explore Cappadocia caves, Istanbul highlights, Bosphorus cruise, bazaars & historic palaces."
+          "title": "Turkey 5N/6D Tour: Istanbul & Cappadocia | GTC",
+          "description": "Turkey 5 nights / 6 days tour of Istanbul and Cappadocia with 4-star hotels, a Bosphorus cruise and return domestic flights included. See the itinerary."
         }
       },
       "cta": {
@@ -12258,12 +12303,13 @@
           "meta": {
             "duration": "5 Nights / 6 Days",
             "rating": "4.5/5 Rating"
-          }
+          },
+          "herotitle": "Vietnam 5 Nights / 6 Days Tour: Hanoi, Ha Long Bay and Da Nang"
         },
         "language": "en",
         "metadata": {
-          "title": "5N6D Vietnam Tour Package from Goa - Book now",
-          "description": "Book a 5 Nights 6 Days Vietnam trip package including Hanoi, Ha Long Bay, Da Nang & Hoi An. Includes guided tours, cruises & cultural experiences."
+          "title": "Vietnam 5N/6D Tour: Hanoi, Ha Long, Da Nang | GTC",
+          "description": "Vietnam 5 nights / 6 days tour: Hanoi, Ninh Binh, a Ha Long Bay day cruise, Hoi An and Ba Na Hills. Hotels, one domestic flight and guide included."
         }
       },
       "cta": {
@@ -12431,12 +12477,13 @@
             "duration": "5 Nights / 6 Days",
             "locations": 20,
             "rating": "4.9/5 Rating"
-          }
+          },
+          "herotitle": "Golden Triangle Tour: Delhi, Agra and Jaipur (5 Nights / 6 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Golden Triangle Tour - Delhi, Agra, Jaipur | Global Tourist Centre",
-          "description": "Explore India's Golden Triangle with our 5N6D tour covering Delhi, Agra, and Jaipur. Experience iconic monuments, rich history, and vibrant culture."
+          "title": "Golden Triangle Tour, 5N/6D: Delhi Agra Jaipur | GTC",
+          "description": "Golden Triangle tour, 5 nights / 6 days in Delhi, Agra and Jaipur with 4-star hotels, breakfast, dinner and a private AC car. Ask us for today’s price."
         }
       },
       "cta": {
@@ -12742,12 +12789,13 @@
           "meta": {
             "duration": "Full Day Trip (08:00 – 20:00)",
             "rating": "4.8/5 Rating"
-          }
+          },
+          "herotitle": "South Goa Sightseeing Tour with Mandovi Sunset Cruise"
         },
         "language": "en",
         "metadata": {
-          "title": "South Goa Sightseeing with Sunset Cruise",
-          "description": "Book your full-day South Goa tour with a spectacular sunset cruise on the Mandovi River."
+          "title": "South Goa Sightseeing & Mandovi Sunset Cruise | GTC",
+          "description": "Full-day South Goa sightseeing with Old Goa churches, two temples, Dona Paula and a sunset cruise on the Mandovi River. Ask us for today’s price."
         }
       },
       "cta": {
@@ -12913,12 +12961,13 @@
             "locations": 12,
             "rating": "4.8/5 Rating",
             "description": "Explore Hampi from Goa on a 1-night, 2-day trip. Discover ancient temples, royal ruins, the Stone Chariot and stunning sunset views with a private tour."
-          }
+          },
+          "herotitle": "Hampi Tour Package from Goa (1 Night / 2 Days)"
         },
         "language": "en",
         "metadata": {
-          "title": "Hampi Tour from Goa | 1 Night & 2 Days Hampi Trip",
-          "description": "Explore Hampi from Goa on a 1-night, 2-day trip. Discover ancient temples, royal ruins, the Stone Chariot and stunning sunset views with a private tour."
+          "title": "Hampi Tour Package from Goa, 1N/2D | GTC",
+          "description": "Hampi tour package from Goa, 1 night / 2 days: Vijaya Vittala Temple, Virupaksha Temple and a coracle ride at Sanapur Lake. Hotel and guide included."
         }
       },
       "cta": {

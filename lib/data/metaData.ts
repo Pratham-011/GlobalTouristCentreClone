@@ -122,7 +122,7 @@ export const metaData: Record<string, any> = {
       duration: "6 Days",
     },
   },
-  "dudhsagar-waterfal-excursion": {
+  "dudhsagar-waterfall-excursion": {
     meta: {
       duration: "1 Day",
       locations: 3,

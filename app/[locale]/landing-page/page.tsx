@@ -10,8 +10,8 @@ const CuratedTravel = dynamic(() => import("./CuratedTravel"));
 import Signature from "./Signature"
 import Hero from "./Hero"
 import type { Metadata } from "next";
-import Script from "next/script";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { ogImage } from "@/lib/seo/og-image";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 
 /* ------------------------------------------------------------------ */
 /* TYPES */
@@ -23,14 +23,14 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = params.locale ;
   const t = getTranslations(locale);
 
-  const image ="/assets/luxury-travel-destination-mountains-sunset.webp";
+  const image =ogImage("/assets/luxury-travel-destination-mountains-sunset.webp");
   const canonical = `https://globaltouristcentre.com/${locale}/landing-page/`;
 
   const meta = t.metadata.landingPage;
@@ -88,89 +88,6 @@ export default function LandingPage() {
       </a>
       {/* MAIN LANDMARK (IMPORTANT) */}
       <main id="main-content">
-        {/* JSON-LD Schema */}
-        <Script
-          id="landing-page-schema-locale"
-          type="application/ld+json"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@graph": [
-                {
-                  "@type": "Organization",
-                  "@id": "https://globaltouristcentre.com/#organization/",
-                  name: "Global Tourist Centre",
-                  url: "https://globaltouristcentre.com/",
-                  logo: "https://globaltouristcentre.com/logo.webp/",
-                  foundingDate: "2010",
-                  sameAs: [
-                    "https://www.instagram.com/globaltouristcentre",
-                    "https://www.facebook.com/globaltouristcentre",
-                  ],
-                },
-                {
-                  "@type": "TravelAgency",
-                  "@id": "https://globaltouristcentre.com/#travelagency",
-                  name: "Global Tourist Centre",
-                  url: "https://globaltouristcentre.com/landing-page",
-                  priceRange: "$$",
-                  address: {
-                    "@type": "PostalAddress",
-                    addressLocality: "Goa",
-                    addressCountry: "IN",
-                  },
-                  aggregateRating: {
-                    "@type": "AggregateRating",
-                    ratingValue: "4.9",
-                    reviewCount: "10000",
-                  },
-                },
-                {
-                  "@type": "Offer",
-                  name: "Free Airport Pickup with Every Tour",
-                  description:
-                    "Free luxury airport transfer included with every tour booking. Valid for new bookings only.",
-                  price: "0",
-                  priceCurrency: "USD",
-                  availability: "https://schema.org/InStock",
-                  seller: {
-                    "@id": "https://globaltouristcentre.com/#travelagency",
-                  },
-                },
-                {
-                  "@type": "FAQPage",
-                  mainEntity: [
-                    {
-                      "@type": "Question",
-                      name: "Do Goa tour packages include airport pickup?",
-                      acceptedAnswer: {
-                        "@type": "Answer",
-                        text: "Yes. All Goa tour packages booked with Global Tourist Centre include free airport pickup for a safe and comfortable arrival.",
-                      },
-                    },
-                    {
-                      "@type": "Question",
-                      name: "How long has Global Tourist Centre been operating?",
-                      acceptedAnswer: {
-                        "@type": "Answer",
-                        text: "Global Tourist Centre has been designing curated luxury travel experiences since 2010.",
-                      },
-                    },
-                    {
-                      "@type": "Question",
-                      name: "Are these tours suitable for families and couples?",
-                      acceptedAnswer: {
-                        "@type": "Answer",
-                        text: "Yes. Our tours are ideal for families, honeymoon couples, and travelers seeking premium experiences.",
-                      },
-                    },
-                  ],
-                },
-              ],
-            }),
-          }}
-        />
 
         {/* Hero Section (must contain ONE H1 internally) */}
         <Hero />

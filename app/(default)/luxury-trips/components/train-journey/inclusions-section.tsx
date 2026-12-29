@@ -55,7 +55,7 @@ export function InclusionsSection({ data, excursions }: InclusionsSectionProps) 
                 backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='4'%3E%3Crect width='1' height='1' x='0' y='0' fill='%23004e59' opacity='0.08'/%3E%3Crect width='1' height='1' x='2' y='2' fill='%23004e59' opacity='0.08'/%3E%3C/svg%3E")`,
             }} />
 
-            <style>{`
+            <style dangerouslySetInnerHTML={{ __html: `
                 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
 
                 .inclusions-grid {
@@ -103,7 +103,7 @@ export function InclusionsSection({ data, excursions }: InclusionsSectionProps) 
                         margin-right: 0 !important;
                     }
                 }
-            `}</style>
+            ` }} />
 
             <div style={{ maxWidth: "1000px", margin: "0 auto", padding: "0 16px", position: "relative" }}>
 

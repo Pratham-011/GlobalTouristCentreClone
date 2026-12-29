@@ -35,6 +35,8 @@ interface TourItineraryProps {
   tracks?: ItineraryTracks;
   /** Tab labels — typically price.*.badge when available. */
   tabLabels?: ItineraryTabLabels;
+  /** Set to false when the page already has a heading above the days. */
+  showHeading?: boolean;
 }
 
 function isSplitTracks(
@@ -132,6 +134,7 @@ export default function TourItinerary({
   items,
   tracks,
   tabLabels,
+  showHeading = true,
 }: TourItineraryProps) {
   const { t } = useI18n();
   const baseId = useId();
@@ -182,8 +185,13 @@ export default function TourItinerary({
   );
 
   return (
-    <section className="bg-gradient-to-b from-slate-50 to-white py-20">
+    <section
+      className={`bg-gradient-to-b from-slate-50 to-white ${
+        showHeading ? "py-20" : "py-10"
+      }`}
+    >
       <div className="max-w-5xl mx-auto px-4">
+        {showHeading && (
         <div className="text-center mb-10 sm:mb-16">
           <h2 className="font-serif text-4xl font-bold text-slate-900 mb-3">
             {t.destinations.tour.itinerarytitle}
@@ -192,6 +200,7 @@ export default function TourItinerary({
             {t.destinations.tour.itinararysubtitle}
           </p>
         </div>
+        )}
 
         {split && (
           <div
@@ -246,7 +255,7 @@ export default function TourItinerary({
               aria-labelledby={`${baseId}-tab-${key}`}
               hidden={activeTrack !== key}
             >
-              {activeTrack === key && <DayList items={tracks[key]} />}
+              <DayList items={tracks[key]} />
             </div>
           ))
         ) : (

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 // @ts-nocheck
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 
 import { LuxuryClient } from "./categoey-client";
 import { TrainJourneyClient } from "../components/train-journey/train-journey-client";
@@ -19,7 +20,7 @@ const DESTINATION_SLUGS = [
 ] as const;
 
 const TRAIN_SLUGS = [
-  "mahraja-train-tour-package",
+  "maharaja-train-tour-package",
 ] as const;
 
 const VALID_SLUGS = [...DESTINATION_SLUGS, ...TRAIN_SLUGS] as const;
@@ -67,9 +68,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const image = isTrain
-    ? t.luxuryTrain?.[destinationSlug]?.image
-    : luxuryPageContent[destinationSlug as DestinationSlug]?.image;
+  const image = ogImage(
+    isTrain
+      ? t.luxuryTrain[destinationSlug].hero.background_image
+      : luxuryPageContent[destinationSlug as DestinationSlug].image
+  );
 
   const canonical = `https://globaltouristcentre.com/${locale}/luxury-trips/${destinationSlug}/`;
 

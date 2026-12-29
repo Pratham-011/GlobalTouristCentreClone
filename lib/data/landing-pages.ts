@@ -1,7 +1,7 @@
 /* ------------------------------------------------------------------ */
 /* Google Ads landing pages — one config per destination.             */
 /* Structure follows the agreed layout: hero, lead form, packages,    */
-/* destination tiles, reviews, gallery, FAQ.                          */
+/* tour details, destination tiles, gallery, FAQ.                          */
 /* ------------------------------------------------------------------ */
 
 export type LandingPackage = {
@@ -11,6 +11,8 @@ export type LandingPackage = {
   route: string;
   image: string;
   highlights: string[];
+  /** Page with the full itinerary, when it is not on this page. */
+  href?: string;
 };
 
 export type LandingTile = {
@@ -23,6 +25,11 @@ export type LandingFaq = { q: string; a: string };
 
 export type LandingPageData = {
   slug: string;
+  /** Tour whose itinerary, inclusions and best time are shown on this page. */
+  tourSlug?: string;
+  /** Used when the page has no single tour. */
+  bestTime?: string;
+  related?: string[];
   /** Short label used in the form subject line and the thank-you page */
   destination: string;
   titleTag: string;
@@ -68,10 +75,10 @@ export const BUDGETS = [
 const SINGAPORE: LandingPageData = {
   slug: "singapore-malaysia-tour-packages",
   destination: "Singapore & Malaysia",
-  titleTag: "Singapore Malaysia Tour Packages for Families & Couples",
+  titleTag: "Singapore Malaysia Tour Packages from Goa | GTC",
   metaDescription:
-    "Explore Singapore and Malaysia with customised tour packages for families and couples. Enjoy exciting attractions, comfortable stays and memorable experiences with Global Tourist Centre.",
-  h1: "Best Singapore Malaysia Tour Package From Goa",
+    "Singapore Malaysia tour packages from Goa from ₹52,499 per person. See Marina Bay, Sentosa, Universal Studios and Kuala Lumpur. Ask for a free quote.",
+  h1: "Singapore Malaysia Tour Packages from Goa",
   intro:
     "Discover Singapore's iconic skyline, exciting attractions and vibrant city life, then experience Malaysia's cultural charm, beautiful landscapes and family-friendly adventures. Choose from thoughtfully planned tour packages for families and couples, with transparent pricing and customisable itineraries.",
   priceFrom: "₹52,499",
@@ -88,7 +95,7 @@ const SINGAPORE: LandingPageData = {
       price: "₹52,499",
       route: "Singapore – Kuala Lumpur",
       image: "/assets/destinations/Singapore/Marina Bay Sands.webp",
-      highlights: ["5-star stays", "Sightseeing", "Transfers", "Breakfast"],
+      highlights: ["Hotel stay", "Sightseeing", "Transfers", "Breakfast"],
     },
   ],
   tiles: [
@@ -125,26 +132,27 @@ const SINGAPORE: LandingPageData = {
     "/assets/destinations/Singapore/Petronas Twin Towers.webp",
     "/assets/destinations/Singapore/Batu Caves.webp",
   ],
+  tourSlug: "singapore-malaysia-tour-package",
   faqs: [
     {
-      q: "How long is the flight from Goa to Singapore?",
-      a: "There are generally no regular nonstop flights from Goa to Singapore, so travellers usually connect through another city. The total journey typically takes around 7–12 hours or more, depending on the connecting airport and layover time. We can help you find suitable flight options from Goa based on your travel dates and preferred schedule.",
+      q: "How do I fly from Goa to Singapore?",
+      a: "Most travellers connect through a city such as Bengaluru, Mumbai or Chennai, because direct flights from Goa are rare. Plan for about 7 to 12 hours in total. We can suggest flights that match the first day of the tour.",
     },
     {
-      q: "What's included in the Singapore–Malaysia tour package price?",
-      a: "Our package inclusions depend on the itinerary you choose. They may include hotel stays, airport transfers, sightseeing, selected attraction tickets, breakfast and transfers between Singapore and Malaysia. Flights, visa fees, travel insurance and other meals may be included or charged separately, so we'll clearly explain what's covered before you book.",
+      q: "Do Indian travellers need visas for Singapore and Malaysia?",
+      a: "Singapore needs a visa, which we can apply for on your behalf. Malaysia changes its entry rules for Indian travellers from time to time, so we check the current rule for your dates before you book.",
     },
     {
-      q: "Can we customise the tour for our family or couple trip?",
-      a: "Absolutely! Every traveller has different preferences. Families can include theme parks, kid-friendly attractions and comfortable sightseeing, while couples can opt for scenic experiences, romantic dinners or a more relaxed itinerary. Tell us your travel dates, budget and interests, and we'll help plan a trip that suits you.",
+      q: "Is Universal Studios Singapore included?",
+      a: "Yes. You get a full day at Universal Studios Singapore, followed by the Night Safari with private transport.",
     },
     {
-      q: "What if the number of travellers changes?",
-      a: "That's okay — just let us know as early as possible. We'll check hotel availability, transport arrangements and any changes to attraction bookings. The total price may change depending on the final group size, room requirements and supplier policies. Any applicable extra costs or cancellation charges will be explained to you.",
+      q: "What do we see on Sentosa Island?",
+      a: "The Sentosa day includes the cable car both ways, Madame Tussauds, the Spirit of Singapore boat ride and Wings of Time.",
     },
     {
-      q: "Do you provide assistance during the trip?",
-      a: "Yes, we provide travel assistance according to your booking arrangements. Our team can help with itinerary questions, transfer coordination and general travel-related concerns during your holiday. Before departure, we'll share your confirmed itinerary, booking details and the appropriate contact information so you know whom to reach if you need help.",
+      q: "Is this trip good for young children?",
+      a: "Yes. Most days have one main attraction, and transfers are arranged. Tell us the ages of your children, because ticket prices and some rides depend on age and height.",
     },
   ],
 };
@@ -152,10 +160,10 @@ const SINGAPORE: LandingPageData = {
 const VIETNAM: LandingPageData = {
   slug: "vietnam-tour-packages",
   destination: "Vietnam",
-  titleTag: "Vietnam Tour Packages for Families & Couples",
+  titleTag: "Vietnam Tour Packages from Goa | GTC",
   metaDescription:
-    "Explore Vietnam tour packages from Goa with customised itineraries for families, couples and friends. Discover Ha Long Bay, Hanoi, Da Nang and Hoi An with Global Tourist Centre.",
-  h1: "Best Vietnam Tour Package From Goa",
+    "Compare Vietnam tour packages from Goa: 5 nights from ₹54,999 or 7 nights from ₹64,999 per person. Hanoi, Ha Long Bay, Da Nang and Hoi An. Get a quote.",
+  h1: "Vietnam Tour Packages from Goa",
   intro:
     "From the lantern-lit streets of Hoi An to the breathtaking limestone islands of Ha Long Bay, experience Vietnam's culture, natural beauty and unforgettable adventures. Explore thoughtfully planned Vietnam holiday packages for families, couples and friends, with customisable itineraries to suit your travel style and budget.",
   priceFrom: "₹54,999",
@@ -173,6 +181,7 @@ const VIETNAM: LandingPageData = {
       route: "Hanoi – Ha Long Bay",
       image: "/assets/destinations/Vietnam/Ha Long Bay.webp",
       highlights: ["Max 15 travellers", "AC vehicles", "Sightseeing", "Breakfast"],
+      href: "/destinations/international/vietnam-tour-package-from-goa/",
     },
     {
       name: "Vietnam Grand Tour",
@@ -181,6 +190,7 @@ const VIETNAM: LandingPageData = {
       route: "Hanoi – Da Nang – Hoi An",
       image: "/assets/destinations/Vietnam/Golden Bridge.webp",
       highlights: ["3★/4★ hotels", "Ocean view", "Transfers", "Breakfast"],
+      href: "/destinations/international/7n-8d-vietnam-tour-package/",
     },
   ],
   tiles: [
@@ -218,26 +228,34 @@ const VIETNAM: LandingPageData = {
     "/assets/destinations/Vietnam/Mekong Delta.webp",
     "/assets/destinations/Vietnam/Local Cuisine.webp",
   ],
+  bestTime:
+    "Vietnam is long, so the weather differs from north to south. March and April are good almost everywhere. Hanoi and Ha Long Bay are also pleasant in October and November, while Da Nang and Hoi An have their heaviest rain then. The south is dry from December to April.",
+  related: [
+    "7n-8d-vietnam-tour-package",
+    "vietnam-tour-package-from-goa",
+    "cambodia-tour-package",
+    "singapore-malaysia-tour-package",
+  ],
   faqs: [
     {
-      q: "How long is the flight from Goa to Vietnam?",
-      a: "There are generally no regular nonstop flights from Goa to Vietnam, so travellers usually connect through another city. The total journey typically takes around 7–12 hours or more, depending on the connecting airport and layover time. We can help you find suitable flight options from Goa based on your travel dates and preferred schedule.",
+      q: "Which Vietnam package should I choose?",
+      a: "The 5-night package covers Hanoi, Ninh Binh, Ha Long Bay and Da Nang. The 7-night package adds a night on a Ha Long Bay cruise, Ho Chi Minh City, the Mekong Delta and the Cu Chi Tunnels.",
     },
     {
-      q: "What's included in the Vietnam tour package price?",
-      a: "Our package inclusions depend on the itinerary you choose. They may include hotel stays, airport transfers, sightseeing, selected attraction tickets, breakfast and transfers within Vietnam. Flights, visa fees, travel insurance and other meals may be included or charged separately, so we'll clearly explain what's covered before you book.",
+      q: "How long does it take to reach Vietnam from Goa?",
+      a: "You usually change planes once, for example in Mumbai, Bengaluru or Bangkok. The journey to Hanoi takes about 8 to 14 hours including the stop. We help you choose flights that fit the tour.",
     },
     {
-      q: "Can we customise the tour for our family or couple trip?",
-      a: "Absolutely! Every traveller has different preferences. Families can include theme parks, kid-friendly attractions and comfortable sightseeing, while couples can opt for scenic experiences, romantic dinners or a more relaxed itinerary. Tell us your travel dates, budget and interests, and we'll help plan a trip that suits you.",
+      q: "Is the Vietnam e-visa included in the price?",
+      a: "No. Indian travellers need a visa, and the fee is separate. Our visa team can complete the e-visa application for you.",
     },
     {
-      q: "What if the number of travellers changes?",
-      a: "That's okay — just let us know as early as possible. We'll check hotel availability, transport arrangements and any changes to attraction bookings. The total price may change depending on the final group size, room requirements and supplier policies. Any applicable extra costs or cancellation charges will be explained to you.",
+      q: "How much money should I carry in Vietnam?",
+      a: "Hotels, breakfast, sightseeing and transfers are paid in advance. You need money for the other meals, shopping and tips. Carry some US dollars to change into Vietnamese dong, and a card for larger payments.",
     },
     {
-      q: "Do you provide assistance during the trip?",
-      a: "Yes, we provide travel assistance according to your booking arrangements. Our team can help with itinerary questions, transfer coordination and general travel-related concerns during your holiday. Before departure, we'll share your confirmed itinerary, booking details and the appropriate contact information so you know whom to reach if you need help.",
+      q: "Can you change the route for a honeymoon or a family?",
+      a: "Yes. You can add beach days in Da Nang, a better cruise cabin or a slower pace. Tell us your dates and budget in the form.",
     },
   ],
 };
@@ -245,10 +263,10 @@ const VIETNAM: LandingPageData = {
 const AZERBAIJAN: LandingPageData = {
   slug: "azerbaijan-tour-packages",
   destination: "Azerbaijan",
-  titleTag: "Azerbaijan Tour Packages for Families & Couples",
+  titleTag: "Azerbaijan Tour Packages from Goa | GTC",
   metaDescription:
-    "Explore Azerbaijan tour packages from Goa for families and couples. Discover Baku, Gabala and Shahdag with customised itineraries and memorable travel experiences.",
-  h1: "Best Azerbaijan Tour Package From Goa",
+    "Azerbaijan tour packages from Goa from ₹47,999 per person. Spend 6 nights in Baku, Gabala and Quba with meals, cable cars and a guide. Get a free quote.",
+  h1: "Azerbaijan Tour Packages from Goa",
   intro:
     "Experience the charm of Baku's modern skyline, explore the historic streets of the Old City, and escape to the scenic mountain landscapes of Gabala and Shahdag. Discover Azerbaijan with thoughtfully planned holiday packages for families and couples, featuring memorable sightseeing, comfortable stays and itineraries tailored to your travel preferences.",
   priceFrom: "₹47,999",
@@ -303,26 +321,27 @@ const AZERBAIJAN: LandingPageData = {
     "/assets/destinations/Baku/Yanar_Dag.webp",
     "/assets/destinations/Baku/Sheki_Khans_Palace.webp",
   ],
+  tourSlug: "baku-tour-package",
   faqs: [
     {
-      q: "How long is the flight from Goa to Azerbaijan?",
-      a: "There are generally no regular nonstop flights from Goa to Azerbaijan, so travellers usually connect through another city. The total journey typically takes around 8–14 hours or more, depending on the connecting airport and layover time. We can help you find suitable flight options from Goa based on your travel dates and preferred schedule.",
+      q: "How do I get to Baku from Goa?",
+      a: "Travellers from Goa usually connect through Delhi, Mumbai or a Gulf city. The total journey is often 8 to 14 hours. Flights are not in the package price, but we can find and book them for you.",
     },
     {
-      q: "What's included in the Azerbaijan tour package price?",
-      a: "Our package inclusions depend on the itinerary you choose. They may include hotel stays, airport transfers, sightseeing, selected attraction tickets, breakfast and transfers within Azerbaijan. Flights, visa fees, travel insurance and other meals may be included or charged separately, so we'll clearly explain what's covered before you book.",
+      q: "Do Indians need a visa for Azerbaijan?",
+      a: "Yes. Indian travellers can apply for an e-visa online before the trip. The fee is not in the package price, and our visa team can apply for you.",
     },
     {
-      q: "Can we customise the tour for our family or couple trip?",
-      a: "Absolutely! Every traveller has different preferences. Families can include theme parks, kid-friendly attractions and comfortable sightseeing, while couples can opt for scenic experiences, romantic dinners or a more relaxed itinerary. Tell us your travel dates, budget and interests, and we'll help plan a trip that suits you.",
+      q: "Which meals are included?",
+      a: "Breakfast every day, 5 lunches and 6 dinners. Tell us in advance if you want vegetarian or Jain food.",
     },
     {
-      q: "What if the number of travellers changes?",
-      a: "That's okay — just let us know as early as possible. We'll check hotel availability, transport arrangements and any changes to attraction bookings. The total price may change depending on the final group size, room requirements and supplier policies. Any applicable extra costs or cancellation charges will be explained to you.",
+      q: "Will we see snow in Azerbaijan?",
+      a: "Shahdag and Gabala usually have snow from December to March. In the other months you still take the Tufandag and Shahdag cable cars for the mountain views.",
     },
     {
-      q: "Do you provide assistance during the trip?",
-      a: "Yes, we provide travel assistance according to your booking arrangements. Our team can help with itinerary questions, transfer coordination and general travel-related concerns during your holiday. Before departure, we'll share your confirmed itinerary, booking details and the appropriate contact information so you know whom to reach if you need help.",
+      q: "Is travel insurance included?",
+      a: "Yes. Travel insurance is part of this package, together with hotels, transfers, entrance fees and an English-speaking guide.",
     },
   ],
 };

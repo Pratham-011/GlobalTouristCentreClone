@@ -32,7 +32,7 @@ export function DestinationCard({
   alt,
 }: DestinationCardProps) {
   const { t,locale } = useI18n();
-  const href = `/${locale}/destinations/${category}/${slug}`;
+  const href = `/${locale}/destinations/${category}/${slug}/`;
   /* Resolve localized trip content */
   const trip = t.trips?.[slug];
 

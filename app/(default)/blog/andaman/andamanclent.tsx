@@ -178,13 +178,13 @@ export default function AndamanBlogPage() {
               </p>
             </div>
             <div className="flex gap-4 flex-wrap">
-              <Link href={`/contact-us`}>
+              <Link href={`/contact-us/`}>
                 <Button size="lg" className="bg-teal-600 hover:bg-teal-700">
                   {t.blogAndaman.enquireNow}
                 </Button>
               </Link>
               <Link
-                href={`/destinations/domestic/andaman-nicobar-tour-package`}
+                href={`/destinations/domestic/andaman-nicobar-tour-package/`}
               >
                 <Button
                   variant="outline"
@@ -204,7 +204,7 @@ export default function AndamanBlogPage() {
             </h2>
             <div className="grid sm:grid-cols-3 gap-6">
               {/* Active card - Kerala */}
-              <Link href={`/blog/kerala`} className="group block">
+              <Link href={`/blog/kerala/`} className="group block">
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
                   <Image
                     src="/assets/destinations/Thumbnails/Kerala.webp"
@@ -229,7 +229,7 @@ export default function AndamanBlogPage() {
 
               {/* Coming Soon card - South Goa */}
               <Link
-                href={`/blog/colonial-heritage-of-goa-and-india`}
+                href={`/blog/colonial-heritage-of-goa-and-india/`}
                 className="group block"
               >
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
@@ -242,7 +242,7 @@ export default function AndamanBlogPage() {
                   />
                   <div className="p-5 flex-grow">
                     <h3 className="font-serif text-lg font-bold mb-2">
-                      {t.blog.keralaTitle}
+                      {t.blog.goaTitle}
                     </h3>
                     <p className="text-sm text-gray-600 mb-4">
                       {t.blog.goaSubtitle}

@@ -3,7 +3,7 @@
     "inclusions": "Package Inclusions",
     "accommodation": "Luxury Accommodations",
     "shared": "Shared Excursions",
-    "heroTitle": "Dubai Holiday Packages",
+    "heroTitle": "Luxury Tour Packages in India",
     "discount": "Up to 35% OFF",
     "getDiscount": "Get 35% OFF on Dubai Package",
     "bestPrice": "Best Price Guarantee",
@@ -33,7 +33,7 @@
         "title": "Bangalore, Mysore & Ooty",
         "description": "A perfect blend of urban luxury and hill-station serenity in South India."
       },
-      "mahraja-train-tour-package": {
+      "maharaja-train-tour-package": {
         "title": "Maharaja's Express",
         "description": "A royal rail odyssey through Rajasthan's iconic forts, wildlife parks, and lake cities aboard the legendary Maharajas' Express."
       }
@@ -48,8 +48,8 @@
         "image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Mumbai Luxury Trip Package | Global Tourist Centre – Premium Mumbai Getaway",
-        "description": "Explore the exclusive Mumbai luxury trip package from Global Tourist Centre. Experience 5-star hotels, private chauffeur drives, premium dining and curated city tours in India’s City of Dreams "
+        "title": "Mumbai Luxury Tours: 5-Star City Stays | GTC",
+        "description": "Mumbai luxury tours with 5-star hotels, a private chauffeur and guided sightseeing. See our city break package, what it includes, and ask for a quote."
       },
       "toursSection": {
         "title": "Premium Mumbai Tour Packages",
@@ -60,7 +60,7 @@
             "title": "2N/3D Mumbai Luxury Package",
             "location": "Mumbai City Highlights",
             "description": "Experience the best of Mumbai with iconic landmarks, heritage sites, and luxury accommodations in this perfectly curated 3-day journey.",
-            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package"
+            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package/"
           }
         ]
       },
@@ -95,8 +95,8 @@
         "image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Luxury Golden Triangle Tour | Premium Delhi-Agra-Jaipur Circuit – GTC",
-        "description": "Enjoy an exclusive luxury Golden Triangle tour with Global Tourist Centre: indulgent stays in heritage palaces, private chauffeur transfers, VIP sightseeing of Delhi, Agra & Jaipur, and curated experiences for discerning travellers."
+        "title": "Golden Triangle Luxury Tours: Delhi Agra Jaipur | GTC",
+        "description": "Golden Triangle luxury tours of Delhi, Agra and Jaipur with palace hotels and private transfers. Compare the 4-night and 6-night trips and enquire today."
       },
       "toursSection": {
         "title": "Premium Golden Triangle Tour Packages",
@@ -107,7 +107,7 @@
             "title": "4N/5D Golden Triangle Luxury Package",
             "location": "Delhi, Agra & Jaipur",
             "description": "A condensed luxury tour covering all highlights with 5-star stays.",
-            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package"
+            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Golden Triangle/Golden Triangle2.webp",
@@ -115,7 +115,7 @@
             "title": "6N/7D Golden Triangle Luxury Package",
             "location": "Delhi, Agra & Jaipur",
             "description": "Our most popular itinerary with palace stays and gourmet dining.",
-            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package"
+            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package/"
           }
         ]
       },
@@ -150,8 +150,8 @@
         "image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Kerala Luxury Tour Package | Global Tourist Centre – Premium Kerala Getaway",
-        "description": "Our exclusive Kerala luxury tour package with Global Tourist Centre. Experience opulent stays, private houseboats, scenic hill-stations and backwaters, along with personalized service and unforgettable moments in “God’s Own Country”"
+        "title": "Kerala Luxury Tours: Houseboats & Hill Resorts | GTC",
+        "description": "Kerala luxury tours with private houseboats, hill resorts and a personal driver. Compare our 4-night and 7-night luxury packages and ask for a quote."
       },
       "toursSection": {
         "title": "Premium Kerala Tour Packages",
@@ -162,7 +162,7 @@
             "title": "4N/5D Kerala Luxury Package",
             "location": "Cochin, Munnar & Alleppey",
             "description": "Backwaters, hill stations, and cultural heritage in a curated journey.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Kerala/kerala2.webp",
@@ -170,7 +170,7 @@
             "title": "6N/7D Kerala Luxury Package",
             "location": "Cochin, Munnar, Thekkady & Alleppey",
             "description": "Luxury houseboats, wildlife experiences, and premium hill resorts.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package/"
           }
         ]
       },
@@ -205,8 +205,8 @@
         "image": "/assets/Luxury/Rajasthan/Rajasthan-Luxury-hero.webp"
       },
       "metadata": {
-        "title": "Luxury Rajasthan Tour | Global Tourist Centre – Royal Heritage & 5‑Star Comfort",
-        "description": "Explore the ultimate Rajasthan luxury tour package with Global Tourist Centre — stay in palaces & heritage hotels, enjoy private guides, curated experiences and seamless transfers across Jaipur, Udaipur, Jodhpur and more."
+        "title": "Rajasthan Luxury Tours: Palace & Heritage Stays | GTC",
+        "description": "Rajasthan luxury tours with palace stays, private transfers and local guides. Choose from 4, 6 or 8 nights across the royal cities and ask for a quote."
       },
       "toursSection": {
         "title": "Premium Rajasthan Tour Packages",
@@ -217,7 +217,7 @@
             "title": "4N/5D Rajasthan Luxury Package",
             "location": "Jaipur & Udaipur",
             "description": "Royal palaces and romantic lakes in a curated escape.",
-            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan3.webp",
@@ -225,7 +225,7 @@
             "title": "6N/7D Rajasthan Luxury Package",
             "location": "Jaipur, Jodhpur & Udaipur",
             "description": "Palace stays and cultural immersion across royal cities.",
-            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan4.webp",
@@ -233,7 +233,7 @@
             "title": "8N/9D Rajasthan Luxury Package",
             "location": "Jaipur, Udaipur, Jodhpur & Ranthambore",
             "description": "Palaces, forts, and wildlife safaris in one journey.",
-            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package/"
           }
         ]
       },
@@ -268,8 +268,8 @@
         "image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Karnataka Luxury Tour – Bespoke Heritage & Wildlife Experience | GTC",
-        "description": "Embark on an unforgettable Karnataka luxury tour with Global Tourist Centre. Stay in royal palaces, explore Mysore’s regal heritage, delve into Bandipur’s wild safaris, unwind in the Western Ghats, and enjoy private guides plus gourmet dining in style."
+        "title": "Karnataka Luxury Tours: Mysore & Ooty | GTC",
+        "description": "Karnataka luxury tours with heritage hotels and private transfers, covering Bangalore, Mysore and Ooty. See the full 7-night plan and ask for a quote."
       },
       "toursSection": {
         "title": "Premium Karnataka Tour Packages",
@@ -280,7 +280,7 @@
             "title": "7N/8D Karnataka Luxury Package",
             "location": "Bangalore, Mysore & Ooty",
             "description": "Cultural heritage, wildlife, and hill retreats in one journey.",
-            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package"
+            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package/"
           }
         ]
       },
@@ -309,7 +309,7 @@
     }
   },
   "luxuryTrain": {
-    "mahraja-train-tour-package": {
+    "maharaja-train-tour-package": {
       "hero": {
         "type": "package-hero",
         "badge": "Signature Package",
@@ -590,8 +590,8 @@
         "background_image": "/assets/Luxury/Rajasthan/raj1-hero.webp"
       },
       "metadata": {
-        "title": "Luxury 4N/5D Rajasthan Luxury Tour Package | Global Tourist Centre",
-        "description": "A decadent 4N/5D Rajasthan luxury tour package with Global Tourist Centre — stay in royal heritage hotels, explore Jaipur, Udaipur & Jodhpur, enjoy private transfers, curated experiences and seamless service."
+        "title": "Rajasthan Luxury Package, 4N/5D | GTC",
+        "description": "Rajasthan luxury package, 4 nights / 5 days with palace-style hotels, a private car and guided sightseeing. See what you do each day and ask for a quote."
       },
       "itinerary": {
         "title": "Royal Experience of Jaipur & Udaipur",
@@ -749,8 +749,8 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Luxury Golden Triangle Tour 6N/7D | Global Tourist Centre",
-        "description": "Embark on our 6-night, 7-day luxury Golden Triangle tour with Global Tourist Centre—featuring stays in premium heritage palaces, private chauffeur transfers, Taj Mahal sunrise, royal Jaipur hotels, and impeccable service for discerning travellers."
+        "title": "Golden Triangle Luxury Tour, 6N/7D | GTC",
+        "description": "Golden Triangle luxury tour, 6 nights / 7 days in Delhi, Agra and Jaipur at an easy pace, with premium hotels and private transfers. Ask for a quote."
       },
       "itinerary": {
         "title": "Journey Through India's Cultural Heartland",
@@ -895,8 +895,8 @@
         "background_image": "/assets/Luxury/Rajasthan/raj2-hero.webp"
       },
       "metadata": {
-        "title": "Luxury 6N/7D Rajasthan Luxury Tour Package | Global Tourist Centre",
-        "description": "Embark on a 6n/7d Rajasthan luxury tour package with Global Tourist Centre — stay in palace‑heritage hotels, explore Jaipur, Udaipur, Jodhpur & Jaisalmer, enjoy private transfers, curated experiences and royal service."
+        "title": "Rajasthan Luxury Tour Package, 6N/7D | GTC",
+        "description": "Rajasthan luxury tour package, 6 nights / 7 days with heritage hotels, private transfers and local guides. See the day-by-day itinerary and enquire now."
       },
       "footer": {
         "about": "Weaving your dreams into unforgettable adventures since 2010. Your trusted travel partner for bespoke domestic and international tours.",
@@ -1149,8 +1149,8 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "4N/5D Luxury Golden Triangle Tour Package | Global Tourist Centre",
-        "description": "Explore our exclusive 4 N/5 D luxury Golden Triangle tour package with Global Tourist Centre. Stay in heritage palaces, travel by private chauffeur from Delhi to Agra and Jaipur, enjoy VIP sightseeing and lavish experiences crafted for discerning travellers."
+        "title": "Golden Triangle Luxury Package, 4N/5D | GTC",
+        "description": "Golden Triangle luxury package, 4 nights / 5 days in Delhi, Agra and Jaipur with premium hotels and private transfers. See the itinerary and enquire now."
       },
       "itinerary": {
         "title": "Journey Through India's Cultural Heartland",
@@ -1277,8 +1277,8 @@
         "background_image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "7N/8D Karnataka Luxury Tour Package | Global Tourist Centre – Heritage Hotels & Private Safari",
-        "description": "Experience an exquisite 7n/8d Karnataka luxury tour package with Global Tourist Centre: From Bengaluru’s cosmopolitan 5‑star comforts to Mysore’s regal palaces, a private safari in Bandipur and tea‑estate stays in Ooty"
+        "title": "Karnataka Luxury Package 7N/8D: Mysore & Ooty | GTC",
+        "description": "Karnataka luxury package, 7 nights / 8 days in Bangalore, Mysore and Ooty with premium hotels and a private car. See each day of the plan and enquire."
       },
       "footer": {
         "about": "Weaving your dreams into unforgettable adventures since 2010. Your trusted travel partner for bespoke domestic and international tours.",
@@ -1493,8 +1493,8 @@
         "background_image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "4N/5D Kerala Luxury Trip Package – 30% Off | Global Tourist Centre",
-        "description": "Book your 4N/5D Kerala luxury trip package at a 30% discount with Global Tourist Centre. Enjoy over-water villas, private back-water cruises, hill-station views, personalised service and opulent stays in God’s Own Country."
+        "title": "Kerala Luxury Package 4N/5D: Munnar & Alleppey | GTC",
+        "description": "Kerala luxury package, 4 nights / 5 days in Cochin, Munnar and Alleppey with premium hotels, a houseboat and private transfers. See the plan and enquire."
       },
       "itinerary": {
         "title": "Journey into God’s Own Country",
@@ -1621,8 +1621,8 @@
         "background_image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "2N/3D Mumbai Luxury Tour Package | Premium Mumbai Getaway – Global Tourist Centre",
-        "description": "Our exclusive 2 N/3 D Mumbai luxury tour package with Global Tourist Centre. Stay in 5-star hotels, enjoy private chauffeur transfers, premium city tours and curated experiences in India’s “City of Dreams”."
+        "title": "Mumbai Luxury Package, 2N/3D City Break | GTC",
+        "description": "Mumbai luxury package, 2 nights / 3 days with a premium hotel, private car and guided city sightseeing. See the plan for each day and ask for a quote."
       },
       "footer": {
         "about": "Weaving your dreams into unforgettable adventures since 2010. Your trusted travel partner for bespoke domestic and international tours.",
@@ -1810,8 +1810,8 @@
         "background_image": "/assets/Luxury/Rajasthan/raj3-hero.webp"
       },
       "metadata": {
-        "title": "8N/9D Rajasthan Luxury Tour Package | Global Tourist Centre – Royal Heritage, 5★ Comfort",
-        "description": "The ultimate 8n/9d Rajasthan luxury tour package with Global Tourist Centre — stay in palace‑heritage hotels across Jaipur, Udaipur, Jodhpur & Jaisalmer, enjoy private transfers, curated royal experiences, and seamless VIP service."
+        "title": "Rajasthan Luxury Grand Tour, 8N/9D | GTC",
+        "description": "Rajasthan luxury grand tour, 8 nights / 9 days across the royal cities with premium hotels and private transfers. See the itinerary and ask for a quote."
       },
       "itinerary": {
         "title": "Royal Rajasthan Journey Through Palaces & Forts",
@@ -2001,8 +2001,8 @@
         "background_image": "/assets/Luxury/Kerala/hero-comprehensive.webp"
       },
       "metadata": {
-        "title": "7N/8D Kerala Luxury Trip Package – 30% Off | Global Tourist Centre",
-        "description": "Enjoy our exclusive 7N/8D Kerala luxury trip package with 30% off. Experience ultra-luxury stays, private back-water cruises, hill-station views and personalised service in God’s Own Country with Global Tourist Centre."
+        "title": "Kerala Luxury Tour Package 7N/8D with Poovar | GTC",
+        "description": "Kerala luxury tour package, 7 nights / 8 days in Kochi, Munnar, Thekkady, Alleppey and Poovar with premium stays and private transfers. Ask for a quote."
       },
       "itinerary": {
         "title": "Comprehensive Kerala Luxury Experience",

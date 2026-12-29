@@ -1,6 +1,7 @@
-import { LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES, TOUR_CATEGORIES } from "@/lib/data/tour-slugs";
 import DestinationsClient from "./DestinationsClient";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 type PageProps = {
@@ -13,7 +14,7 @@ type PageProps = {
 export async function generateStaticParams() {
   const params: { locale: string }[] = [];
 
-  for (const locale of LOCALES) {
+  for (const locale of TRANSLATED_LOCALES) {
     for (const category of Object.keys(TOUR_CATEGORIES)) {
       params.push({ locale });
     }
@@ -27,7 +28,7 @@ export async function generateMetadata({params}: PageProps): Promise<Metadata> {
   const locale = params.locale || "en";
   const t = getTranslations(locale);
 
-  const image ="/assets/hero/Destinations-hero.webp";
+  const image =ogImage("/assets/hero/Destinations-hero.webp");
   const canonical = `https://globaltouristcentre.com/${locale}/destinations/`;
 
   const meta = t.metadata.destinations;

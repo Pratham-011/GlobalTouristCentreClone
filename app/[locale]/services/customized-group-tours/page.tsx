@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 import CustomizedGroupTripPage from "./customizedclient";
 
 /* ================================
@@ -15,7 +16,7 @@ type PageProps = {
    Static Params (required for SSG)
 ================================ */
 export function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 /* ================================
@@ -29,7 +30,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const description = t.servicePages.groupTrip.metadata.description;
 
     /** 2️⃣ Page hero image (ABSOLUTE URL preferred) */
-  const image = "/assets/services/group-tour-about.webp";
+  const image = ogImage("/assets/services/group-tour-about.webp");
 
   /** 3️⃣ Canonical URL */
   const canonical = `https://globaltouristcentre.com/${locale}/services/customized-group-tours/`;

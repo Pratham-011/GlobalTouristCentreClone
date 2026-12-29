@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import GoaBlogPage from "./goaclient";
 
@@ -27,12 +29,13 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
+      url: "https://globaltouristcentre.com/blog/colonial-heritage-of-goa-and-india/",
     title: t.blogGoa.metadata.title,
     description: t.blogGoa.metadata.description,
     type: "article",
     images: [
       {
-        url: "/assets/blog/goa/Basilica.png",
+        url: ogImage("/assets/blog/goa/Basilica.png"),
         width: 1200,
         height: 630,
         alt: t.blogGoa.introImageAlt,
@@ -43,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: t.blogGoa.metadata.title,
     description: t.blogGoa.metadata.description,
-    images: ["/assets/blog/goa/Basilica.png"],
+    images: [ogImage("/assets/blog/goa/Basilica.png")],
   },
 };
 
@@ -51,5 +54,10 @@ export const metadata: Metadata = {
 /* PAGE */
 /* ------------------------------------------------------------------ */
 export default function GoaBlog() {
-  return <GoaBlogPage />;
+  return (
+    <>
+      <GoaBlogPage />
+      <BlogExtras slug="colonial-heritage-of-goa-and-india" locale={"en"} />
+    </>
+  );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import { LOCALES } from "@/lib/data/tour-slugs";
 import HotelBookingPage from "./hotelclient";
@@ -30,7 +31,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   const description = t.servicePages.hotelBooking.metadata.description;
 
   /** 2️⃣ Page hero image (ABSOLUTE URL preferred) */
-  const image = "/assets/hero/hotel-booking-hero.webp";
+  const image = ogImage("/assets/hero/hotel-booking-hero.webp");
 
   /** 3️⃣ Canonical URL */
   const canonical = `https://globaltouristcentre.com/services/hotel-booking/`;

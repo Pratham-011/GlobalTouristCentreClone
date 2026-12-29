@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import ServicesClient from "./ServicesClient";
 
@@ -25,7 +26,7 @@ export function generateMetadata(): Metadata {
   const description = t.metadata?.services?.description || "Custom travel solutions with Global Tourist Centre - visa assistance, hotel bookings, and travel packages.";
 
 
-  const image = "/assets/hero/Service-hero.webp";
+  const image = ogImage("/assets/hero/Service-hero.webp");
 
   const canonical = `https://globaltouristcentre.com/services/`;
   return {
@@ -44,6 +45,7 @@ export function generateMetadata(): Metadata {
       },
     },
     openGraph: {
+      url: canonical,
       title,
       description,
       siteName: title,

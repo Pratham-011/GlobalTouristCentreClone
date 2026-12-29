@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import AndamanBlogPage from "./andamanclent";
 
@@ -25,12 +27,13 @@ export const metadata: Metadata = {
       },
   },
   openGraph: {
+      url: "https://globaltouristcentre.com/blog/andaman/",
     title: t.blogAndaman.metadata.title,
     description: t.blogAndaman.metadata.description,
     type: "article",
     images: [
       {
-        url: "/assets/hero/Andaman-hero.webp",
+        url: ogImage("/assets/hero/Andaman-hero.webp"),
         width: 1200,
         height: 630,
         alt: t.blogAndaman.metadata.title,
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: t.blogAndaman.metadata.title,
     description: t.blogAndaman.metadata.description,
-    images: ["/assets/hero/Andaman-hero.webp"],
+    images: [ogImage("/assets/hero/Andaman-hero.webp")],
   },
 };
 
@@ -49,5 +52,10 @@ export const metadata: Metadata = {
 /* PAGE */
 /* ------------------------------------------------------------------ */
 export default function AndamanBlog() {
-  return <AndamanBlogPage />;
+  return (
+    <>
+      <AndamanBlogPage />
+      <BlogExtras slug="andaman" locale={"en"} />
+    </>
+  );
 }

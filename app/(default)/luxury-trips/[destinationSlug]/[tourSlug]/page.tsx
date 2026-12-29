@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import TourClient from "./luxury-tour-client";
 import { LOCALES } from "@/lib/data/tour-slugs";
@@ -14,7 +15,7 @@ import {
 /* ------------------------------------------------------------------ */
 /* TRAIN SLUGS — handled by [destinationSlug] page only, not here      */
 /* ------------------------------------------------------------------ */
-const TRAIN_SLUGS = ["mahraja-train-tour-package"] as const;
+const TRAIN_SLUGS = ["maharaja-train-tour-package"] as const;
 type TrainSlug = (typeof TRAIN_SLUGS)[number];
 
 /* ================================
@@ -85,7 +86,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const description =
     t.luxuryTourPackages?.[tourSlug]?.metadata?.description ||
     "Custom travel solutions with Global Tourist Centre - visa assistance, hotel bookings, and travel packages.";
-  const image = t.luxuryTourPackages?.[tourSlug]?.hero_section?.background_image;
+  const image = ogImage(pageData.hero_section.background_image);
   const canonical = `https://globaltouristcentre.com/luxury-trips/${destinationSlug}/${tourSlug}/`;
 
   return {
@@ -105,7 +106,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title,
       description,
-      siteName: title,
+      siteName: "Global Tourist Centre",
+      type: "website",
+      url: canonical,
       images: image ? [{ url: image, width: 1200, height: 630, alt: title }] : [],
     },
     twitter: {

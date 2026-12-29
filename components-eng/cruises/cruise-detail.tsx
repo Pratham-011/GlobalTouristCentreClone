@@ -10,12 +10,12 @@ import { TourInclusions } from "@/components-eng/tours/tour-inclusions";
 import TourItinerary from "@/components-eng/tours/tour-itinerary";
 import { TourQuickInfo } from "@/components/tours/tour-quick-info";
 import { localizeCruise, translateCruiseText } from "@/lib/data/cruise-i18n";
-import type { Cruise } from "@/lib/data/cruises";
+import type { Cruise, CruisePdf } from "@/lib/data/cruises";
 import type { Locale } from "@/lib/i18n/translations";
 
 const SECTION = "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12";
 
-function PdfButton({ pdf }: { pdf: Cruise["pdf"] }) {
+function PdfButton({ pdf }: { pdf: CruisePdf }) {
   return (
     <a
       href={pdf.href}
@@ -45,20 +45,47 @@ export function CruiseDetail({
         backgroundImage={cruise.heroImage}
         meta={{
           duration: cruise.duration,
-          locations: cruise.portCount ?? 0,
+          locations: 0,
           rating: "",
         }}
       />
 
       <TourCtaBar tourName={cruise.shortName} />
-      <TourQuickInfo data={cruise.quickInfo} icondata={cruise.quickInfo} />
+      {cruise.quickInfo && (
+        <TourQuickInfo data={cruise.quickInfo} icondata={cruise.quickInfo} />
+      )}
 
-      <div className={SECTION}>
-        <PdfButton pdf={cruise.pdf} />
-      </div>
+      {cruise.pdf && (
+        <div className={SECTION}>
+          <PdfButton pdf={cruise.pdf} />
+        </div>
+      )}
+
+      {cruise.parts && (
+        <nav className={`${SECTION} grid gap-4 sm:grid-cols-2`}>
+          {cruise.parts.map((part) => (
+            <a
+              key={part.id}
+              href={`#${part.id}`}
+              className="rounded-xl border border-slate-200 bg-slate-50 p-5 transition-colors hover:border-teal-700"
+            >
+              <span className="block text-lg font-semibold text-teal-800">
+                {part.title}
+              </span>
+              <span className="mt-1 block text-slate-600">
+                {part.quickInfo[0].title} · {part.quickInfo[1].title}
+              </span>
+            </a>
+          ))}
+        </nav>
+      )}
 
       {/* Enquiries keep the English cruise name for the office. */}
-      <CruiseEnquiryForm cruiseName={source.title} locale={locale} />
+      <CruiseEnquiryForm
+        cruiseName={source.title}
+        options={source.parts?.map((part) => part.title)}
+        locale={locale}
+      />
 
       {cruise.sailings && (
         <section className={SECTION}>
@@ -82,7 +109,18 @@ export function CruiseDetail({
         </section>
       )}
 
-      {cruise.itinerary && <TourItinerary items={cruise.itinerary} />}
+      {cruise.parts?.map((part) => (
+        <section key={part.id} id={part.id} className="scroll-mt-24">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <SectionTitle title={part.title} subtitle={part.subtitle} />
+          </div>
+          <TourQuickInfo data={part.quickInfo} icondata={part.quickInfo} />
+          <TourItinerary items={part.itinerary} showHeading={false} />
+          <div className={SECTION}>
+            <PdfButton pdf={part.pdf} />
+          </div>
+        </section>
+      ))}
 
       <TourInclusions items={cruise.inclusions} />
 
@@ -127,7 +165,7 @@ export function CruiseDetail({
             <li key={note}>{note}</li>
           ))}
         </ul>
-        <PdfButton pdf={cruise.pdf} />
+        {cruise.pdf && <PdfButton pdf={cruise.pdf} />}
       </section>
     </div>
   );

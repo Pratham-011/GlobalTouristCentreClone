@@ -30,7 +30,7 @@ const Signature = () => {
         imageUrl: "/assets/destinations/Thumbnails/Goa3.webp",
         alt: "Basilica of Bom Jesus Old Goa – UNESCO World Heritage Church, South Goa cultural tour",
         price: "$70",
-        link: `/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package`,
+        link: `/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package/`,
         popular: false,
       },
       {
@@ -38,7 +38,7 @@ const Signature = () => {
         imageUrl: "/assets/destinations/Thumbnails/Palolem.webp",
         alt: "Palolem Beach South Goa with turquoise water, wooden fishing boats, and beachside huts under coconut palms",
         price: "$70",
-        link: `/destinations/day-trips/south-goa-1-day-trip-package`,
+        link: `/destinations/day-trips/south-goa-1-day-trip-package/`,
         popular: true,
       },
       {
@@ -46,7 +46,7 @@ const Signature = () => {
         imageUrl: "/assets/destinations/Thumbnails/Mumbai.webp",
         alt: "Gateway of India and Taj Mahal Palace Hotel viewed from Mumbai harbour with ferry boats on Arabian Sea",
         price: "$360",
-        link: `/destinations/day-trips/mumbai-one-day-excursion`,
+        link: `/destinations/day-trips/mumbai-one-day-excursion/`,
         popular: true,
       },
       {
@@ -54,7 +54,7 @@ const Signature = () => {
         imageUrl: "/assets/destinations/Thumbnails/agra.webp",
         alt: "Taj Mahal at sunrise with golden pink sky reflecting in the central pool flanked by cypress trees, Agra Uttar Pradesh India",
         price: "$300",
-        link: `/destinations/domestic/delhi-agra-1n-2d-trip-package`,
+        link: `/destinations/domestic/delhi-agra-1n-2d-trip-package/`,
         popular: true,
       },
       {
@@ -62,7 +62,7 @@ const Signature = () => {
         imageUrl: "/assets/destinations/Thumbnails/Hampi-Badami.webp",
         alt: "Carved stone mandapa at Vittala Temple, ancient pillared pavilion ruins and the Lotus Mahal at sunset, Hampi and Badami heritage sites, Karnataka India",
         price: "$170",
-        link: `/destinations/domestic/hampi-badami-tour-package`,
+        link: `/destinations/domestic/hampi-badami-tour-package/`,
         popular: false,
       },
     ];

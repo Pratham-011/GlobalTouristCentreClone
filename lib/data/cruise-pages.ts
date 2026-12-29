@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { localizeCruise, translateCruiseText } from "./cruise-i18n";
 import { getCruiseHref, type Cruise, type CruiseCategory } from "./cruises";
 import { buildAlternates, buildLocalizedUrl } from "@/lib/i18n/seo";
+import { ogImage } from "@/lib/seo/og-image";
 import type { Locale } from "@/lib/i18n/translations";
 
 export type CruiseListingPage = {
@@ -26,9 +27,9 @@ export const CRUISE_LISTINGS: Record<
     subtitle: "Sail along India's coasts or explore Japan by sea.",
     heroImage: "Cordelia-Cruise-hero",
     categories: ["domestic", "international"],
-    metaTitle: "Cruise Packages: Domestic & International | Global Tourist Centre",
+    metaTitle: "Cruise Packages: Domestic & International | GTC",
     metaDescription:
-      "Domestic and international cruise packages from Global Tourist Centre. Choose Cordelia sailings along India's coasts, or 7-night and 11-night Japan cruises from Tokyo.",
+      "Domestic and international cruise packages from GTC. Choose Cordelia sailings along India's coasts, or 7-night and 11-night Japan cruises from Tokyo.",
   },
   domestic: {
     path: "/cruises/domestic/",
@@ -36,7 +37,7 @@ export const CRUISE_LISTINGS: Record<
     subtitle: "Short sea holidays along India's west and east coasts.",
     heroImage: "Cordelia-Cruise-hero",
     categories: ["domestic"],
-    metaTitle: "Domestic Cruises in India | Global Tourist Centre",
+    metaTitle: "Domestic Cruises in India | GTC",
     metaDescription:
       "Domestic cruise packages in India with Cordelia Cruises. West and east coast sailings from 2 to 10 nights, with inclusions to download as a PDF.",
   },
@@ -46,7 +47,7 @@ export const CRUISE_LISTINGS: Record<
     subtitle: "See several destinations in one trip, and unpack only once.",
     heroImage: "Japan-hero",
     categories: ["international"],
-    metaTitle: "International Cruise Packages | Global Tourist Centre",
+    metaTitle: "International Cruise Packages | GTC",
     metaDescription:
       "International cruise packages from Global Tourist Centre: 7 nights in Japan and Korea, or 11 nights in Japan, both from Tokyo.",
   },
@@ -64,7 +65,13 @@ function buildMetadata(
     title,
     description,
     alternates: { ...buildAlternates(path), canonical: url },
-    openGraph: { title, description, url, images: [image], type: "website" },
+    openGraph: {
+      title,
+      description,
+      url,
+      images: [{ url: ogImage(image), width: 1200, height: 630, alt: title }],
+      type: "website",
+    },
   };
 }
 

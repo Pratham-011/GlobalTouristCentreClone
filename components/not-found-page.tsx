@@ -13,8 +13,8 @@ export function NotFoundPage() {
   const { t, locale } = useI18n();
 
   const primaryHref = getLocalizedHref(locale, "/");
-  const destinationsHref = getLocalizedHref(locale, "/destinations");
-  const contactHref = getLocalizedHref(locale, "/contact-us");
+  const destinationsHref = getLocalizedHref(locale, "/destinations/");
+  const contactHref = getLocalizedHref(locale, "/contact-us/");
 
   return (
     <div className="min-h-screen bg-[#0f1724] text-white overflow-hidden">

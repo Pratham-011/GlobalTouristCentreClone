@@ -151,7 +151,7 @@ export default function BlogClient() {
 
                                         {!post.isComingSoon && post.slug && (
                                             <div className="mt-auto">
-                                                <Link href={`/${locale}/blog/${post.slug}`}>
+                                                <Link href={`/${locale}/blog/${post.slug}/`}>
                                                     <Button
                                                         variant="outline"
                                                         className="border-teal-600 text-teal-600 hover:bg-teal-600 hover:text-white group/btn"

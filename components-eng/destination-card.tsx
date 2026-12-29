@@ -3,6 +3,7 @@
 import { Star, Clock } from "lucide-react";
 import { useI18n } from "@/lib/i18n/context";
 import Image from "next/image";
+import { getTourHref } from "@/lib/data/tour-links";
 
 
 type DestinationCardProps = {
@@ -32,7 +33,7 @@ export function DestinationCard({
   alt,
 }: DestinationCardProps) {
   const { t, locale } = useI18n();
-  const href = `/destinations/${category}/${slug}`;
+  const href = getTourHref(slug);
   /* Resolve localized trip content */
   const trip = t.trips?.[slug];
 

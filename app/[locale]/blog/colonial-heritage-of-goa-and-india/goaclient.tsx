@@ -173,13 +173,13 @@ export default function GoaBlogPage() {
               <p className="text-gray-700 italic">{t.blogGoa.takeaway.desc2}</p>
             </div>
             <div className="flex gap-4 flex-wrap">
-              <Link href={`/${locale}/contact-us`}>
+              <Link href={`/${locale}/contact-us/`}>
                 <Button size="lg" className="bg-teal-600 hover:bg-teal-700">
                   {t.blogGoa.enquireNow}
                 </Button>
               </Link>
               <Link
-                href={`/${locale}/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package`}
+                href={`/${locale}/destinations/day-trips/south-goa-1-day-cultural-and-beach-tour-package/`}
               >
                 <Button
                   variant="outline"
@@ -198,7 +198,7 @@ export default function GoaBlogPage() {
               {t.blogGoa.youMightAlsoLike}
             </h2>
             <div className="grid sm:grid-cols-3 gap-6">
-              <Link href={`/${locale}/blog/andaman`} className="group block">
+              <Link href={`/${locale}/blog/andaman/`} className="group block">
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
                   <Image
                     src="/assets/destinations/Thumbnails/Andaman.webp"
@@ -221,7 +221,7 @@ export default function GoaBlogPage() {
                 </div>
               </Link>
 
-              <Link href={`/${locale}/blog/kerala`} className="group block">
+              <Link href={`/${locale}/blog/kerala/`} className="group block">
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
                   <Image
                     src="/assets/destinations/Thumbnails/Kerala.webp"

@@ -87,8 +87,7 @@ if (newLocale === "en") {
     <>
       <div className="hidden lg:flex items-center">
         <DropdownMenu>
-          <DropdownMenuTrigger>
-            <button
+          <DropdownMenuTrigger
               className="
           group inline-flex items-center gap-2
           px-5 py-2.5 rounded-full
@@ -111,7 +110,6 @@ if (newLocale === "en") {
             group-data-[state=open]:rotate-180
           "
               />
-            </button>
           </DropdownMenuTrigger>
 
           <DropdownMenuContent

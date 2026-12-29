@@ -3,7 +3,7 @@
     "brandname": "Global Tourist Centre",
     "brandtagline": "Luxury Travel Experiences",
     "home": {
-      "title": "Indiens Nr.1 Reiseagentur in Goa für nationale & internationale Reisen | GTC",
+      "title": "Reisebüro in Goa: Reisen in Indien und weltweit | GTC",
       "description": "Planen Sie Ihren perfekten Urlaub mit GTC, einer vertrauenswürdigen Reiseagentur in Goa. Entdecken Sie Goa-Touren, Indien-Reisepakete, internationale Reisen, Flüge, Kreuzfahrten und maßgeschneiderte Reiseservices."
     },
     "about": {
@@ -11,36 +11,36 @@
       "description": "Global Tourist Centre ist eine vertrauenswürdige Reiseagentur, die 2010 in Goa gegründet wurde. Seitdem verwandeln wir Ihre Reiseträume mit Leidenschaft und Fachwissen in unvergessliche nationale und internationale Erlebnisse."
     },
     "contact": {
-      "title": "Kontaktieren Sie Global Tourist Centre – Buchen Sie Ihr personalisiertes Reisepaket",
-      "description": "Kontaktieren Sie Global Tourist Centre – den vertrauenswürdigen Reisepartner in Süd-Goa mit über 15 Jahren Erfahrung. Rufen Sie uns an, schreiben Sie eine E-Mail oder senden Sie ein Formular, um Ihre maßgeschneiderte Reise zu planen."
+      "title": "Kontakt: Reisebüro in Benaulim, Goa | GTC",
+      "description": "Kontaktieren Sie Global Tourist Centre – den vertrauenswürdigen Reisepartner in Süd-Goa mit über 15 Jahren Erfahrung."
     },
     "destinations": {
-      "title": "Entdecken Sie Indiens eindrucksvollste Reiseziele – Global Tourist Centre",
+      "title": "Reiseziele in Indien und weltweit | GTC",
       "description": "Top-Reiseziele in Indien wie Kerala, Goa, die Andamanen, Rajasthan, Sikkim-Darjeeling, Hampi und mehr mit Global Tourist Centre."
     },
     "domestic": {
-      "title": "Inlandsreisen in Indien | Beste Indien-Reisepakete – Global Tourist Centre",
-      "description": "Entdecken Sie die besten Reiseziele in Indien mit unseren sorgfältig zusammengestellten Reisepaketen. Genießen Sie individuelle Reiserouten, beste Angebote und eine reibungslose Reiseplanung."
+      "title": "Indien-Rundreisen ab Goa | GTC",
+      "description": "Entdecken Sie die besten Reiseziele in Indien mit unseren sorgfältig zusammengestellten Reisepaketen."
     },
     "international": {
-      "title": "Internationale Reisen & globale Reisepakete | Entdecken Sie die Welt – GTC",
-      "description": "Entdecken Sie die besten internationalen Reiseziele mit unseren sorgfältig zusammengestellten Reisepaketen. Genießen Sie individuelle Reiserouten, beste Angebote und eine reibungslose Reiseplanung weltweit."
+      "title": "Auslandsreisen ab Goa | GTC",
+      "description": "Entdecken Sie die besten internationalen Reiseziele mit unseren sorgfältig zusammengestellten Reisepaketen."
     },
     "day-trips": {
       "title": "Tagesausflüge – Beste Eintagestouren für internationale Gäste",
-      "description": "Entdecken Sie die besten Tagesausflüge für internationale Reisende — von Wasserfällen und Wildtieren bis hin zu Stränden, Tempeln und Kultur. Buchen Sie Ihr perfektes Eintagesabenteuer!"
+      "description": "Entdecken Sie die besten Tagesausflüge für internationale Reisende — von Wasserfällen und Wildtieren bis hin zu Stränden, Tempeln und Kultur."
     },
     "services": {
-      "title": "Global Tourist Centre – Services: Visa, Hotels & Reisepakete",
+      "title": "Reiseservice in Goa: Visum, Flüge, Hotels | GTC",
       "description": "Entdecken Sie maßgeschneiderte Reiselösungen mit Global Tourist Centre – Visa-Unterstützung, Hotelbuchungen sowie nationale und internationale Reisepakete."
     },
     "blog": {
-      "title": "Global Tourist Centre Blog – Inspirierende Reisegeschichten & Guides",
+      "title": "Reiseblog: Geschichten und Tipps zu Indien | GTC",
       "description": "Erkunden Sie den Reiseblog des Global Tourist Centre – entdecken Sie inspirierende Reisegeschichten, kuratierte Reiseführer und Reisetipps aus Indien und der ganzen Welt, um Ihr Fernweh zu stillen."
     },
     "luxuryDestinations": {
-      "title": "Luxusreisen Indien | Global Tourist Centre – Premium-Suiten, Paläste & Weltweite Reiseziele",
-      "description": "Entdecken Sie unsere kuratierten Luxusreisen in Indien und weltweite Premium-Urlaube mit dem Global Tourist Centre. Von historischen Palästen bis zu Überwasser-Villen – genießen Sie exquisite Aufenthalte, private Transfers und maßgeschneiderte Erlebnisse."
+      "title": "Luxusreisen in Indien | GTC",
+      "description": "Entdecken Sie unsere kuratierten Luxusreisen in Indien und weltweite Premium-Urlaube mit dem Global Tourist Centre."
     },
     "landingPage": {
       "title": "Global Tourist Centre | Luxuriöse Reiseerlebnisse",
@@ -72,7 +72,7 @@
         "description": "Erleben Sie das lebendige Nordgoa mit berühmten Stränden wie Baga, Calangute und Anjuna sowie historischen Festungen, Flohmärkten, Nachtleben und Kirchen aus der portugiesischen Kolonialzeit.",
         "rating": "4.6"
       },
-      "dudhsagar-waterfal-excursion": {
+      "dudhsagar-waterfall-excursion": {
         "rating": "4.4",
         "title": "Dudhsagar-Wasserfall & Gewürzplantage",
         "duration": "1 Tag",

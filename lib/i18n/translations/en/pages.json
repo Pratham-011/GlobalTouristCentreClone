@@ -3,44 +3,44 @@
     "brandname": "Global Tourist Centre",
     "brandtagline": "Luxury Travel Experiences",
     "home": {
-      "title": "India No.1 Tour Agency in Goa for Domestic & International Tours | GTC",
-      "description": "Plan your perfect holiday with GTC, a trusted tour agency in Goa. Explore Goa tours, India packages, international trips, flights, cruises, and customized tour services."
+      "title": "Tour Agency in Goa for India & World Tours | GTC",
+      "description": "Plan India and international holidays with Global Tourist Centre, a Goa tour agency since 2010. Custom packages, flights, visas and day trips. Get a quote."
     },
     "about": {
-      "title": "About Us – Goa-Based Tour Agency | Global Tourist Centre",
-      "description": "Global Tourist Centre, a trusted tour agency founded in Goa in 2010. We've been weaving your dreams into unforgettable domestic & international travel experiences with passion & expertise."
+      "title": "About Global Tourist Centre, Goa Tour Agency | GTC",
+      "description": "Global Tourist Centre is a tour agency in Benaulim, Goa, founded in 2010. Meet the team that plans India tours, international holidays and Goa day trips."
     },
     "contact": {
-      "title": "Contact Global Tourist Centre – Book Your Personalized Trip Package",
-      "description": "Get in touch with Global Tourist Centre—South Goa's trusted tour partner with 15+ years of expertise. Call, email, or submit a form to start crafting your custom tour."
+      "title": "Contact GTC: Travel Agency in Benaulim, Goa",
+      "description": "Contact Global Tourist Centre, a travel agency in Benaulim, South Goa. Call, WhatsApp, email or send the form for tours, flights, hotels and visa help."
     },
     "destinations": {
-      "title": "Explore India’s Finest Destinations – Global Tourist Centre",
-      "description": "top-rated Indian getaways like Kerala, Goa, Andaman, Rajasthan, Sikkim‑Darjeeling, Hampi, and more with Global Tourist Centre."
+      "title": "Tour Packages from Goa: India, World & Day Trips | GTC",
+      "description": "Browse all tour packages from Global Tourist Centre: Goa day trips, India tours and international holidays, with itineraries and prices. Choose your trip."
     },
     "domestic": {
-      "title": "Domestic Trips in India | Best India Tour Packages – Global Tourist Centre",
-      "description": "Explore top domestic destinations across India with our curated tour packages. Enjoy customized itineraries, best deals, and hassle-free travel planning."
+      "title": "India Tour Packages from Goa | Global Tourist Centre",
+      "description": "India tour packages from Goa for families, couples and groups: Kerala, Kashmir, Rajasthan, Andaman, Hampi and more. Compare itineraries and get a quote."
     },
     "international": {
-      "title": "International Trips & Global Tour Packages | Explore the World – GTC",
-      "description": "Explore top international destinations with our curated tour packages. Enjoy customized itineraries, best deals, and hassle-free travel planning worldwide.."
+      "title": "International Tour Packages from Goa | GTC",
+      "description": "International tour packages from Goa to Vietnam, Singapore, Dubai, Bali, Thailand, Turkey, Japan and more, with visa help. Compare prices and enquire."
     },
     "day-trips": {
-      "title": "Day Excursions – Best One-Day Tours for Foreigners",
-      "description": "Explore top day excursions for foreign travellers — from waterfalls and wildlife to beaches, temples & culture. Book your perfect one-day adventure!"
+      "title": "Goa Day Trips & Sightseeing Tours | GTC",
+      "description": "Goa day trips and sightseeing tours with hotel pickup: Dudhsagar Falls, Old Goa churches, dolphin and kayak trips, Gokarna and Dandeli. Book your day out."
     },
     "services": {
-      "title": "Global Tourist Centre – Services: Visa, Hotels & Tour Packages",
-      "description": "Explore tailored travel solutions with Global Tourist Centre—visa assistance, hotel bookings, and domestic/international tour packages etc."
+      "title": "Travel Services in Goa: Visa, Flights & Hotels | GTC",
+      "description": "Travel services in Goa from one team: visa help, flight and hotel booking, custom tour packages and group tours. Tell us what you need and get a quote."
     },
     "blog": {
-      "title": "Global Tourist Centre Blog – Inspiring Travel Stories & Guides",
-      "description": "Explore Global Tourist Centre's travel blog—discover inspiring trip stories, curated destination guides, and travel tips from India and beyond to fuel your wanderlust."
+      "title": "Goa & India Travel Blog: Tips and Itineraries | GTC",
+      "description": "Read our Goa and India travel blog: what to pack, how to spend a day in South Goa, Andaman photo spots, Kerala trip ideas and the history of Goa."
     },
     "luxuryDestinations": {
-      "title": "Luxury Indian Tours | Global Tourist Centre – Premium Suites, Palaces & World Destinations",
-      "description": "Explore our curated luxury Indian tours and worldwide premium getaways with Global Tourist Centre. From heritage palaces to over-water villas, enjoy exquisite stays, private transfers and tailor-made experiences."
+      "title": "Luxury India Tour Packages: Palaces & Trains | GTC",
+      "description": "Luxury India tour packages with palace hotels, private transfers and the Maharajas’ Express. Choose Kerala, Rajasthan, Mumbai or Karnataka and enquire."
     },
     "landingPage": {
       "title": "Global Tourist Centre | Luxury Travel Experiences",
@@ -51,7 +51,7 @@
     "title": "Discover Extraordinary Journeys",
     "subtitle": "Plan Your Dream Vacation",
     "cta": "Get Free Quote",
-    "tagline": "Goa's Trusted Tour Agency — We Don't Just Book Trips, We Design Lifetimes of Stories"
+    "tagline": "Tour Agency in Goa for India & International Holidays"
   },
   "home": {
     "title": "Choose Your Next Adventure",
@@ -72,7 +72,7 @@
         "description": "Experience the vibrant side of Goa with famous beaches like Baga, Calangute, and Anjuna, along with historic forts, flea markets, nightlife, and Portuguese-era churches.",
         "rating": "4.6"
       },
-      "dudhsagar-waterfal-excursion": {
+      "dudhsagar-waterfall-excursion": {
         "rating": "4.4",
         "title": "Dudhsagar Waterfall & Spice Plantation",
         "duration": "1 Day",

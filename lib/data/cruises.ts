@@ -10,6 +10,26 @@ export type CruiseIcon =
   | "HOTEL"
   | "ACTIVITY";
 
+type CruiseFact = TitledItem & { icon: CruiseIcon };
+
+export type CruisePdf = { href: string; label: string };
+
+export type CruisePart = {
+  /** Section id on the page. */
+  id: string;
+  title: string;
+  subtitle: string;
+  duration: string;
+  quickInfo: CruiseFact[];
+  itinerary: {
+    time: string;
+    title: string;
+    description: string;
+    highlight?: boolean;
+  }[];
+  pdf: CruisePdf;
+};
+
 export type Cruise = {
   slug: string;
   category: CruiseCategory;
@@ -19,153 +39,244 @@ export type Cruise = {
   subtitle: string;
   operator: string;
   duration: string;
-  /** Ports of call, shown in the hero when known. */
-  portCount?: number;
   heroImage: string;
   cardImage: string;
   imageAlt: string;
   cardDescription: string;
   metaTitle: string;
   metaDescription: string;
-  quickInfo: (TitledItem & { icon: CruiseIcon })[];
+  quickInfo?: CruiseFact[];
   /** Sailing lengths, for cruises without one fixed departure. */
   sailings?: { region: string; options: string }[];
-  itinerary?: {
-    time: string;
-    title: string;
-    description: string;
-    highlight?: boolean;
-  }[];
+  /** Separate sailings of one cruise, each with its own itinerary. */
+  parts?: CruisePart[];
   inclusions: TitledItem[];
   upgrades?: TitledItem[];
   exclusions: string[];
   notes: string[];
-  pdf: { href: string; label: string };
+  /** Not set when each part has its own PDF. */
+  pdf?: CruisePdf;
 };
 
 export const CRUISES: Cruise[] = [
   {
-    slug: "japan-cruise-11-nights-12-days",
+    slug: "japan-cruise",
     category: "international",
-    title: "Japan Cruise – 11 Nights / 12 Days",
-    shortName: "Japan Cruise 11N/12D",
+    title: "Japan Cruise from Tokyo",
+    shortName: "Japan Cruise",
     subtitle:
-      "Sail round trip from Tokyo (Yokohama) on Diamond Princess in cherry blossom season, calling at six Japanese ports and Busan, South Korea.",
+      "Choose 7 nights on Sapphire Princess or 11 nights on Diamond Princess. Both sail round trip from Tokyo, with stops in Japan and South Korea.",
     operator: "Princess Cruises",
-    duration: "11 Nights / 12 Days",
-    portCount: 7,
+    duration: "7 or 11 Nights",
     heroImage: "/assets/hero/Japan-hero.webp",
     cardImage: "/assets/destinations/Thumbnails/Japan.webp",
     imageAlt: "Japan cruise from Tokyo in cherry blossom season",
     cardDescription:
-      "Round trip from Tokyo on Diamond Princess, visiting Beppu, Hiroshima, Busan, Nagasaki, Miyazaki, Kochi and Kobe.",
-    metaTitle: "Japan Cruise 11 Nights 12 Days from Tokyo | Global Tourist Centre",
+      "Round trip from Tokyo with stops in Japan and South Korea. Choose the 7-night or the 11-night cruise.",
+    metaTitle: "Japan Cruise from Tokyo: 7 or 11 Nights | GTC",
     metaDescription:
-      "11 nights / 12 days Japan cruise on Diamond Princess, 16–27 March 2027. Round trip from Tokyo with Hiroshima, Busan, Nagasaki, Kochi and Kobe. Download the PDF.",
-    quickInfo: [
+      "Japan cruise from Tokyo with Princess Cruises: 7 nights in August 2027 or 11 nights in March 2027. See both itineraries, download the PDFs and ask for a quote.",
+    parts: [
       {
-        title: "16 – 27 March 2027",
-        description: "Cherry blossom season sailing",
-        icon: "TIME",
+        id: "7-nights",
+        title: "Japan & Korea Cruise – 7 Nights / 8 Days",
+        subtitle:
+          "Sail round trip from Tokyo on Sapphire Princess, calling at Toba, Kochi and Kagoshima in Japan and Jeju in South Korea.",
+        duration: "7 Nights / 8 Days",
+        quickInfo: [
+          {
+            title: "28 Aug – 4 Sep 2027",
+            description: "Late summer sailing",
+            icon: "TIME",
+          },
+          {
+            title: "Sapphire Princess",
+            description: "Operated by Princess Cruises",
+            icon: "CRUISE",
+          },
+          {
+            title: "4 Ports of Call",
+            description: "Three in Japan and one in South Korea",
+            icon: "LOCATION",
+          },
+          {
+            title: "Dining Included",
+            description: "Main dining, buffet, pizza and grill",
+            icon: "MEALS",
+          },
+        ],
+        itinerary: [
+          {
+            time: "Day 1 · Sat, 28 Aug",
+            title: "Tokyo: Board the Ship",
+            description: "Board Sapphire Princess in Tokyo. The ship departs at 4:00 PM.",
+            highlight: true,
+          },
+          {
+            time: "Day 2 · Sun, 29 Aug",
+            title: "Toba, Japan",
+            description:
+              "In port 7:00 AM – 4:00 PM. A harbour town known for its pearls, and the gateway to Ise Grand Shrine. A water shuttle takes you ashore.",
+          },
+          {
+            time: "Day 3 · Mon, 30 Aug",
+            title: "Kochi, Japan",
+            description:
+              "In port 9:00 AM – 5:00 PM. Visit Kochi Castle and the local markets on Shikoku island.",
+          },
+          {
+            time: "Day 4 · Tue, 31 Aug",
+            title: "Day at Sea",
+            description:
+              "A full day to enjoy the ship: pools, live entertainment and activities.",
+          },
+          {
+            time: "Day 5 · Wed, 1 Sep",
+            title: "Jeju (Seogwipo), South Korea",
+            description:
+              "In port 7:00 AM – 3:00 PM. A volcanic island known for its waterfalls, coastline and lava landscapes.",
+            highlight: true,
+          },
+          {
+            time: "Day 6 · Thu, 2 Sep",
+            title: "Kagoshima, Japan",
+            description:
+              "In port 10:00 AM – 7:00 PM. A bayside city facing the active volcano Sakurajima.",
+            highlight: true,
+          },
+          {
+            time: "Day 7 · Fri, 3 Sep",
+            title: "Day at Sea",
+            description: "A last full day on board as the ship sails back to Tokyo.",
+          },
+          {
+            time: "Day 8 · Sat, 4 Sep",
+            title: "Tokyo: Cruise Ends",
+            description:
+              "The ship arrives at 6:00 AM. Leave the ship after breakfast for your onward journey.",
+          },
+        ],
+        pdf: {
+          href: "/downloads/japan-korea-cruise-7-nights-8-days.pdf",
+          label: "Download the 7-Night Itinerary (PDF)",
+        },
       },
       {
-        title: "Diamond Princess",
-        description: "Operated by Princess Cruises",
-        icon: "CRUISE",
-      },
-      {
-        title: "7 Ports of Call",
-        description: "Plus Kanmon Straits scenic cruising",
-        icon: "LOCATION",
-      },
-      {
-        title: "Dining Included",
-        description: "Main dining, buffet, pizza and grill",
-        icon: "MEALS",
-      },
-    ],
-    itinerary: [
-      {
-        time: "Day 1 · Tue, 16 Mar",
-        title: "Tokyo (Yokohama): Board the Ship",
-        description:
-          "Board Diamond Princess at Yokohama, the cruise port for Tokyo. The ship departs at 3:00 PM.",
-        highlight: true,
-      },
-      {
-        time: "Day 2 · Wed, 17 Mar",
-        title: "Day at Sea",
-        description:
-          "A full day to enjoy the ship: pools, live entertainment, cooking demonstrations and the Izumi Japanese Bath (extra charge).",
-      },
-      {
-        time: "Day 3 · Thu, 18 Mar",
-        title: "Beppu, Japan",
-        description:
-          "In port 9:00 AM – 5:00 PM. Beppu is one of Japan's best-known hot spring towns.",
-      },
-      {
-        time: "Day 4 · Fri, 19 Mar",
-        title: "Hiroshima, Japan",
-        description:
-          "In port 7:00 AM – 8:00 PM. A long day ashore, with time for the Peace Memorial Park or Miyajima island. Guests must clear immigration here.",
-        highlight: true,
-      },
-      {
-        time: "Day 5 · Sat, 20 Mar",
-        title: "Kanmon Straits: Scenic Cruising",
-        description:
-          "Between 11:00 AM and 1:00 PM the ship sails through the narrow strait between Honshu and Kyushu. There is no stop ashore today.",
-      },
-      {
-        time: "Day 6 · Sun, 21 Mar",
-        title: "Busan, South Korea",
-        description:
-          "In port 7:00 AM – 4:00 PM. Explore South Korea's second-largest city, known for its beaches, seafood markets and hillside temples.",
-        highlight: true,
-      },
-      {
-        time: "Day 7 · Mon, 22 Mar",
-        title: "Nagasaki, Japan",
-        description:
-          "In port 7:00 AM – 4:00 PM. See the Peace Park and the old harbour districts. Guests must clear immigration here.",
-      },
-      {
-        time: "Day 8 · Tue, 23 Mar",
-        title: "Miyazaki (Aburatsu), Japan",
-        description:
-          "In port 9:00 AM – 7:00 PM. Gateway to the Nichinan coast and its clifftop Udo Shrine.",
-      },
-      {
-        time: "Day 9 · Wed, 24 Mar",
-        title: "Kochi, Japan",
-        description:
-          "In port 9:00 AM – 5:00 PM. Visit Kochi Castle and the local markets on Shikoku island.",
-      },
-      {
-        time: "Day 10 · Thu, 25 Mar",
-        title: "Kobe (for Kyoto), Japan",
-        description:
-          "In port 6:30 AM – 9:00 PM. The longest port day of the cruise, with time for Kobe or a day trip to Kyoto.",
-        highlight: true,
-      },
-      {
-        time: "Day 11 · Fri, 26 Mar",
-        title: "Day at Sea",
-        description:
-          "A last full day on board as the ship sails back towards Tokyo.",
-      },
-      {
-        time: "Day 12 · Sat, 27 Mar",
-        title: "Tokyo (Yokohama): Cruise Ends",
-        description:
-          "The ship arrives at 6:30 AM. Leave the ship after breakfast for your onward journey.",
+        id: "11-nights",
+        title: "Japan Cruise – 11 Nights / 12 Days",
+        subtitle:
+          "Sail round trip from Tokyo (Yokohama) on Diamond Princess in cherry blossom season, calling at six Japanese ports and Busan, South Korea.",
+        duration: "11 Nights / 12 Days",
+        quickInfo: [
+          {
+            title: "16 – 27 March 2027",
+            description: "Cherry blossom season sailing",
+            icon: "TIME",
+          },
+          {
+            title: "Diamond Princess",
+            description: "Operated by Princess Cruises",
+            icon: "CRUISE",
+          },
+          {
+            title: "7 Ports of Call",
+            description: "Plus Kanmon Straits scenic cruising",
+            icon: "LOCATION",
+          },
+          {
+            title: "Dining Included",
+            description: "Main dining, buffet, pizza and grill",
+            icon: "MEALS",
+          },
+        ],
+        itinerary: [
+          {
+            time: "Day 1 · Tue, 16 Mar",
+            title: "Tokyo (Yokohama): Board the Ship",
+            description:
+              "Board Diamond Princess at Yokohama, the cruise port for Tokyo. The ship departs at 3:00 PM.",
+            highlight: true,
+          },
+          {
+            time: "Day 2 · Wed, 17 Mar",
+            title: "Day at Sea",
+            description:
+              "A full day to enjoy the ship: pools, live entertainment, cooking demonstrations and the Izumi Japanese Bath (extra charge).",
+          },
+          {
+            time: "Day 3 · Thu, 18 Mar",
+            title: "Beppu, Japan",
+            description:
+              "In port 9:00 AM – 5:00 PM. Beppu is one of Japan's best-known hot spring towns.",
+          },
+          {
+            time: "Day 4 · Fri, 19 Mar",
+            title: "Hiroshima, Japan",
+            description:
+              "In port 7:00 AM – 8:00 PM. A long day ashore, with time for the Peace Memorial Park or Miyajima island. Guests must clear immigration here.",
+            highlight: true,
+          },
+          {
+            time: "Day 5 · Sat, 20 Mar",
+            title: "Kanmon Straits: Scenic Cruising",
+            description:
+              "Between 11:00 AM and 1:00 PM the ship sails through the narrow strait between Honshu and Kyushu. There is no stop ashore today.",
+          },
+          {
+            time: "Day 6 · Sun, 21 Mar",
+            title: "Busan, South Korea",
+            description:
+              "In port 7:00 AM – 4:00 PM. Explore South Korea's second-largest city, known for its beaches, seafood markets and hillside temples.",
+            highlight: true,
+          },
+          {
+            time: "Day 7 · Mon, 22 Mar",
+            title: "Nagasaki, Japan",
+            description:
+              "In port 7:00 AM – 4:00 PM. See the Peace Park and the old harbour districts. Guests must clear immigration here.",
+          },
+          {
+            time: "Day 8 · Tue, 23 Mar",
+            title: "Miyazaki (Aburatsu), Japan",
+            description:
+              "In port 9:00 AM – 7:00 PM. Gateway to the Nichinan coast and its clifftop Udo Shrine.",
+          },
+          {
+            time: "Day 9 · Wed, 24 Mar",
+            title: "Kochi, Japan",
+            description:
+              "In port 9:00 AM – 5:00 PM. Visit Kochi Castle and the local markets on Shikoku island.",
+          },
+          {
+            time: "Day 10 · Thu, 25 Mar",
+            title: "Kobe (for Kyoto), Japan",
+            description:
+              "In port 6:30 AM – 9:00 PM. The longest port day of the cruise, with time for Kobe or a day trip to Kyoto.",
+            highlight: true,
+          },
+          {
+            time: "Day 11 · Fri, 26 Mar",
+            title: "Day at Sea",
+            description:
+              "A last full day on board as the ship sails back towards Tokyo.",
+          },
+          {
+            time: "Day 12 · Sat, 27 Mar",
+            title: "Tokyo (Yokohama): Cruise Ends",
+            description:
+              "The ship arrives at 6:30 AM. Leave the ship after breakfast for your onward journey.",
+          },
+        ],
+        pdf: {
+          href: "/downloads/japan-cruise-11-nights-12-days.pdf",
+          label: "Download the 11-Night Itinerary (PDF)",
+        },
       },
     ],
     inclusions: [
       {
-        title: "11 Nights on Board",
-        description: "Your chosen cabin on Diamond Princess",
+        title: "Your Cabin on Board",
+        description: "Your chosen cabin for all 7 or 11 nights",
       },
       {
         title: "Dining",
@@ -203,171 +314,12 @@ export const CRUISES: Cruise[] = [
       "Anything not listed under inclusions",
     ],
     notes: [
-      "The cruise visits both Japan and South Korea. Ask us which visas you need for your passport before booking.",
+      "Both cruises visit Japan and South Korea. Ask us which visas you need for your passport before booking.",
       "Port arrival and departure times are approximate and can change without notice.",
       "Drinks, Wi-Fi and other extras can be bought one by one, or through a Princess Plus or Princess Premier upgrade.",
       "Fares and cabins depend on availability at the time of booking.",
-      "The cruise is operated by Princess Cruises, and its booking and cancellation terms apply. Voyage code: M707.",
+      "Both cruises are operated by Princess Cruises, and its booking and cancellation terms apply. Voyage codes: H723 (7 nights) and M707 (11 nights).",
     ],
-    pdf: {
-      href: "/downloads/japan-cruise-11-nights-12-days.pdf",
-      label: "Download Itinerary & Inclusions (PDF)",
-    },
-  },
-  {
-    slug: "japan-korea-cruise-7-nights-8-days",
-    category: "international",
-    title: "Japan & Korea Cruise – 7 Nights / 8 Days",
-    shortName: "Japan & Korea Cruise 7N/8D",
-    subtitle:
-      "Sail round trip from Tokyo on Sapphire Princess, calling at Toba, Kochi and Kagoshima in Japan and Jeju in South Korea.",
-    operator: "Princess Cruises",
-    duration: "7 Nights / 8 Days",
-    portCount: 4,
-    heroImage: "/assets/hero/Japan-hero.webp",
-    cardImage: "/assets/destinations/Thumbnails/Japan.webp",
-    imageAlt: "Japan and Korea cruise from Tokyo",
-    cardDescription:
-      "Round trip from Tokyo on Sapphire Princess, visiting Toba, Kochi, Jeju island and Kagoshima.",
-    metaTitle: "Japan & Korea Cruise 7 Nights 8 Days | Global Tourist Centre",
-    metaDescription:
-      "7 nights / 8 days Japan and Korea cruise on Sapphire Princess, 28 August – 4 September 2027. Round trip from Tokyo with Toba, Kochi, Jeju and Kagoshima.",
-    quickInfo: [
-      {
-        title: "28 Aug – 4 Sep 2027",
-        description: "July 2027 dates also available",
-        icon: "TIME",
-      },
-      {
-        title: "Sapphire Princess",
-        description: "Operated by Princess Cruises",
-        icon: "CRUISE",
-      },
-      {
-        title: "4 Ports of Call",
-        description: "Three in Japan and one in South Korea",
-        icon: "LOCATION",
-      },
-      {
-        title: "Dining Included",
-        description: "Main dining, buffet, pizza and grill",
-        icon: "MEALS",
-      },
-    ],
-    sailings: [
-      {
-        region: "17 – 24 July 2027 · Sapphire Princess",
-        options:
-          "Round trip from Tokyo with Toba, Kochi, Jeju and Nagasaki, plus Kanmon Straits scenic cruising.",
-      },
-      {
-        region: "21 – 28 July 2027 · Diamond Princess",
-        options:
-          "Round trip from Tokyo (Yokohama) with Toba, Kochi, Jeju and Nagasaki, plus Kanmon Straits scenic cruising.",
-      },
-    ],
-    itinerary: [
-      {
-        time: "Day 1 · Sat, 28 Aug",
-        title: "Tokyo: Board the Ship",
-        description: "Board Sapphire Princess in Tokyo. The ship departs at 4:00 PM.",
-        highlight: true,
-      },
-      {
-        time: "Day 2 · Sun, 29 Aug",
-        title: "Toba, Japan",
-        description:
-          "In port 7:00 AM – 4:00 PM. A harbour town known for its pearls, and the gateway to Ise Grand Shrine. A water shuttle takes you ashore.",
-      },
-      {
-        time: "Day 3 · Mon, 30 Aug",
-        title: "Kochi, Japan",
-        description:
-          "In port 9:00 AM – 5:00 PM. Visit Kochi Castle and the local markets on Shikoku island.",
-      },
-      {
-        time: "Day 4 · Tue, 31 Aug",
-        title: "Day at Sea",
-        description:
-          "A full day to enjoy the ship: pools, live entertainment and activities.",
-      },
-      {
-        time: "Day 5 · Wed, 1 Sep",
-        title: "Jeju (Seogwipo), South Korea",
-        description:
-          "In port 7:00 AM – 3:00 PM. A volcanic island known for its waterfalls, coastline and lava landscapes.",
-        highlight: true,
-      },
-      {
-        time: "Day 6 · Thu, 2 Sep",
-        title: "Kagoshima, Japan",
-        description:
-          "In port 10:00 AM – 7:00 PM. A bayside city facing the active volcano Sakurajima.",
-        highlight: true,
-      },
-      {
-        time: "Day 7 · Fri, 3 Sep",
-        title: "Day at Sea",
-        description: "A last full day on board as the ship sails back to Tokyo.",
-      },
-      {
-        time: "Day 8 · Sat, 4 Sep",
-        title: "Tokyo: Cruise Ends",
-        description:
-          "The ship arrives at 6:00 AM. Leave the ship after breakfast for your onward journey.",
-      },
-    ],
-    inclusions: [
-      {
-        title: "7 Nights on Board",
-        description: "Your chosen cabin on Sapphire Princess",
-      },
-      {
-        title: "Dining",
-        description:
-          "Multicourse dining, buffet, pizza, burgers, hot dogs, ice cream, pastries and desserts",
-      },
-      {
-        title: "Entertainment",
-        description:
-          "Broadway-style shows, live music, movies, themed activities and game shows",
-      },
-      {
-        title: "MedallionClass Experience",
-        description:
-          "Keyless cabin entry and easy ways to find family and friends on board",
-      },
-      {
-        title: "Fitness Facilities",
-        description: "Use of the ship's fitness centre",
-      },
-      {
-        title: "Youth & Teen Clubs",
-        description: "Clubs for ages 3 to 17",
-      },
-    ],
-    exclusions: [
-      "International flights, airport transfers and hotel stays before or after the cruise",
-      "Visa fees and travel insurance",
-      "Shore excursions",
-      "Beer, wine, cocktails, sodas, juices and speciality coffees",
-      "Wi-Fi",
-      "Speciality restaurants",
-      "Spa and The Sanctuary",
-      "Laundry services",
-      "Anything not listed under inclusions",
-    ],
-    notes: [
-      "The cruise visits both Japan and South Korea. Ask us which visas you need for your passport before booking.",
-      "Port arrival and departure times are approximate and can change without notice.",
-      "Drinks, Wi-Fi and other extras can be bought one by one, or through a Princess Plus or Princess Premier upgrade.",
-      "Fares and cabins depend on availability at the time of booking.",
-      "The cruise is operated by Princess Cruises, and its booking and cancellation terms apply. Voyage code: H723.",
-    ],
-    pdf: {
-      href: "/downloads/japan-korea-cruise-7-nights-8-days.pdf",
-      label: "Download Itinerary & Inclusions (PDF)",
-    },
   },
   {
     slug: "cordelia-cruise-package",

@@ -7,6 +7,7 @@ import { ContactFAQ } from "./ContactFAQ";
 import ContactTitle from "./ContactTitle";
 import ContactFaqTitle from "./ContactFaqTitle";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 
@@ -21,7 +22,7 @@ export async function generateMetadata({params}: {params: PageProps["params"];
 }): Promise<Metadata> {
   const t = await getTranslations(params.locale);
 
-  const image ="/assets/hero/Contact-hero.webp";
+  const image =ogImage("/assets/hero/Contact-hero.webp");
 
   return {
     title: t.metadata?.contact?.title ?? "Contact Us | Global Tourist Centre",

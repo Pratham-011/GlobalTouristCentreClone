@@ -3,7 +3,7 @@
     "inclusions": "Ce qui est inclus dans le forfait",
     "accommodation": "Hébergements de luxe",
     "shared": "Excursions partagées",
-    "heroTitle": "Forfaits Vacances à Dubaï",
+    "heroTitle": "Circuits de luxe en Inde",
     "discount": "Jusqu'à 35% de RÉDUCTION",
     "getDiscount": "Obtenez 35% de RÉDUCTION sur le forfait Dubaï",
     "bestPrice": "Garantie du meilleur prix",
@@ -33,7 +33,7 @@
         "title": "Bangalore, Mysore & Ooty",
         "description": "Un mélange parfait de luxe urbain et de sérénité des stations de montagne dans le sud de l'Inde."
       },
-      "mahraja-train-tour-package": {
+      "maharaja-train-tour-package": {
         "title": "Express du Maharaja",
         "description": "Une odyssée ferroviaire royale à travers les forts emblématiques du Rajasthan, les parcs animaliers et les cités lacustres à bord du légendaire Maharajas' Express."
       }
@@ -48,7 +48,7 @@
         "image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Forfait Luxe à Mumbai | Global Tourist Centre – Évasion Premium",
+        "title": "Séjour de luxe à Mumbai | GTC",
         "description": "Exclusif forfait luxe à Mumbai : hôtels 5 étoiles, chauffeur privé, cuisine raffinée et visites guidées dans la ville des rêves."
       },
       "toursSection": {
@@ -60,7 +60,7 @@
             "title": "Forfait Luxe Mumbai 2N/3J",
             "location": "Points forts de la ville de Mumbai",
             "description": "Découvrez le meilleur de Mumbai : monuments emblématiques, sites patrimoniaux et hébergements de luxe lors de ce voyage de 3 jours parfaitement organisé.",
-            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package"
+            "link": "/luxury-trips/mumbai-luxury/mumbai-luxury-package/"
           }
         ]
       },
@@ -95,7 +95,7 @@
         "image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Circuit de luxe Triangle d’or | Itinéraire premium Delhi–Agra–Jaipur – GTC",
+        "title": "Triangle d'or de luxe : Delhi, Agra et Jaipur | GTC",
         "description": "Profitez d’un circuit de luxe exclusif Triangle d’or avec Global Tourist Centre : séjours dans des palais patrimoniaux, transferts privés avec chauffeur, visites VIP de Delhi, Agra et Jaipur et expériences sur mesure pour les voyageurs exigeants."
       },
       "toursSection": {
@@ -107,7 +107,7 @@
             "title": "Forfait Luxe Triangle d'Or 4N/5J",
             "location": "Delhi, Agra & Jaipur",
             "description": "Un tour de luxe condensé couvrant tous les points forts avec des séjours en hôtels 5 étoiles.",
-            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package"
+            "link": "/luxury-trips/golden-triangle-luxury/golden-triangle-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Golden Triangle/Golden Triangle2.webp",
@@ -115,7 +115,7 @@
             "title": "Forfait Luxe Triangle d'Or 6N/7J",
             "location": "Delhi, Agra & Jaipur",
             "description": "Notre itinéraire le plus populaire avec séjours en palais et dîners gastronomiques.",
-            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package"
+            "link": "/luxury-trips/golden-triangle-luxury/6n-7d-golden-triangle-luxury-tour-package/"
           }
         ]
       },
@@ -150,7 +150,7 @@
         "image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Kerala | Global Tourist Centre – Escapade premium au Kerala",
+        "title": "Voyage de luxe au Kerala | GTC",
         "description": "Découvrez notre forfait de luxe exclusif au Kerala avec Global Tourist Centre. Profitez d’hébergements haut de gamme, de houseboats privés, de stations de montagne pittoresques et des backwaters, ainsi que d’un service personnalisé et de moments inoubliables dans « le pays de Dieu »."
       },
       "toursSection": {
@@ -162,7 +162,7 @@
             "title": "Forfait Luxe Kerala 4N/5J",
             "location": "Cochin, Munnar & Alleppey",
             "description": "Backwaters, stations de montagne et patrimoine culturel dans un voyage d'exception.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Kerala/kerala2.webp",
@@ -170,7 +170,7 @@
             "title": "Forfait Luxe Kerala 6N/7J",
             "location": "Cochin, Munnar, Thekkady & Alleppey",
             "description": "Houseboats de luxe, vie sauvage et complexes hôteliers premium en altitude.",
-            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package"
+            "link": "/luxury-trips/kerala-luxury/kerala-luxury-tour-package/"
           }
         ]
       },
@@ -205,7 +205,7 @@
         "image": "/assets/Luxury/Rajasthan/Rajasthan-Luxury-hero.webp"
       },
       "metadata": {
-        "title": "Circuit de luxe Rajasthan | Global Tourist Centre – Héritage royal et confort 5★",
+        "title": "Circuit de luxe au Rajasthan : palais et forts | GTC",
         "description": "Découvrez le forfait de luxe ultime au Rajasthan avec Global Tourist Centre — séjournez dans des palais et hôtels patrimoniaux, profitez de guides privés, d’expériences sur mesure et de transferts fluides à travers Jaipur, Udaipur, Jodhpur et plus encore."
       },
       "toursSection": {
@@ -217,7 +217,7 @@
             "title": "Forfait Luxe Rajasthan 4N/5J",
             "location": "Jaipur & Udaipur",
             "description": "Palais royaux et lacs romantiques dans une escapade mémorable.",
-            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/4n-5d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan3.webp",
@@ -225,7 +225,7 @@
             "title": "Forfait Luxe Rajasthan 6N/7J",
             "location": "Jaipur, Jodhpur & Udaipur",
             "description": "Vie de château et immersion culturelle à travers les cités royales.",
-            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/6n-7d-rajasthan-luxury-package/"
           },
           {
             "image": "/assets/Luxury/Rajasthan/Rajasthan4.webp",
@@ -233,7 +233,7 @@
             "title": "Forfait Luxe Rajasthan 8N/9J",
             "location": "Jaipur, Udaipur, Jodhpur & Ranthambore",
             "description": "Palais, forts et safaris animaliers réunis en un seul voyage.",
-            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package"
+            "link": "/luxury-trips/rajasthan-luxury/rajasthan-luxury-package/"
           }
         ]
       },
@@ -268,7 +268,7 @@
         "image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Circuit de luxe Karnataka – Expérience sur mesure patrimoine et nature | GTC",
+        "title": "Circuit de luxe au Karnataka : patrimoine et nature | GTC",
         "description": "Partez pour un voyage de luxe inoubliable au Karnataka avec Global Tourist Centre. Séjournez dans des palais royaux, explorez le patrimoine de Mysore, découvrez les safaris de Bandipur, détendez-vous dans les Ghâts occidentaux et profitez de guides privés et de gastronomie raffinée."
       },
       "toursSection": {
@@ -280,7 +280,7 @@
             "title": "Forfait Luxe Karnataka 7N/8J",
             "location": "Bangalore, Mysore & Ooty",
             "description": "Patrimoine culturel, vie sauvage et retraites en montagne en un seul voyage.",
-            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package"
+            "link": "/luxury-trips/karnataka-luxury/karnataka-luxury-package/"
           }
         ]
       },
@@ -309,7 +309,7 @@
     }
   },
   "luxuryTrain": {
-    "mahraja-train-tour-package": {
+    "maharaja-train-tour-package": {
       "hero": {
         "type": "package-hero",
         "badge": "Forfait Signature",
@@ -320,8 +320,8 @@
         "background_image": "/assets/Luxury/Maharaja/hero.webp"
       },
       "metadata": {
-        "title": "Forfait circuit en train Maharaja Express | Train de luxe en Inde",
-        "description": "Vivez le forfait circuit en train Maharaja Express avec des hôtels 5★, une visite du Taj Mahal, un safari à Ranthambore et des suites royales. Réservez des circuits en train de luxe en Inde."
+        "title": "Maharajas' Express : train de luxe en Inde | GTC",
+        "description": "Vivez le forfait circuit en train Maharaja Express avec des hôtels 5★, une visite du Taj Mahal, un safari à Ranthambore et des suites royales."
       },
       "itinerary": {
         "title": "La Splendeur Indienne",
@@ -590,7 +590,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj1-hero.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Rajasthan 4N/5J | Global Tourist Centre",
+        "title": "Séjour de luxe : Rajasthan, 4N/5J | GTC",
         "description": "Un somptueux forfait de luxe Rajasthan 4N/5J avec Global Tourist Centre — séjournez dans des hôtels patrimoniaux royaux, explorez Jaipur, Udaipur et Jodhpur, et profitez de transferts privés, d’expériences sur mesure et d’un service impeccable."
       },
       "itinerary": {
@@ -749,7 +749,7 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Circuit de luxe Triangle d’or 6N/7J | Global Tourist Centre",
+        "title": "Séjour de luxe : Triangle d'or, 6N/7J | GTC",
         "description": "Partez pour un circuit de luxe Triangle d’or de 6 nuits et 7 jours avec Global Tourist Centre — séjours dans des palais patrimoniaux premium, transferts privés avec chauffeur, lever de soleil au Taj Mahal, hôtels royaux à Jaipur et service irréprochable pour les voyageurs exigeants."
       },
       "itinerary": {
@@ -895,7 +895,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj2-hero.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Rajasthan 6N/7J | Global Tourist Centre",
+        "title": "Séjour de luxe : Rajasthan, 6N/7J | GTC",
         "description": "Partez pour un circuit de luxe Rajasthan 6N/7J avec Global Tourist Centre — séjournez dans des palais et hôtels patrimoniaux, explorez Jaipur, Udaipur, Jodhpur et Jaisalmer, et profitez de transferts privés, d’expériences sur mesure et d’un service royal."
       },
       "footer": {
@@ -1149,8 +1149,8 @@
         "background_image": "/assets/Luxury/Golden Triangle/hero.webp"
       },
       "metadata": {
-        "title": "Circuit de luxe Triangle d’or | Itinéraire premium Delhi–Agra–Jaipur – GTC",
-        "description": "Profitez d’un circuit de luxe exclusif Triangle d’or avec Global Tourist Centre : séjours dans des palais patrimoniaux, transferts privés avec chauffeur, visites VIP de Delhi, Agra et Jaipur et expériences sur mesure pour les voyageurs exigeants."
+        "title": "Séjour de luxe : Triangle d'or, 4N/5J | GTC",
+        "description": "Circuit de luxe Triangle d’or de 4 nuits / 5 jours à Delhi, Agra et Jaipur, avec hôtels haut de gamme et transferts privés. Demandez un devis."
       },
       "itinerary": {
         "title": "Voyage au cœur du patrimoine culturel de l'Inde",
@@ -1277,7 +1277,7 @@
         "background_image": "/assets/Luxury/Karnataka/hero.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Karnataka 7N/8J | Global Tourist Centre – Hôtels patrimoniaux et safari privé",
+        "title": "Séjour de luxe : Karnataka, 7N/8J | GTC",
         "description": "Vivez un voyage de luxe 7N/8J au Karnataka avec Global Tourist Centre : du confort 5 étoiles cosmopolite de Bangalore aux palais royaux de Mysore, un safari privé à Bandipur et des séjours dans des plantations de thé à Ooty."
       },
       "footer": {
@@ -1493,7 +1493,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-backwaters.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Kerala 4N/5J – 30% de réduction | Global Tourist Centre",
+        "title": "Séjour de luxe : Kerala, 4N/5J | GTC",
         "description": "Réservez votre voyage de luxe 4N/5J au Kerala avec 30% de réduction chez Global Tourist Centre. Profitez de villas sur l’eau, de croisières privées dans les backwaters, de vues sur les stations de montagne, d’un service personnalisé et de séjours luxueux dans « le pays de Dieu »."
       },
       "itinerary": {
@@ -1621,7 +1621,7 @@
         "background_image": "/assets/Luxury/Mumbai/mumbai-hero.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Mumbai 2N/3J | Escapade premium à Mumbai – Global Tourist Centre",
+        "title": "Séjour de luxe : Mumbai, 2N/3J | GTC",
         "description": "Notre forfait de luxe exclusif 2N/3J à Mumbai avec Global Tourist Centre. Séjournez dans des hôtels 5 étoiles, profitez de transferts privés avec chauffeur, de visites premium et d’expériences sur mesure dans la « ville des rêves » de l’Inde."
       },
       "footer": {
@@ -1810,7 +1810,7 @@
         "background_image": "/assets/Luxury/Rajasthan/raj3-hero.webp"
       },
       "metadata": {
-        "title": "Forfait de luxe Rajasthan 8N/9J | Global Tourist Centre – Héritage royal et confort 5★",
+        "title": "Séjour de luxe : Rajasthan, 8N/9J | GTC",
         "description": "Le forfait ultime de luxe Rajasthan 8N/9J avec Global Tourist Centre — séjournez dans des palais et hôtels patrimoniaux à Jaipur, Udaipur, Jodhpur et Jaisalmer, profitez de transferts privés, d’expériences royales sur mesure et d’un service VIP irréprochable."
       },
       "itinerary": {
@@ -2001,7 +2001,7 @@
         "background_image": "/assets/Luxury/Kerala/hero-comprehensive.webp"
       },
       "metadata": {
-        "title": "Forfait Luxe au Kerala 8J/7N – -30% | Global Tourist Centre",
+        "title": "Séjour de luxe : Kerala, 7N/8J | GTC",
         "description": "Tour luxe exclusif de 8 jours au Kerala à -30% : séjours ultra-luxe, croisières sur les backwaters et service personnalisé."
       },
       "itinerary": {

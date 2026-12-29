@@ -9,10 +9,6 @@ const ts = require("typescript");
 const { chromium } = require("@playwright/test");
 
 const root = path.join(__dirname, "..");
-const SLUGS = [
-  "japan-cruise-11-nights-12-days",
-  "japan-korea-cruise-7-nights-8-days",
-];
 
 function loadCruises() {
   const source = fs.readFileSync(path.join(root, "lib/data/cruises.ts"), "utf8");
@@ -21,7 +17,10 @@ function loadCruises() {
   });
   const mod = { exports: {} };
   new Function("module", "exports", outputText)(mod, mod.exports);
-  return SLUGS.map(mod.exports.getCruise);
+  // One PDF per part, with the text that both parts share.
+  return mod.exports.CRUISES.flatMap((cruise) =>
+    (cruise.parts ?? []).map((part) => ({ ...cruise, ...part }))
+  );
 }
 
 const esc = (text) =>

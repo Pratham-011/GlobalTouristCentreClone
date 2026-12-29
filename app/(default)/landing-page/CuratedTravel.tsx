@@ -31,7 +31,7 @@ const CuratedTravel = () => {
         rating: 4.6,
         tags: ["Waterfalls", "Spices", "Nature"],
         badge: null,
-        link: `/destinations/day-trips/dudhsagar-waterfal-excursion`,
+        link: `/destinations/day-trips/dudhsagar-waterfall-excursion/`,
       },
       {
         id: "golden-triangle-4-day-tour-from-goa",
@@ -40,7 +40,7 @@ const CuratedTravel = () => {
         rating: 4.8,
         tags: ["Heritage", "Taj Mahal", "Cultural"],
         badge: null,
-        link: `/destinations/domestic/golden-triangle-4-day-tour-from-goa`,
+        link: `/destinations/domestic/golden-triangle-4-day-tour-from-goa/`,
       },
       {
         id: "varanasi",
@@ -49,7 +49,7 @@ const CuratedTravel = () => {
         rating: 4.7,
         tags: ["Spiritual", "Pilgrimage", "Ganga Aarti"],
         badge: null,
-        link: `/destinations/domestic/varanasi-tour-package`,
+        link: `/destinations/domestic/varanasi-tour-package/`,
       },
       {
         id: "amritsar",
@@ -58,7 +58,7 @@ const CuratedTravel = () => {
         rating: 4.7,
         tags: ["Spiritual", "Cultural", "Historical"],
         badge: null,
-        link: `/destinations/domestic/amritsar-tour-package-from-goa`,
+        link: `/destinations/domestic/amritsar-tour-package-from-goa/`,
       },
     ];
 
@@ -154,7 +154,7 @@ const CuratedTravel = () => {
                   {t.collections.subtitle}
                 </p>
 
-                <Link href={`/destinations`}>
+                <Link href={`/destinations/`}>
                   <Button
                     size="lg"
                     className="rounded-full px-8 font-semibold bg-white text-slate-900 hover:bg-white/90  "
@@ -231,7 +231,7 @@ const CuratedTravel = () => {
 
             {/* CTA */}
             <div className="col-span-full mt-10 flex justify-center">
-              <Link href={`/destinations`}>
+              <Link href={`/destinations/`}>
                 <Button
                   variant="outline"
                   size="lg"

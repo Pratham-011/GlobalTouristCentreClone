@@ -16,7 +16,7 @@ type PageProps = {
 };
 
 const TrainJourney = [
-  "mahraja-train-tour-package",
+  "maharaja-train-tour-package",
 ]
 
 

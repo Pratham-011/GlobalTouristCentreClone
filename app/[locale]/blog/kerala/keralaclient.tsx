@@ -265,7 +265,7 @@ export default function KeralaBlogPage() {
           <section className="mb-16">
             <p className="text-gray-700 mb-6 text-lg">{t.blogKerala.ctaDesc}</p>
             <div className="flex gap-4 flex-wrap">
-              <Link href={`/${locale}/contact-us`}>
+              <Link href={`/${locale}/contact-us/`}>
                 <Button
                   size="lg"
                   className="bg-teal-600 hover:bg-teal-700 rounded-full px-8"
@@ -274,7 +274,7 @@ export default function KeralaBlogPage() {
                 </Button>
               </Link>
               <Link
-                href={`/${locale}/destinations/domestic/kerala-tour-package-from-goa`}
+                href={`/${locale}/destinations/domestic/kerala-tour-package-from-goa/`}
               >
                 <Button
                   variant="outline"
@@ -294,7 +294,7 @@ export default function KeralaBlogPage() {
             </h2>
             <div className="grid sm:grid-cols-3 gap-6">
               {/* Active card - Andaman */}
-              <Link href={`/${locale}/blog/andaman`} className="group block">
+              <Link href={`/${locale}/blog/andaman/`} className="group block">
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
                   <Image
                     src="/assets/destinations/Thumbnails/Andaman.webp"
@@ -318,7 +318,7 @@ export default function KeralaBlogPage() {
               </Link>
 
               <Link
-                href={`/blog/colonial-heritage-of-goa-and-india`}
+                href={`/${locale}/blog/colonial-heritage-of-goa-and-india/`}
                 className="group block"
               >
                 <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all h-full flex flex-col">
@@ -331,7 +331,7 @@ export default function KeralaBlogPage() {
                   />
                   <div className="p-5 flex-grow">
                     <h3 className="font-serif text-lg font-bold mb-2">
-                      {t.blog.keralaTitle}
+                      {t.blog.goaTitle}
                     </h3>
                     <p className="text-sm text-gray-600 mb-4">
                       {t.blog.goaSubtitle}

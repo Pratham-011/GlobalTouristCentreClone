@@ -5,7 +5,10 @@ import HomeForm from "./(home)/HomeForm";
 import { AboutTestimonials } from "./about/AboutTestimonials";
 import type { Metadata } from "next";
 import { getTranslations } from "@/lib/i18n/getTranslations";
-import { LOCALES } from "@/lib/data/tour-slugs";
+import { JsonLd } from "@/components/seo/json-ld";
+import { ogImage } from "@/lib/seo/og-image";
+import { TRAVEL_AGENCY_SCHEMA } from "@/lib/seo/schema";
+import { TRANSLATED_LOCALES } from "@/lib/data/tour-slugs";
 
 type PageProps = {
   params: {
@@ -14,7 +17,7 @@ type PageProps = {
 };
 
 export async function generateStaticParams() {
-  return LOCALES.map((locale) => ({ locale }));
+  return TRANSLATED_LOCALES.map((locale) => ({ locale }));
 }
 
 
@@ -28,7 +31,7 @@ export async function generateMetadata({
   const description =
     t.metadata?.home?.description ||
     "Plan your perfect vacation with GTC - Goa's leading travel agency. From domestic tours to international holidays, we offer personalized packages.";
-  const image = "/assets/hero/Index-hero.webp";
+  const image = ogImage("/assets/hero/Index-hero.webp");
   const canonical = `https://globaltouristcentre.com/${params.locale}/`;
 
   return {
@@ -76,6 +79,7 @@ export async function generateMetadata({
 const page = () => {
   return (
     <>
+      <JsonLd data={TRAVEL_AGENCY_SCHEMA} />
       <HomeHero />
       <Homeintro />
       <HomeForm />

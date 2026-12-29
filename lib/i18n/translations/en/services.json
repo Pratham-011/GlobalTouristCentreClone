@@ -63,12 +63,12 @@
       "faq4Question": "Can I modify a standard package instead of creating a new one?",
       "faq4Answer": "Absolutely. Our itinerary planning service is free when you book your tour with us. But please note that for complex itineraries requiring significant research, a nominal planning fee may apply, which is fully deductible from your final booking amount.",
       "metadata": {
-        "title": "Customize Tour Packages | Personalized Travel Plans - GTC",
-        "description": "Create your perfect holiday with our customize tour packages. Get personalized itineraries, flexible plans, and complete travel solutions with expert support."
+        "title": "Customised Tour Packages from Goa | GTC",
+        "description": "Customised tour packages from Goa, planned around your dates, budget and interests. Tell us your idea and we will send a day-by-day plan with a price."
       }
     },
     "visaAgent": {
-      "heroTitle": "Visa & Documentation Services",
+      "heroTitle": "Visa Agent in Goa",
       "aboutTitle": "Simplify Your Visa Process",
       "aboutDesc": "Navigating visa requirements can be complex and time-consuming. Our expert visa assistance service takes the stress out of international travel documentation. We handle everything from application forms to document verification, ensuring your visa process is smooth and successful.",
       "servicesTitle": "Our Visa Services Include:",
@@ -116,8 +116,8 @@
       "faq4Question": "Can I extend my trip abroad if my visa allows more days than planned?",
       "faq4Answer": "It will depend on the rules of your destination. Specific countries will help you stay longer if your visa covers it or if you apply for an extension locally.",
       "metadata": {
-        "title": "Visa Agent in Goa | Fast & Reliable Visa Services - GTC",
-        "description": "Looking for a trusted visa agent in Goa? Get expert visa assistance, documentation support, and quick processing for tourist, work & student visas."
+        "title": "Visa Agent in Goa: Tourist & Business Visas | GTC",
+        "description": "Visa agent in Goa for tourist and business visas. We check your documents, fill in the forms and track your application. Call or WhatsApp us to start."
       }
     },
     "hotelBooking": {
@@ -167,8 +167,8 @@
       "faq4Question": "Can I book multiple hotels in different cities under one itinerary?",
       "faq4Answer": "Definitely. For example, if your journey takes you from Mumbai to Sikkim to Andaman, we will book each hotel for the right nights across your trip. To make your travel seamless, we are here if you want to change your plans or add a stop later.",
       "metadata": {
-        "title": "Hotel Booking Services | Best Deals & Easy Booking - GTC",
-        "description": "Book hotels easily with our hotel booking services. Find the best deals, luxury and budget stays, and enjoy hassle-free reservations with expert travel support."
+        "title": "Hotel Booking Service in Goa & Worldwide | GTC",
+        "description": "Book hotels in Goa, across India and abroad through our Benaulim team. Tell us your dates and budget, and we will send you suitable stays to compare."
       }
     },
     "flightBooking": {
@@ -221,8 +221,8 @@
       "faq4Question": "What support do you offer if my flight is delayed or cancelled?",
       "faq4Answer": "When delays or cancellations happen, we are here to help. You can reach to us and we will guide you on what to do next. That could be rebooking, getting support at the airport or catching alternate flights. We help you stay calm and keep moving.",
       "metadata": {
-        "title": "Flight Booking Services | Cheap Air Tickets & Deals - GTC",
-        "description": "Book flights easily with our flight booking services. Get cheap air tickets, best deals on domestic & international flights, and hassle-free booking support."
+        "title": "Flight Booking Agent in Goa: India & World | GTC",
+        "description": "Flight booking agent in Goa for domestic and international tickets, including group and multi-city trips. Send your dates and we will find good options."
       }
     },
     "groupTrip": {
@@ -271,8 +271,8 @@
       "faq4Question": "What payment plans or installment options do you offer for group tour bookings?",
       "faq4Answer": "For group bookings, we typically require a 25% deposit to confirm reservations, with the balance due 30-45 days before departure. For very large groups or complex itineraries, we may arrange a payment schedule with multiple instalments. We can also accommodate individual payments from group members if preferred.",
       "metadata": {
-        "title": "Customized Group Tours | Tailor-Made Travel Packages - GTC",
-        "description": "Plan your perfect trip with customized group tours. Enjoy tailor-made itineraries, group travel deals, and hassle-free planning with expert travel support."
+        "title": "Group Tour Packages from Goa, Customised | GTC",
+        "description": "Group tour packages from Goa for families, friends, schools and companies. We plan the route, transport and hotels to suit your group. Ask for a quote."
       }
     },
     "form": {
@@ -341,9 +341,10 @@
         ]
       },
       "metadata": {
-        "title": "Domestic & International Tour Packages - Global Tourist Centre",
-        "description": "Explore our curated domestic and international tour packages for unforgettable travel experiences"
-      }
+        "title": "Trip Planning Service: India & Abroad | GTC",
+        "description": "Our Goa team plans trips in India and abroad, from flights and hotels to sightseeing and visas. Choose a ready package or ask us for a custom plan today."
+      },
+      "title": "Trip Planning in India and Abroad"
     }
   },
   "premiumServices": {

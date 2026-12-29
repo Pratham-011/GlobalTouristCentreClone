@@ -46,23 +46,23 @@ export function Header() {
 
   const destinationsSubmenu = [
     {
-      href: getHref("/destinations/domestic"),
+      href: getHref("/destinations/domestic/"),
       label: t.nav.domesticTrip,
     },
     {
-      href: getHref("/destinations/international"),
+      href: getHref("/destinations/international/"),
       label: t.nav.internationalTrip,
     },
     {
-      href: getHref("/destinations/day-trips"),
+      href: getHref("/destinations/day-trips/"),
       label: t.nav.dayTrip,
     },
     {
-      href: getHref("/cruises/domestic"),
+      href: getHref("/cruises/domestic/"),
       label: t.nav.domesticCruise,
     },
     {
-      href: getHref("/cruises/international"),
+      href: getHref("/cruises/international/"),
       label: t.nav.internationalCruise,
     },
   ];
@@ -70,21 +70,21 @@ export function Header() {
   const navLinks = [
     { href: getHref("/"), label: t.nav.home },
     {
-      href: getHref("/destinations"),
+      href: getHref("/destinations/"),
       label: t.nav.destinations,
       submenu: destinationsSubmenu,
     },
     {
-      href: getHref("/luxury-trips"),
+      href: getHref("/luxury-trips/"),
       label: t.nav.luxuryDestinations,
     },
-    { href: getHref("/about"), label: t.nav.about },
-    { href: getHref("/services"), label: t.nav.services },
+    { href: getHref("/about/"), label: t.nav.about },
+    { href: getHref("/services/"), label: t.nav.services },
     {
-      href: getHref("/contact-us"),
+      href: getHref("/contact-us/"),
       label: t.nav.contact,
     },
-    { href: getHref("/blog"), label: t.nav.blog },
+    { href: getHref("/blog/"), label: t.nav.blog },
   ];
 
   return (

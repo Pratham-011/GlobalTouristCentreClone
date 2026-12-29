@@ -371,7 +371,7 @@ const Hero = () => {
                 <p className="text-xs text-muted-foreground text-center mt-3">
                   {t.form.privacyNote}{" "}
                   <Link
-                    href={`/legal/privacy-policy`}
+                    href={`/legal/privacy-policy/`}
                     className="text-primary hover:underline focus:underline"
                   >
                     {t.form.privacyPolicy}

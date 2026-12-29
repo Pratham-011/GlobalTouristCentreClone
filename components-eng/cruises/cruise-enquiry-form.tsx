@@ -19,10 +19,19 @@ type Status = "idle" | "sending" | "done" | "whatsapp" | "error";
 const LABEL = "mb-1.5 block text-sm font-medium text-slate-700";
 const FIELD = "h-11 border-slate-300 bg-white";
 
-type CruiseEnquiryFormProps = { cruiseName: string; locale: Locale };
+type CruiseEnquiryFormProps = {
+  /** English name, sent to the office. */
+  cruiseName: string;
+  /** English names of the sailings to choose from. */
+  options?: string[];
+  locale: Locale;
+};
+
+const UNDECIDED = "Not sure yet";
 
 export function CruiseEnquiryForm({
   cruiseName,
+  options,
   locale,
 }: CruiseEnquiryFormProps) {
   const tr = (text: string) => translateCruiseText(text, locale);
@@ -39,6 +48,7 @@ export function CruiseEnquiryForm({
     const value = (name: string) => String(data.get(name) ?? "").trim();
     const details = {
       Cruise: cruiseName,
+      ...(options && { Option: value("option") }),
       "Full Name": value("name"),
       Phone: value("phone"),
       Email: value("email"),
@@ -112,6 +122,24 @@ export function CruiseEnquiryForm({
             autoComplete="off"
             aria-hidden="true"
           />
+          {options && (
+            <div className="sm:col-span-2">
+              <label htmlFor="cruise-option" className={LABEL}>
+                {tr("Which cruise?")}
+              </label>
+              <select
+                id="cruise-option"
+                name="option"
+                className={`${FIELD} w-full rounded-md border px-3 text-sm`}
+              >
+                {[...options, UNDECIDED].map((option) => (
+                  <option key={option} value={option}>
+                    {tr(option)}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
           <div>
             <label htmlFor="cruise-name" className={LABEL}>
               {tr("Full name")}

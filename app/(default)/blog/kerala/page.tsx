@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
+import { BlogExtras } from "@/components/seo/blog-extras";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 import KeralaBlogPage from "./keralaclient";
 
@@ -25,12 +27,13 @@ export const metadata: Metadata = {
       },
   },
   openGraph: {
+      url: "https://globaltouristcentre.com/blog/kerala/",
     title: t.blogKerala.metadata.title,
     description: t.blogKerala.metadata.description,
     type: "article",
     images: [
       {
-        url: "/assets/hero/Kerala-hero.webp",
+        url: ogImage("/assets/hero/Kerala-hero.webp"),
         width: 1200,
         height: 630,
         alt: "Traditional Kerala houseboat surrounded by palm trees and pink water lilies in the backwaters",
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: t.blogKerala.metadata.title,
     description: t.blogKerala.metadata.description,
-    images: ["/assets/hero/Kerala-hero.webp"],
+    images: [ogImage("/assets/hero/Kerala-hero.webp")],
   },
 };
 
@@ -49,5 +52,10 @@ export const metadata: Metadata = {
 /* PAGE */
 /* ------------------------------------------------------------------ */
 export default function KeralaBlog() {
-  return <KeralaBlogPage />;
+  return (
+    <>
+      <KeralaBlogPage />
+      <BlogExtras slug="kerala" locale={"en"} />
+    </>
+  );
 }

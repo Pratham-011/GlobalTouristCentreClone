@@ -11,16 +11,6 @@
       "permanent": true
     },
     {
-      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package",
-      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package/",
-      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
-      "permanent": true
-    },
-    {
       "source": "/destinations/international/vitnam-tour-package-from-goa",
       "destination": "/destinations/international/vietnam-tour-package-from-goa/",
       "permanent": true
@@ -28,56 +18,6 @@
     {
       "source": "/destinations/international/vitnam-tour-package-from-goa/",
       "destination": "/destinations/international/vietnam-tour-package-from-goa/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/vitnam-tour-package-from-goa",
-      "destination": "/:locale/destinations/international/vietnam-tour-package-from-goa/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/vitnam-tour-package-from-goa/",
-      "destination": "/:locale/destinations/international/vietnam-tour-package-from-goa/",
-      "permanent": true
-    },
-    {
-      "source": "/destinations/international/combodia-tour-package",
-      "destination": "/destinations/international/cambodia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/destinations/international/combodia-tour-package/",
-      "destination": "/destinations/international/cambodia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/combodia-tour-package",
-      "destination": "/:locale/destinations/international/cambodia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/combodia-tour-package/",
-      "destination": "/:locale/destinations/international/cambodia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/destinations/international/phuket-krabi-tour-package",
-      "destination": "/destinations/international/",
-      "permanent": true
-    },
-    {
-      "source": "/destinations/international/phuket-krabi-tour-package/",
-      "destination": "/destinations/international/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/phuket-krabi-tour-package",
-      "destination": "/:locale/destinations/international/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/phuket-krabi-tour-package/",
-      "destination": "/:locale/destinations/international/",
       "permanent": true
     },
     {
@@ -91,33 +31,23 @@
       "permanent": true
     },
     {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/7n-8d-vietam-tour-package",
-      "destination": "/:locale/destinations/international/7n-8d-vietnam-tour-package/",
+      "source": "/destinations/international/combodia-tour-package",
+      "destination": "/destinations/international/cambodia-tour-package/",
       "permanent": true
     },
     {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/7n-8d-vietam-tour-package/",
-      "destination": "/:locale/destinations/international/7n-8d-vietnam-tour-package/",
+      "source": "/destinations/international/combodia-tour-package/",
+      "destination": "/destinations/international/cambodia-tour-package/",
       "permanent": true
     },
     {
-      "source": "/destinations/international/singapore-tour-package",
-      "destination": "/destinations/international/singapore-malaysia-tour-package/",
+      "source": "/destinations/international/phuket-krabi-tour-package",
+      "destination": "/destinations/international/",
       "permanent": true
     },
     {
-      "source": "/destinations/international/singapore-tour-package/",
-      "destination": "/destinations/international/singapore-malaysia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/singapore-tour-package",
-      "destination": "/:locale/destinations/international/singapore-malaysia-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/international/singapore-tour-package/",
-      "destination": "/:locale/destinations/international/singapore-malaysia-tour-package/",
+      "source": "/destinations/international/phuket-krabi-tour-package/",
+      "destination": "/destinations/international/",
       "permanent": true
     },
     {
@@ -131,16 +61,6 @@
       "permanent": true
     },
     {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/hampi-day-excursions",
-      "destination": "/:locale/destinations/domestic/hampi-badami-tour-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/hampi-day-excursions/",
-      "destination": "/:locale/destinations/domestic/hampi-badami-tour-package/",
-      "permanent": true
-    },
-    {
       "source": "/destinations/day-trips/delhi-agra-1n-2d-trip-package",
       "destination": "/destinations/domestic/delhi-agra-1n-2d-trip-package/",
       "permanent": true
@@ -148,16 +68,6 @@
     {
       "source": "/destinations/day-trips/delhi-agra-1n-2d-trip-package/",
       "destination": "/destinations/domestic/delhi-agra-1n-2d-trip-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/delhi-agra-1n-2d-trip-package",
-      "destination": "/:locale/destinations/domestic/delhi-agra-1n-2d-trip-package/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/delhi-agra-1n-2d-trip-package/",
-      "destination": "/:locale/destinations/domestic/delhi-agra-1n-2d-trip-package/",
       "permanent": true
     },
     {
@@ -171,16 +81,6 @@
       "permanent": true
     },
     {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/aurangabad-day-excursions",
-      "destination": "/:locale/destinations/domestic/aurangabad-day-excursions/",
-      "permanent": true
-    },
-    {
-      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/aurangabad-day-excursions/",
-      "destination": "/:locale/destinations/domestic/aurangabad-day-excursions/",
-      "permanent": true
-    },
-    {
       "source": "/destinations/day-trips/1n-2d-shimoga-trip-package",
       "destination": "/destinations/domestic/1n-2d-shimoga-trip-package/",
       "permanent": true
@@ -191,6 +91,186 @@
       "permanent": true
     },
     {
+      "source": "/destinations/day-trips/dudhsagar-waterfal-excursion",
+      "destination": "/destinations/day-trips/dudhsagar-waterfall-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/day-trips/dudhsagar-waterfal-excursion/",
+      "destination": "/destinations/day-trips/dudhsagar-waterfall-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/day-trips/south-goa-day-exursion",
+      "destination": "/destinations/day-trips/south-goa-day-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/day-trips/south-goa-day-exursion/",
+      "destination": "/destinations/day-trips/south-goa-day-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/services/domestice-and-international-trips",
+      "destination": "/services/domestic-and-international-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/services/domestice-and-international-trips/",
+      "destination": "/services/domestic-and-international-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/luxury-trips/mahraja-train-tour-package",
+      "destination": "/luxury-trips/maharaja-train-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/luxury-trips/mahraja-train-tour-package/",
+      "destination": "/luxury-trips/maharaja-train-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/cruises/international/japan-cruise-11-nights-12-days",
+      "destination": "/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/cruises/international/japan-cruise-11-nights-12-days/",
+      "destination": "/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/cruises/international/japan-korea-cruise-7-nights-8-days",
+      "destination": "/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/cruises/international/japan-korea-cruise-7-nights-8-days/",
+      "destination": "/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/day-trips/goa-sightseeing-tour",
+      "destination": "/destinations/day-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/day-trips/goa-sightseeing-tour/",
+      "destination": "/destinations/day-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/singapore-malaysia-tour-package",
+      "destination": "/singapore-malaysia-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/singapore-malaysia-tour-package/",
+      "destination": "/singapore-malaysia-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/singapore-tour-package",
+      "destination": "/singapore-malaysia-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/singapore-tour-package/",
+      "destination": "/singapore-malaysia-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/baku-tour-package",
+      "destination": "/azerbaijan-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/international/baku-tour-package/",
+      "destination": "/azerbaijan-tour-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package",
+      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/domestic/wondrous-wildernest-tour-package/",
+      "destination": "/:locale/destinations/domestic/goa-honeymoon-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/vitnam-tour-package-from-goa",
+      "destination": "/:locale/destinations/international/vietnam-tour-package-from-goa/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/vitnam-tour-package-from-goa/",
+      "destination": "/:locale/destinations/international/vietnam-tour-package-from-goa/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/7n-8d-vietam-tour-package",
+      "destination": "/:locale/destinations/international/7n-8d-vietnam-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/7n-8d-vietam-tour-package/",
+      "destination": "/:locale/destinations/international/7n-8d-vietnam-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/combodia-tour-package",
+      "destination": "/:locale/destinations/international/cambodia-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/combodia-tour-package/",
+      "destination": "/:locale/destinations/international/cambodia-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/phuket-krabi-tour-package",
+      "destination": "/:locale/destinations/international/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/phuket-krabi-tour-package/",
+      "destination": "/:locale/destinations/international/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/hampi-day-excursions",
+      "destination": "/:locale/destinations/domestic/hampi-badami-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/hampi-day-excursions/",
+      "destination": "/:locale/destinations/domestic/hampi-badami-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/delhi-agra-1n-2d-trip-package",
+      "destination": "/:locale/destinations/domestic/delhi-agra-1n-2d-trip-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/delhi-agra-1n-2d-trip-package/",
+      "destination": "/:locale/destinations/domestic/delhi-agra-1n-2d-trip-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/aurangabad-day-excursions",
+      "destination": "/:locale/destinations/domestic/aurangabad-day-excursions/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/aurangabad-day-excursions/",
+      "destination": "/:locale/destinations/domestic/aurangabad-day-excursions/",
+      "permanent": true
+    },
+    {
       "source": "/:locale(fr|it|de|ru)/destinations/day-trips/1n-2d-shimoga-trip-package",
       "destination": "/:locale/destinations/domestic/1n-2d-shimoga-trip-package/",
       "permanent": true
@@ -198,6 +278,111 @@
     {
       "source": "/:locale(fr|it|de|ru)/destinations/day-trips/1n-2d-shimoga-trip-package/",
       "destination": "/:locale/destinations/domestic/1n-2d-shimoga-trip-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/dudhsagar-waterfal-excursion",
+      "destination": "/:locale/destinations/day-trips/dudhsagar-waterfall-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/dudhsagar-waterfal-excursion/",
+      "destination": "/:locale/destinations/day-trips/dudhsagar-waterfall-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/south-goa-day-exursion",
+      "destination": "/:locale/destinations/day-trips/south-goa-day-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/south-goa-day-exursion/",
+      "destination": "/:locale/destinations/day-trips/south-goa-day-excursion/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/services/domestice-and-international-trips",
+      "destination": "/:locale/services/domestic-and-international-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/services/domestice-and-international-trips/",
+      "destination": "/:locale/services/domestic-and-international-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/luxury-trips/mahraja-train-tour-package",
+      "destination": "/:locale/luxury-trips/maharaja-train-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/luxury-trips/mahraja-train-tour-package/",
+      "destination": "/:locale/luxury-trips/maharaja-train-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/cruises/international/japan-cruise-11-nights-12-days",
+      "destination": "/:locale/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/cruises/international/japan-cruise-11-nights-12-days/",
+      "destination": "/:locale/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/cruises/international/japan-korea-cruise-7-nights-8-days",
+      "destination": "/:locale/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/cruises/international/japan-korea-cruise-7-nights-8-days/",
+      "destination": "/:locale/cruises/international/japan-cruise/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/goa-sightseeing-tour",
+      "destination": "/:locale/destinations/day-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/day-trips/goa-sightseeing-tour/",
+      "destination": "/:locale/destinations/day-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/singapore-tour-package",
+      "destination": "/:locale/destinations/international/singapore-malaysia-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/international/singapore-tour-package/",
+      "destination": "/:locale/destinations/international/singapore-malaysia-tour-package/",
+      "permanent": true
+    },
+    {
+      "source": "/destinations/luxury/:path*",
+      "destination": "/luxury-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/:locale(fr|it|de|ru)/destinations/luxury/:path*",
+      "destination": "/:locale/luxury-trips/",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path+",
+      "destination": "/:path+/",
       "permanent": true
     }
   ],

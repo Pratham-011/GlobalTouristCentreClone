@@ -567,7 +567,7 @@ metadata: {
             en: {
                 metadata: {
                     title: "Terms & Conditions | Global Tourist Centre",
-                    description: "Read the terms and conditions for using Global Tourist Centre's tour services and booking tours with us." 
+                    description: "Read the terms and conditions for booking tours with Global Tourist Centre: payments, cancellations, travel documents and the use of our services." 
                 },
                 title: "Terms & Conditions",
                 subtitle: "Please read these terms carefully before using our services",

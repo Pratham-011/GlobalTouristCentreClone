@@ -246,7 +246,7 @@ export default function TourItinerary({
               aria-labelledby={`${baseId}-tab-${key}`}
               hidden={activeTrack !== key}
             >
-              {activeTrack === key && <DayList items={tracks[key]} />}
+              <DayList items={tracks[key]} />
             </div>
           ))
         ) : (

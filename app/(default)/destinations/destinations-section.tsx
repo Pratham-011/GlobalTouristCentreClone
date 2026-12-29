@@ -47,21 +47,21 @@ export function DestinationsSection() {
             title={t.destinations.domesticTitle}
             subtitle={t.destinations.domesticSubtitle}
             items={domesticTrips.slice(0, 4)}
-            href={`/destinations/domestic`}
+            href={`/destinations/domestic/`}
           />
 
           <DestinationBlock
             title={t.destinations.internationalTitle}
             subtitle={t.destinations.internationalSubtitle}
             items={internationalTrips.slice(0, 4)}
-            href={`/destinations/international`}
+            href={`/destinations/international/`}
           />
 
           <DestinationBlock
             title={t.destinations.dayTripsTitle}
             subtitle={t.destinations.dayTripsSubtitle}
             items={dayTrips.slice(0, 4)}
-            href={`/destinations/day-trips`}
+            href={`/destinations/day-trips/`}
           />
         </div>
       </section>

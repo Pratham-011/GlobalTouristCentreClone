@@ -1,13 +1,16 @@
 export const LOCALES = ["en", "fr", "it", "de", "ru"] as const;
 
+/** Languages under /[locale]/. English pages live at the site root. */
+export const TRANSLATED_LOCALES = ["fr", "it", "de", "ru"] as const;
+
 export const TOUR_CATEGORIES = {
   "day-trips": [
     "south-goa-1-day-cultural-and-beach-tour-package", // verified // verified // peresnt in en.ts
     "south-goa-sunset-cruise", // verified // peresnt in en.ts
     // "goa-one-day-sightseeing-tour", // verified // peresnt in en.ts
-    "dudhsagar-waterfal-excursion", // verified
+    "dudhsagar-waterfall-excursion", // verified
     "south-goa-1-day-trip-package", // verified
-    "south-goa-day-exursion",
+    "south-goa-day-excursion",
     "north-goa-day-excursion", // verified
     "luxury-yacht-day-tour-goa", // verified
     "gokarna-murdeshwar-day-excursion", // verified
@@ -29,7 +32,6 @@ export const TOUR_CATEGORIES = {
     "cabo-serai-2n-3d-luxury-getaway",
     // verified
     "andaman-nicobar-tour-package",
-    "goa-sightseeing-tour", // verified //prent in en.ts
     // "mysore-ooty-tour", // temporarily removed (used in home)
     // "taj-mahal-tour", // temporarily removed (used in home)
     "kerala-tour-package-from-goa", // verified
@@ -46,8 +48,6 @@ export const TOUR_CATEGORIES = {
     "kashmir-tour-package-from-goa", // verified
     "sikkim-darjeeling-gangtok-tour-from-goa", // verified
     "lakshadweep-islands-tour-package", // verified
-    "andaman-nicobar-tour-package", // verified
-
     // verified
     "ajanta-ellora-caves-tour-from-goa", // verified
     // "ladakh-tour-package-from-goa",
@@ -83,12 +83,4 @@ export const TOUR_CATEGORIES = {
     "nepal-tour-package", // temporarily removed (used in en.ts) // verified
   ],
 
-  luxury: [
-    "kerala-luxury",
-    "mumbai-luxury",
-    "golden-triangle-luxury",
-    "rajasthan-luxury",
-    "karnataka-luxury",
-    "mahraja-train-tour-package"
-  ],
 } as const;

@@ -1,6 +1,7 @@
 import { LOCALES } from "@/lib/data/tour-slugs";
 import DestinationsClient from "./DestinationsClient";
 import type { Metadata } from "next";
+import { ogImage } from "@/lib/seo/og-image";
 import { getTranslations } from "@/lib/i18n/getTranslations";
 
 type PageProps = {
@@ -16,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = "en";
   const t = getTranslations(locale);
 
-  const image = "/assets/hero/Destinations-hero.webp";
+  const image = ogImage("/assets/hero/Destinations-hero.webp");
   const canonical = `https://globaltouristcentre.com/destinations/`;
 
   const meta = t.metadata.destinations;
